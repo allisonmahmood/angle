@@ -1,13 +1,23 @@
 import os
 
 import psycopg
-from psycopg.rows import class_row
+from gnews_io import Article
+from psycopg.rows import class_row, dict_row
+from psycopg.types.json import Jsonb
+from pydantic import TypeAdapter
 
 from .analysis import Analysis
+from .models import RecentSearch, Search, SearchPage, SearchResult
+
+ARTICLE = TypeAdapter(Article)
+
+
+def connect():
+    return psycopg.connect(os.environ["DATABASE_URL"])
 
 
 def initialize():
-    with psycopg.connect(os.environ["DATABASE_URL"]) as db:
+    with connect() as db:
         db.execute("""
             CREATE TABLE IF NOT EXISTS analyses (
                 article_id text PRIMARY KEY,
@@ -17,28 +27,128 @@ def initialize():
                 summary text NOT NULL,
                 sentiment text NOT NULL,
                 created_at timestamptz NOT NULL DEFAULT now()
-            )
+            );
+
+            CREATE TABLE IF NOT EXISTS searches (
+                id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+                query text NOT NULL,
+                created_at timestamptz NOT NULL DEFAULT now()
+            );
+
+            CREATE TABLE IF NOT EXISTS search_results (
+                result_id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+                search_id bigint NOT NULL REFERENCES searches(id),
+                article_id text NOT NULL,
+                article jsonb NOT NULL
+            );
+
+            CREATE INDEX IF NOT EXISTS results_by_search ON search_results (search_id, result_id);
         """)
 
 
+def save_search(query: str, articles: list[Article]) -> int:
+    """Save the page in GNews order, including searches with no matches."""
+    with connect() as db:
+        (search_id,) = db.execute(
+            "INSERT INTO searches (query) VALUES (%s) RETURNING id", (query,)
+        ).fetchone()
+        db.cursor().executemany(
+            """
+            INSERT INTO search_results (search_id, article_id, article)
+            VALUES (%s, %s, %s)
+        """,
+            [
+                (
+                    search_id,
+                    article.id or article.url,
+                    Jsonb(article, dumps=ARTICLE.dump_json),
+                )
+                for article in articles
+            ],
+        )
+        return search_id
+
+
+def recent_searches(limit: int, before: int | None) -> SearchPage:
+    with connect() as db:
+        rows = (
+            db.cursor(row_factory=class_row(RecentSearch))
+            .execute(
+                """
+            SELECT id, query, created_at FROM searches
+            WHERE (%(before)s::bigint IS NULL OR id < %(before)s)
+            ORDER BY id DESC LIMIT %(count)s
+        """,
+                {"before": before, "count": limit + 1},
+            )
+            .fetchall()
+        )
+    searches = rows[:limit]
+    next_before = searches[-1].id if len(rows) > limit else None
+    return SearchPage(searches=searches, next_before=next_before)
+
+
+# A result belongs to one search. An analysis is shared by every appearance of the article.
+RESULTS = """
+    SELECT r.result_id, r.article, to_jsonb(a) AS analysis
+    FROM search_results r LEFT JOIN analyses a USING (article_id)
+"""
+
+
+def get_search(search_id: int) -> Search | None:
+    with connect() as db:
+        search = (
+            db.cursor(row_factory=dict_row)
+            .execute(
+                "SELECT id, query, created_at FROM searches WHERE id = %s", (search_id,)
+            )
+            .fetchone()
+        )
+        if search is None:
+            return None
+        results = (
+            db.cursor(row_factory=class_row(SearchResult))
+            .execute(RESULTS + " WHERE search_id = %s ORDER BY result_id", (search_id,))
+            .fetchall()
+        )
+        return Search(**search, results=results)
+
+
+def lock_result(db: psycopg.Connection, result_id: int) -> SearchResult | None:
+    # Two searches can contain the same article. Wait for any analysis in progress
+    # before checking for its saved answer. Commit or rollback releases the lock.
+    db.execute(
+        """
+        SELECT pg_advisory_xact_lock(hashtextextended(article_id, 0))
+        FROM search_results WHERE result_id = %s
+    """,
+        (result_id,),
+    )
+    return (
+        db.cursor(row_factory=class_row(SearchResult))
+        .execute(RESULTS + " WHERE result_id = %s", (result_id,))
+        .fetchone()
+    )
+
+
 def history() -> list[Analysis]:
-    with (
-        psycopg.connect(os.environ["DATABASE_URL"]) as db,
-        db.cursor(row_factory=class_row(Analysis)) as cursor,
-    ):
-        return cursor.execute("""
+    with connect() as db:
+        return (
+            db.cursor(row_factory=class_row(Analysis))
+            .execute("""
             SELECT article_id, title, source, url, summary, sentiment
             FROM analyses ORDER BY created_at DESC
-        """).fetchall()
-
-
-def save(result: Analysis):
-    with psycopg.connect(os.environ["DATABASE_URL"]) as db:
-        db.execute(
-            """
-            INSERT INTO analyses (article_id, title, source, url, summary, sentiment)
-            VALUES (%(article_id)s, %(title)s, %(source)s, %(url)s, %(summary)s, %(sentiment)s)
-            ON CONFLICT (article_id) DO NOTHING
-        """,
-            result.model_dump(),
+        """)
+            .fetchall()
         )
+
+
+def save(db: psycopg.Connection, result: Analysis):
+    db.execute(
+        """
+        INSERT INTO analyses (article_id, title, source, url, summary, sentiment)
+        VALUES (%(article_id)s, %(title)s, %(source)s, %(url)s, %(summary)s, %(sentiment)s)
+        ON CONFLICT (article_id) DO NOTHING
+    """,
+        result.model_dump(),
+    )

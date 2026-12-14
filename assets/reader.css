@@ -92,7 +92,7 @@
 
 .reader article { padding: 1.75rem 0; overflow-wrap: anywhere; }
 .reader article + article { border-top: 1px solid var(--line); }
-.byline { gap: .875rem; font-size: .875rem; }
+.byline { gap: .875rem; min-height: 48px; margin: -10px 0 -3px; font-size: .875rem; }
 .sentiment { flex: none; gap: .5rem; font-size: .8125rem; color: var(--secondary); text-transform: capitalize; }
 .sentiment::before {
   content: "";
@@ -114,3 +114,61 @@
 .reader article h2 svg { display: inline; margin-left: .3em; color: var(--muted); }
 .reader a:hover, .history:hover { color: var(--blue); }
 .reader article p { color: var(--secondary); line-height: 1.55; }
+
+.recent {
+  margin-top: 1.5rem;
+  padding: 0 1.2rem .5rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .9rem;
+  text-align: left;
+}
+
+.recent h2 { margin-bottom: .35rem; font-size: .8125rem; font-weight: 600; }
+.recent button {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  width: 100%;
+  min-height: 44px;
+  text-align: left;
+}
+
+.recent button span { flex: 1; overflow-wrap: anywhere; }
+.recent button svg, .recent time { flex: none; }
+.recent time { font-size: .8125rem; }
+.recent .more { color: var(--blue); width: fit-content; }
+.recent button:hover { color: var(--blue); }
+
+/* Stretch Analyze over the article and keep the publisher link above it. */
+.choice { position: relative; }
+.choice .byline a { position: relative; z-index: 1; }
+.choice .byline svg { display: inline; margin-left: .25em; }
+
+.choice button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: none;
+  margin-left: auto;
+  min-width: 116px;
+  min-height: 48px;
+}
+
+.choice button span {
+  display: grid;
+  place-items: center;
+  min-width: 99px;
+  min-height: 37px;
+  padding: 0 .25rem;
+  border-radius: 9px;
+  background: #edf3ff;
+  color: #214ec5;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -.02em;
+}
+
+.choice button:enabled:hover span { background: #e2ecff; }
+.choice button::after { content: ""; position: absolute; inset: 0; }
+.choice button:disabled::after { pointer-events: none; }
