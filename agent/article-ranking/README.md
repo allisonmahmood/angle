@@ -6,7 +6,7 @@ Suggest one article and leave the rest in GNews order. Give Luna the search, hea
 
 ![First picks matching the review criteria and decision latency](measurements.png)
 
-The selected prompt is `recommendation` in [prompts.toml](../../prompts.toml). It ran as `event` in this experiment. The API does not use it yet.
+The selected prompt is `recommendation` in [prompts.toml](../../prompts.toml). It ran as `event` in this experiment.
 
 > Pick the article that best reports what happened about the search topic. Prefer a specific development with enough facts to judge its impact, even if mixed or neutral. Avoid passing mentions, opinion, speculation and how-to pieces. Judge the news, not how emotional the writing is.
 

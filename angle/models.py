@@ -9,6 +9,7 @@ from .analysis import Analysis
 class SearchResult(BaseModel):
     result_id: int
     article: Article
+    recommended: bool
     analysis: Analysis | None
 
 

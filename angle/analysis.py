@@ -1,3 +1,4 @@
+import json
 import re
 import tomllib
 from pathlib import Path
@@ -23,10 +24,42 @@ class Analysis(BaseModel):
     sentiment: Sentiment
 
 
+def load_prompts() -> dict[str, str]:
+    with PROMPTS_FILE.open("rb") as file:
+        return tomllib.load(file)
+
+
+def recommend(client: OpenAI, query: str, articles: list[Article]) -> int | None:
+    """Convert Luna's one-based choice to an index into articles."""
+    prompt = load_prompts().get("recommendation")
+    if not isinstance(prompt, str) or not prompt.strip():
+        raise ValueError("Missing or invalid recommendation prompt")
+
+    positions = [str(i) for i in range(1, len(articles) + 1)]
+    candidates = [
+        {"id": position, "headline": article.title, "description": article.description}
+        for position, article in zip(positions, articles)
+    ]
+    answers = client.decisions.create(
+        model=MODEL,
+        input=json.dumps({"search": query, "articles": candidates}, ensure_ascii=False),
+        questions=[
+            {
+                "type": "choice",
+                "name": "recommendation",
+                "instructions": prompt.strip(),
+                "choices": [{"value": position} for position in positions],
+            }
+        ],
+    ).answers
+    if answers and answers[0].type == "choice" and answers[0].choice in positions:
+        return int(answers[0].choice) - 1
+    return None
+
+
 def analyze(client: OpenAI, article: Article) -> Analysis:
     """Give both Luna calls the same original text, without GNews's truncation marker."""
-    with PROMPTS_FILE.open("rb") as file:
-        prompts = tomllib.load(file)
+    prompts = load_prompts()
 
     excerpt = re.sub(r"\.\.\. \[\d+ chars\]$", "", article.content or "")
     text = (
