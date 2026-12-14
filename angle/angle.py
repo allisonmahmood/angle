@@ -15,7 +15,7 @@ class State(rx.State):
     @rx.event
     async def show_history(self):
         self.results = await asyncio.to_thread(history)
-        self.message = "" if self.results else "No past analyses yet."
+        self.message = "Past analyses loaded." if self.results else "No past analyses yet."
         return rx.set_value("query", "")
 
     @rx.event
@@ -29,20 +29,25 @@ class State(rx.State):
         yield
         try:
             self.results = await asyncio.to_thread(search, query)
-            if not self.results:
-                self.message = "No articles found."
+            self.message = "Search results loaded." if self.results else "No articles found."
         finally:
             self.busy = False
 
 
 def index() -> rx.Component:
+    has_results = State.results.length() > 0
+    past = ui.history_button(State.show_history, State.busy)
     return rx.el.main(
-        ui.wordmark(),
+        rx.el.header(ui.wordmark(), rx.cond(has_results, past)),
         ui.search_bar(State.submit, State.busy),
-        ui.history_button(State.show_history, State.busy),
-        rx.el.p(rx.cond(State.busy, "Analyzing…", State.message), role="status"),
+        rx.cond(~has_results, past),
+        rx.el.p(
+            rx.cond(State.busy, "Analyzing…", State.message),
+            role="status",
+            class_name=rx.cond(has_results & ~State.busy, "sr-only", ""),
+        ),
         rx.foreach(State.results, ui.result),
-        class_name=rx.cond(State.results, "reader", "reader home"),
+        class_name=rx.cond(has_results, "reader", "reader home"),
     )
 
 

@@ -15,10 +15,11 @@ def search_bar(on_submit: rx.EventHandler, busy: rx.Var[bool]) -> rx.Component:
         rx.el.input(
             type="search",
             name="query",
-            id="query",
+            id="query",  # show_history clears the field by ID.
             placeholder="Search news",
             aria_label="Search news",
             required=True,
+            pattern=r".*\S.*",
             read_only=busy,
         ),
         rx.el.button(
