@@ -6,12 +6,13 @@ import reflex as rx
 from fastapi import HTTPException
 
 from . import api
-from .models import AnalysisPage, RecentSearch, Search
+from .models import AnalysisPage, Search, SearchPage
 
 
 class State(rx.State):
-    recent: rx.Field[list[RecentSearch]] = rx.field(default_factory=list)
-    next_before: rx.Field[int | None] = rx.field(None)
+    recent: rx.Field[SearchPage] = rx.field(
+        default_factory=lambda: SearchPage(searches=[], next_before=None)
+    )
     search: rx.Field[Search | None] = rx.field(None)
     past: rx.Field[AnalysisPage | None] = rx.field(None)
     searching: rx.Field[bool] = rx.field(False)
@@ -29,27 +30,23 @@ class State(rx.State):
     @rx.event
     async def load_recent(self):
         # Reflex also calls on_load after reconnecting. Keep the open search intact.
-        page = await asyncio.to_thread(api.recent_searches)
-        self.recent = page.searches
-        self.next_before = page.next_before
+        try:
+            self.recent = await asyncio.to_thread(api.recent_searches)
+        except HTTPException as error:
+            self.message = error.detail
 
     @rx.event
-    async def show_more(self):
-        if self.past is not None:
-            if self.past.next_before is None:
-                return
-            try:
-                page = await asyncio.to_thread(
-                    api.history, before=self.past.next_before
-                )
-            except HTTPException as error:
-                return rx.toast.error(error.detail)
-            self.past.analyses.extend(page.analyses)
-            self.past.next_before = page.next_before
-        elif self.on_home and self.next_before is not None:
-            page = await asyncio.to_thread(api.recent_searches, before=self.next_before)
-            self.recent.extend(page.searches)
-            self.next_before = page.next_before
+    async def more_searches(self):
+        if self.recent.next_before is None:
+            return
+        try:
+            page = await asyncio.to_thread(
+                api.recent_searches, before=self.recent.next_before
+            )
+        except HTTPException as error:
+            return rx.toast.error(error.detail, position="top-center")
+        self.recent.searches.extend(page.searches)
+        self.recent.next_before = page.next_before
 
     @rx.event
     async def home(self):
@@ -70,6 +67,17 @@ class State(rx.State):
         self.search = None
         self.message = ""
         return rx.set_value("query", "")
+
+    @rx.event
+    async def more_analyses(self):
+        if self.past is None or self.past.next_before is None:
+            return
+        try:
+            page = await asyncio.to_thread(api.history, before=self.past.next_before)
+        except HTTPException as error:
+            return rx.toast.error(error.detail, position="top-center")
+        self.past.analyses.extend(page.analyses)
+        self.past.next_before = page.next_before
 
     def _show_search(self, search: Search):
         self.search = search

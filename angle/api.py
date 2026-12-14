@@ -71,9 +71,12 @@ def create_search(query: str) -> Search:
     return get_search(search_id)
 
 
-@api.get("/api/searches")
+@api.get("/api/searches", responses={503: ERROR})
 def recent_searches(limit: Limit = 5, before: Before = None) -> SearchPage:
-    return db.recent_searches(limit, before)
+    try:
+        return db.recent_searches(limit, before)
+    except psycopg.Error as error:
+        raise HTTPException(503, "Couldn't load recent searches. Try again.") from error
 
 
 @api.get("/api/searches/{search_id}", responses={404: ERROR})

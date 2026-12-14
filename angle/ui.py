@@ -62,9 +62,9 @@ def history_button() -> rx.Component:
     )
 
 
-def show_more() -> rx.Component:
+def show_more(on_click: rx.event.EventType[()]) -> rx.Component:
     return rx.el.button(
-        "Show more", on_click=State.show_more, disabled=State.busy, class_name="more"
+        "Show more", on_click=on_click, disabled=State.busy, class_name="more"
     )
 
 
@@ -79,11 +79,11 @@ def recent_searches() -> rx.Component:
         )
 
     return rx.cond(
-        State.recent.length() > 0,
+        State.recent.searches.length() > 0,
         rx.el.section(
             rx.el.h2("Recent searches"),
-            rx.foreach(State.recent, row),
-            rx.cond(State.next_before, show_more()),
+            rx.foreach(State.recent.searches, row),
+            rx.cond(State.recent.next_before, show_more(State.more_searches)),
             class_name="recent",
         ),
     )
@@ -111,7 +111,7 @@ def analysis(item: rx.vars.ObjectVar[Analysis]) -> rx.Component:
 def past_analyses() -> rx.Component:
     return rx.fragment(
         rx.foreach(State.past.analyses, analysis),
-        rx.cond(State.past.next_before, show_more()),
+        rx.cond(State.past.next_before, show_more(State.more_analyses)),
     )
 
 
