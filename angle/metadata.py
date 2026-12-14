@@ -5,6 +5,7 @@ import os
 import reflex as rx
 from reflex.config import get_config
 
+# Link previews need absolute URLs. On Railway, Reflex defaults to localhost.
 domain = os.getenv("RAILWAY_PUBLIC_DOMAIN")
 origin = f"https://{domain}" if domain else get_config().frontend_url.rstrip("/")
 
