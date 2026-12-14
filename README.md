@@ -10,11 +10,13 @@ Search GNews and pick the articles you want Luna to summarize and label as posit
 
 Type a query and press Enter or click the arrow to fetch up to ten articles in English. Each new result shows the description from GNews. Click the article or **Analyze** to replace the description with a summary and sentiment.
 
+When a search returns at least two articles, Angle makes one Luna Decisions call with the query, headlines and descriptions. The **Recommended** article appears first. The remaining articles keep their GNews order. If Luna is unavailable, the results still appear. The suggestion stays with the saved search.
+
 Click the Angle logo to return home. Reopen a recent search without spending API quota, or choose **Past analyses** to read saved summaries. Both lists show five entries at a time. Choose **Show more** for older entries. Everyone using the app shares the same history.
 
 Each new analysis uses one GPT-6 Luna Responses call for the summary and one Decisions call for sentiment. Both read the headline, description, and available excerpt.
 
-Editing [prompts.toml](prompts.toml) affects new analyses only. Searches reuse saved results, so you may see older labels for the writer’s tone alongside newer labels for the news itself. See the [prompt comparison](agent/prompt-optimization/README.md) for the test results.
+Editing [prompts.toml](prompts.toml) affects new recommendations and analyses. Saved results keep their original labels. See the tests for [recommendations](agent/article-ranking/README.md) and [summaries and sentiment](agent/prompt-optimization/README.md).
 
 ## Search API
 
@@ -22,7 +24,7 @@ Try it at [localhost:8000/docs](http://localhost:8000/docs). The Reflex page cal
 
 | Request | What happens |
 | --- | --- |
-| `POST /api/searches?query=night%20train` | Make one GNews request and save the term and up to ten results in order. Each result includes a `result_id`, the article and any existing analysis. |
+| `POST /api/searches?query=night%20train` | Make one GNews request and save the term and up to ten results. Return the recommended article first when available. Each result includes a `result_id`, the article, a `recommended` flag and any existing analysis. |
 | `POST /api/results/{result_id}/analysis` | Analyze the selected article or return its saved analysis. |
 | `GET /api/searches` | List recent searches in `searches`. |
 | `GET /api/searches/{search_id}` | Reopen a search with its saved articles and analyses without using API quota. |

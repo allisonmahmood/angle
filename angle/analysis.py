@@ -1,3 +1,4 @@
+import json
 import re
 import tomllib
 from pathlib import Path
@@ -23,10 +24,41 @@ class Analysis(BaseModel):
     sentiment: Sentiment
 
 
+def load_prompts() -> dict[str, str]:
+    with PROMPTS_FILE.open("rb") as file:
+        return tomllib.load(file)
+
+
+def recommend(client: OpenAI, query: str, articles: list[Article]) -> int | None:
+    """Return a one-based position in this search, independent of article IDs."""
+    positions = [str(i) for i in range(1, len(articles) + 1)]
+    candidates = [
+        {"id": position, "headline": article.title, "description": article.description}
+        for position, article in zip(positions, articles)
+    ]
+    answers = client.decisions.create(
+        model=MODEL,
+        input=json.dumps({"search": query, "articles": candidates}, ensure_ascii=False),
+        questions=[
+            {
+                "type": "choice",
+                "name": "recommendation",
+                "instructions": load_prompts()["recommendation"].strip(),
+                "choices": [{"value": position} for position in positions],
+            }
+        ],
+    ).answers
+    if not answers or answers[0].type != "choice":
+        return None
+    choice = answers[0].choice
+    if isinstance(choice, str) and choice in positions:
+        return int(choice)
+    return None
+
+
 def analyze(client: OpenAI, article: Article) -> Analysis:
     """Give both Luna calls the same original text, without GNews's truncation marker."""
-    with PROMPTS_FILE.open("rb") as file:
-        prompts = tomllib.load(file)
+    prompts = load_prompts()
 
     excerpt = re.sub(r"\.\.\. \[\d+ chars\]$", "", article.content or "")
     text = (

@@ -6,7 +6,7 @@ sentiment = '''
 What is the overall sentiment of the news being reported? Classify the main development as positive if it describes a favorable outcome, negative if it describes an unfavorable outcome, or neutral if it is factual without a clear positive or negative outcome, mixed, or inconclusive. Focus on the substance of the news regardless of the writer's personal opinion or tone.
 '''
 
-# Selected for the upcoming API integration. Tested as 'event' in agent/article-ranking.
+# Tested as 'event' in agent/article-ranking.
 recommendation = '''
 Pick the article that best reports what happened about the search topic. Prefer a specific development with enough facts to judge its impact, even if mixed or neutral. Avoid passing mentions, opinion, speculation and how-to pieces. Judge the news, not how emotional the writing is.
 '''

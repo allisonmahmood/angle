@@ -10,7 +10,7 @@ from openai import OpenAI, OpenAIError
 from pydantic import BaseModel
 
 from . import db
-from .analysis import Analysis, analyze
+from .analysis import Analysis, analyze, recommend
 from .models import AnalysisPage, Search, SearchPage
 
 Limit = Annotated[int, Query(ge=1, le=50)]
@@ -67,7 +67,16 @@ def create_search(query: str) -> Search:
         ) from error
     except GNewsError as error:
         raise HTTPException(502, "GNews is unavailable. Try again later.") from error
-    search_id = db.save_search(query, page.articles)
+
+    recommended_position = None
+    if len(page.articles) > 1:
+        try:
+            with OpenAI(timeout=2, max_retries=0) as client:
+                recommended_position = recommend(client, query, page.articles)
+        except OpenAIError:
+            pass  # A failed suggestion should never cost the reader their search.
+
+    search_id = db.save_search(query, page.articles, recommended_position)
     return get_search(search_id)
 
 

@@ -89,10 +89,27 @@ def recent_searches() -> rx.Component:
     )
 
 
-def analysis(item: rx.vars.ObjectVar[Analysis]) -> rx.Component:
+def publisher(source: rx.Component, recommended: rx.Var[bool] | bool) -> rx.Component:
+    return rx.el.div(
+        source,
+        rx.cond(
+            recommended,
+            rx.el.span(
+                rx.el.img(src="/angle.svg", alt=""),
+                "Recommended",
+                class_name="recommendation",
+            ),
+        ),
+        class_name="publisher",
+    )
+
+
+def analysis(
+    item: rx.vars.ObjectVar[Analysis], *, recommended: rx.Var[bool] | bool = False
+) -> rx.Component:
     return rx.el.article(
         rx.el.div(
-            rx.el.strong(item.source),
+            publisher(rx.el.strong(item.source), recommended),
             rx.el.span(item.sentiment, class_name=f"sentiment {item.sentiment}"),
             class_name="byline",
         ),
@@ -120,14 +137,17 @@ def result(item: rx.vars.ObjectVar[SearchResult]) -> rx.Component:
     action = rx.cond(State.analyzing == item.result_id, "Analyzing…", "Analyze")
     return rx.cond(
         item.analysis,
-        analysis(item.analysis.to(Analysis)),
+        analysis(item.analysis.to(Analysis), recommended=item.recommended),
         rx.el.article(
             rx.el.div(
-                rx.el.a(
-                    rx.el.strong(article.source.name),
-                    rx.icon("arrow-up-right", size=14),
-                    href=article.url,
-                    target="_blank",
+                publisher(
+                    rx.el.a(
+                        rx.el.strong(article.source.name),
+                        rx.icon("arrow-up-right", size=14),
+                        href=article.url,
+                        target="_blank",
+                    ),
+                    item.recommended,
                 ),
                 rx.el.button(
                     rx.el.span(action),
