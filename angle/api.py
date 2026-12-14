@@ -29,7 +29,9 @@ def create_search(query: str) -> Search:
     except BadRequestError as error:
         raise HTTPException(400, "GNews couldn't parse this search.") from error
     except QuotaExceededError as error:
-        raise HTTPException(429, "The daily GNews search limit has been reached.") from error
+        raise HTTPException(
+            429, "The daily GNews search limit has been reached."
+        ) from error
     except GNewsError as error:
         raise HTTPException(502, "GNews is unavailable. Try again later.") from error
     search_id = db.save_search(query, page.articles)
@@ -65,7 +67,9 @@ def analyze_result(result_id: int) -> Analysis:
             with OpenAI() as client:
                 analysis = analyze(client, result.article)
         except (OpenAIError, ValueError) as error:
-            raise HTTPException(502, "Luna couldn't analyze this article. Try again.") from error
+            raise HTTPException(
+                502, "Luna couldn't analyze this article. Try again."
+            ) from error
         db.save(conn, analysis)
         return analysis
 

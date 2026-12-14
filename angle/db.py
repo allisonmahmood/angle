@@ -52,23 +52,37 @@ def save_search(query: str, articles: list[Article]) -> int:
         (search_id,) = db.execute(
             "INSERT INTO searches (query) VALUES (%s) RETURNING id", (query,)
         ).fetchone()
-        db.cursor().executemany("""
+        db.cursor().executemany(
+            """
             INSERT INTO search_results (search_id, article_id, article)
             VALUES (%s, %s, %s)
-        """, [
-            (search_id, article.id or article.url, Jsonb(article, dumps=ARTICLE.dump_json))
-            for article in articles
-        ])
+        """,
+            [
+                (
+                    search_id,
+                    article.id or article.url,
+                    Jsonb(article, dumps=ARTICLE.dump_json),
+                )
+                for article in articles
+            ],
+        )
         return search_id
 
 
 def recent_searches(limit: int, before: int | None) -> SearchPage:
     with connect() as db:
-        rows = db.cursor(row_factory=class_row(RecentSearch)).execute("""
+        rows = (
+            db.cursor(row_factory=class_row(RecentSearch))
+            .execute(
+                """
             SELECT id, query, created_at FROM searches
             WHERE (%(before)s::bigint IS NULL OR id < %(before)s)
             ORDER BY id DESC LIMIT %(count)s
-        """, {"before": before, "count": limit + 1}).fetchall()
+        """,
+                {"before": before, "count": limit + 1},
+            )
+            .fetchall()
+        )
     searches = rows[:limit]
     next_before = searches[-1].id if len(rows) > limit else None
     return SearchPage(searches=searches, next_before=next_before)
@@ -83,40 +97,58 @@ RESULTS = """
 
 def get_search(search_id: int) -> Search | None:
     with connect() as db:
-        search = db.cursor(row_factory=dict_row).execute(
-            "SELECT id, query, created_at FROM searches WHERE id = %s", (search_id,)
-        ).fetchone()
+        search = (
+            db.cursor(row_factory=dict_row)
+            .execute(
+                "SELECT id, query, created_at FROM searches WHERE id = %s", (search_id,)
+            )
+            .fetchone()
+        )
         if search is None:
             return None
-        results = db.cursor(row_factory=class_row(SearchResult)).execute(
-            RESULTS + " WHERE search_id = %s ORDER BY result_id", (search_id,)
-        ).fetchall()
+        results = (
+            db.cursor(row_factory=class_row(SearchResult))
+            .execute(RESULTS + " WHERE search_id = %s ORDER BY result_id", (search_id,))
+            .fetchall()
+        )
         return Search(**search, results=results)
 
 
 def lock_result(db: psycopg.Connection, result_id: int) -> SearchResult | None:
     # Two searches can contain the same article. Wait for any analysis in progress
     # before checking for its saved answer. Commit or rollback releases the lock.
-    db.execute("""
+    db.execute(
+        """
         SELECT pg_advisory_xact_lock(hashtextextended(article_id, 0))
         FROM search_results WHERE result_id = %s
-    """, (result_id,))
-    return db.cursor(row_factory=class_row(SearchResult)).execute(
-        RESULTS + " WHERE result_id = %s", (result_id,)
-    ).fetchone()
+    """,
+        (result_id,),
+    )
+    return (
+        db.cursor(row_factory=class_row(SearchResult))
+        .execute(RESULTS + " WHERE result_id = %s", (result_id,))
+        .fetchone()
+    )
 
 
 def history() -> list[Analysis]:
     with connect() as db:
-        return db.cursor(row_factory=class_row(Analysis)).execute("""
+        return (
+            db.cursor(row_factory=class_row(Analysis))
+            .execute("""
             SELECT article_id, title, source, url, summary, sentiment
             FROM analyses ORDER BY created_at DESC
-        """).fetchall()
+        """)
+            .fetchall()
+        )
 
 
 def save(db: psycopg.Connection, result: Analysis):
-    db.execute("""
+    db.execute(
+        """
         INSERT INTO analyses (article_id, title, source, url, summary, sentiment)
         VALUES (%(article_id)s, %(title)s, %(source)s, %(url)s, %(summary)s, %(sentiment)s)
         ON CONFLICT (article_id) DO NOTHING
-    """, result.model_dump())
+    """,
+        result.model_dump(),
+    )
