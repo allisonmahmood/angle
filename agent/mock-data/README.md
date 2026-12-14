@@ -15,7 +15,7 @@ From the repo root, load a response offline with Python.
 import json
 from pathlib import Path
 
-searches = json.loads(Path("agent/mock data/fermy.json").read_text())
+searches = json.loads(Path("agent/mock-data/fermy.json").read_text())
 page = searches["night train"]
 for article in page["articles"]:
     print(article["source"]["name"], article["title"])
