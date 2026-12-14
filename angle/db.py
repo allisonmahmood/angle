@@ -22,11 +22,11 @@ def initialize():
 
 
 def history() -> list[Analysis]:
-    # Without the row type, ty assumes fetchall() returns tuples.
-    with psycopg.Connection[Analysis].connect(
-        os.environ["DATABASE_URL"], row_factory=class_row(Analysis)
-    ) as db:
-        return db.execute("""
+    with (
+        psycopg.connect(os.environ["DATABASE_URL"]) as db,
+        db.cursor(row_factory=class_row(Analysis)) as cursor,
+    ):
+        return cursor.execute("""
             SELECT article_id, title, source, url, summary, sentiment
             FROM analyses ORDER BY created_at DESC
         """).fetchall()

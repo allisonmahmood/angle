@@ -10,7 +10,7 @@ def wordmark() -> rx.Component:
 
 
 def search_bar(
-    on_submit: rx.event.EventCallback[dict[str, str]], busy: rx.Var[bool]
+    on_submit: rx.event.EventType[dict[str, str]], busy: rx.Var[bool]
 ) -> rx.Component:
     return rx.el.form(
         rx.icon("search", size=18),
@@ -37,7 +37,7 @@ def search_bar(
 
 
 def history_button(
-    on_click: rx.event.EventCallback[()], busy: rx.Var[bool]
+    on_click: rx.event.EventType[()], busy: rx.Var[bool]
 ) -> rx.Component:
     return rx.el.button(
         rx.icon("history", size=16),

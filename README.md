@@ -18,9 +18,9 @@ Try the API at [localhost:8000/docs](http://localhost:8000/docs). `POST /api/ana
 
 ## Python tooling
 
-Install the recommended Ruff extension in Cursor or VS Code to format Python on save. Ruff skips scripts in `agent/`. To format the app manually, run `uv run ruff format angle rxconfig.py`.
+Install the recommended Ruff extension in Cursor or VS Code to format Python on save. To format manually, run `uv run ruff format`.
 
-Run `git config core.hooksPath .githooks` once per clone to enable the pre-commit hook. Ruff checks formatting and ty checks types on the staged versions of `angle/` and `rxconfig.py`. If formatting fails, format the file and stage your changes again.
+Run `git config core.hooksPath .githooks` once per clone to enable the pre-commit hook. Ruff checks formatting and ty checks types on staged Python code. Both skip `agent/`. If formatting fails, format the file and stage your changes again.
 
 ## Railway
 

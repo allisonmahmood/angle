@@ -4,9 +4,9 @@ set -eu
 # Check exactly what's staged, even when only part of a file is being committed.
 staged=$(mktemp -d)
 trap 'rm -rf "$staged"' EXIT
-git ls-files -z -- angle rxconfig.py pyproject.toml | git checkout-index -z --stdin --prefix="$staged/"
+git checkout-index --all --prefix="$staged/"
 
 project=$PWD
 cd "$staged"
-uv run --locked --project "$project" ruff format --check angle rxconfig.py
-uv run --locked --project "$project" ty check angle rxconfig.py
+uv run --locked --project "$project" ruff format --check
+uv run --locked --project "$project" ty check
