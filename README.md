@@ -14,7 +14,17 @@ Each new article uses one GPT-6 Luna Responses call for the summary and one Deci
 
 Editing [prompts.toml](prompts.toml) affects new analyses only. Searches reuse saved results, so you may see older labels for the writer’s tone alongside newer labels for the news itself. See the [prompt comparison](agent/prompt-optimization/README.md) for the test results.
 
-Try the API at [localhost:8000/docs](http://localhost:8000/docs). `POST /api/analyses?query=example` runs a search and `GET /api/analyses` returns the saved history.
+## Search API
+
+Try it at [localhost:8000/docs](http://localhost:8000/docs). Search history is shared by everyone using the app.
+
+| Request | What happens |
+| --- | --- |
+| `POST /api/searches?query=night%20train` | Make one GNews request and save the term and up to ten results in order. Each result includes a `result_id`, the article and any existing analysis. |
+| `POST /api/results/{result_id}/analysis` | Analyze the selected article or return its saved analysis. |
+| `GET /api/searches` | List the five most recent searches. Pass `next_before` as `before` to get older searches. A null cursor means there are no more pages. |
+| `GET /api/searches/{search_id}` | Reopen a search with its saved articles and analyses without using API quota. |
+| `GET /api/analyses` | List saved analyses, including those from before Angle recorded search terms. |
 
 ## Python tooling
 
