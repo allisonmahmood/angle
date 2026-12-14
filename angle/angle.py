@@ -2,7 +2,7 @@ import asyncio
 
 import reflex as rx
 
-from . import ui
+from . import metadata, ui
 from .analysis import Analysis
 from .api import api, history, search
 
@@ -52,4 +52,4 @@ def index() -> rx.Component:
 
 
 app = rx.App(api_transformer=api, stylesheets=["/reader.css"])
-app.add_page(index, title="Angle")
+app.add_page(index, title="Angle", meta=metadata.head)
