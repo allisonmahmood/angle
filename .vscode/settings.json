@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+  "files.exclude": {
+    ".states": true,
+    ".venv": true,
+    ".web": true,
+    "**/__pycache__": true
+  }
+}

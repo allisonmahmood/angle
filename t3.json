@@ -1,0 +1,25 @@
+{
+  "$schema": "https://t3.codes/schema/t3.json",
+  "defaultThreadEnvMode": "local",
+  "scripts": [
+    {
+      "name": "Dev",
+      "command": "uv run reflex run --frontend-port 3000 --backend-port 8000 --backend-host 127.0.0.1",
+      "icon": "play",
+      "previewUrl": "http://localhost:3000",
+      "autoOpenPreview": true
+    },
+    {
+      "name": "Open in Cursor",
+      "command": "cursor --classic .",
+      "icon": "play"
+    },
+    {
+      "name": "Setup",
+      "command": "uv sync --locked",
+      "icon": "configure",
+      "runOnWorktreeCreate": true,
+      "async": false
+    }
+  ]
+}
