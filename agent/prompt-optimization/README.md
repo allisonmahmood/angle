@@ -16,7 +16,7 @@ Use **S2** for a one-sentence summary without a word count and **E1** for the se
 
 The first test asked about the writer's stance. D7 matched 24 of 25 tone labels, but treated all seven reports of a spying case as neutral. Angle wants the impact of what happened. A company can succeed even when a journalist dislikes it. Both reviewers classified the seven reports as adverse developments, without assuming guilt.
 
-We rescored the original answers for that goal. D1 (“What is the sentiment?”), D2 and E1 tied against Astra. We initially preferred D1 for simplicity. After an independent review, E1 led against Opus and matched one more article than D1 where the reviewers agreed. E1 also spells out the product decision. The margin is small.
+We rescored the original answers for that goal and added 27 articles. Across all 52 articles, D1 (“What is the sentiment?”), D2 and E1 each matched 46 of Astra’s labels. We initially preferred D1 for simplicity. After an independent review, E1 led against Opus and matched one more article than D1 where the reviewers agreed. E1 also spells out the product decision. The margin is small.
 
 | Test | D1 | E1 |
 | --- | ---: | ---: |
@@ -79,7 +79,7 @@ Astra picked the main point and an acceptable detail for each of the original 25
 | S4 · Compare coverage | 20 | 25 | 24 | 25 | 19 | 8 | 30.8 |
 | S5 · News brief | 21 | 22 | 25 | 24 | 17 | 17 | 24.2 |
 
-The original 30-word screen favored S3 and S5. With no product word limit, S2 kept every main point and led on the four quality checks combined. In [summaries.csv](summaries.csv), use `pass_no_limit` for that result. The historical `ready` field also requires at most 30 whitespace-separated words. The five S2 issues were inferred causation (02), a profit figure (10), the scope of a fine change (15), reversed sequencing (16) and an unattributed company claim (25).
+The original 30-word screen favored S3 and S5. Without a word limit, S2 kept every main point and passed all four checks on 20 articles, one more than S4. The five candidates did not include the previous app prompt, so this test cannot measure improvement over that version. In [summaries.csv](summaries.csv), use `pass_no_limit` for that result. The historical `ready` field also requires at most 30 whitespace-separated words. The five S2 issues were inferred causation (02), a profit figure (10), the scope of a fine change (15), reversed sequencing (16) and an unattributed company claim (25).
 
 Every prompt turned a truncated £418m figure into total profit in article 10. Only the 22% increase was clear. [Removing the excerpt](without-excerpts.csv) fixed that example, but lost information such as Tehran's denial in 01. That separate, unblinded S3 check passed 18/25 against 17/25 with excerpts at the 30-word limit. Five improved and four worsened. Keep the excerpt. Removing only its unfinished final sentence remains untested.
 
