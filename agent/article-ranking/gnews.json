@@ -1,0 +1,724 @@
+{
+  "Tesla": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 60265,
+    "articles": [
+      {
+        "id": "63699058b79a70d6ce2e2348117ce9f6",
+        "title": "Why Elon Musk Never Got the Warren Buffett Investment He so Wanted",
+        "description": "Elon Musk openly wished for years that Warren Buffett, who died aged 96 on December 1, would invest in Tesla, but it was never a good fit.",
+        "content": "Elon Musk has done a lot of things, but he never won over Warren Buffett.\nThe Tesla and SpaceX CEO openly wished for years that the legendary investor, who died aged 96 last week, would invest in one of his companies.\nMusk hasn't yet commented on Buf... [4241 chars]",
+        "url": "https://www.businessinsider.com/elon-musk-warren-buffett-death-tesla-spacex-stock-investing-legacy-2026-12",
+        "image": "https://i.insider.com/6a85b8987e0482203ed1787b?width=1200&format=jpeg",
+        "publishedAt": "2026-12-13T11:45:01Z",
+        "lang": "en",
+        "source": {
+          "id": "458ddf355ab77631d3eb3dd84a0351b4",
+          "name": "Business Insider",
+          "url": "https://www.businessinsider.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "c99ef3980302a51a62a1dca37dfd7e14",
+        "title": "Elon Musk wanted an investment from Warren Buffett for years, but never got one. This is why.",
+        "description": "Elon Musk openly wished for years that Warren Buffett, who died aged 96 on December 1, would invest in Tesla, but it was never a good fit.",
+        "content": "Elon Musk never did secure Warren Buffett as a shareholder.\nMusk suggested Buffett invest in his companies and said he missed out by not doing so.\nBuffett, who died last week, favored steadier, more predictable businesses than Tesla or SpaceX.\nElon M... [4531 chars]",
+        "url": "https://www.newsbreak.com/business-insider-562169/5067228119184-elon-musk-wanted-an-investment-from-warren-buffett-for-years-but-never-got-one-this-is-why",
+        "image": "https://img.particlenews.com/img/id/1S087h_1I2rIeA000",
+        "publishedAt": "2026-12-13T11:45:01Z",
+        "lang": "en",
+        "source": {
+          "id": "b270331faaf20dc58f78e3a4fb5c2faf",
+          "name": "NewsBreak",
+          "url": "https://www.newsbreak.com",
+          "country": "us"
+        }
+      }
+    ]
+  },
+  "British Foreign Office": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 920,
+    "articles": [
+      {
+        "id": "6cb51fcd0e46445b13c3fcb8d85559e3",
+        "title": "in Israel PM Eisenkot to congratulate him; EU leaders hope for improved ties",
+        "description": "US President Donald Trump called newly sworn-in Israeli Prime Minister Gadi Eisenkot to congratulate him on taking office, an Israeli official told The Times of Israel. British Prime Minister Andy Burnham, German Chancellor Friedrich Merz, EU foreign policy chief Kaja Kallas and Palestinian Authority Vice President Hussein al-Sheikh also extended greetings, expressing hopes for improved relations and renewed efforts towards peace.",
+        "content": "Tel Aviv [Israel], December 11 (ANI): US President Donald Trump on Thursday (local time) called newly sworn-in Israeli Prime Minister Gadi Eisenkot to congratulate him on taking office, The Times of Israel reported, citing an Israeli official, as int... [5235 chars]",
+        "url": "https://www.tribuneindia.com/news/world/hell-do-great-job-trump-calls-newly-sworn-in-israel-pm-eisenkot-to-congratulate-him-eu-leaders-hope-for-improved-ties/",
+        "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTc0MWQwYTEwLWY0ZWUtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+        "publishedAt": "2026-12-10T23:07:14Z",
+        "lang": "en",
+        "source": {
+          "id": "c5725557f39c24c8b029ee39900a8406",
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "8e411f6c01720de85d41eb041e98855d",
+        "title": "British-Iranian taxi driver denies spying for Iran",
+        "description": "British-Iranian taxi driver denies spying on Foreign Office staff in a London national security case linked to Iran. Read more at straitstimes.com.",
+        "content": "LONDON – An Iranian-British man on Dec 10 denied spying on British foreign ministry staff while working as a taxi driver, with Tehran also rejecting the allegations.\nBritish Foreign Minister Ed Miliband summoned the Iranian ambassador, saying that he... [2939 chars]",
+        "url": "https://www.straitstimes.com/world/europe/british-iranian-taxi-driver-denies-spying-on-british-ministry-staff",
+        "image": "https://cassette.sphdigital.com.sg/image/straitstimes/2b4ed4b7a86d58934d3dc8925f1856b8639fe5ff32b352889a6762a54225ea19?t=og",
+        "publishedAt": "2026-12-10T03:20:00Z",
+        "lang": "en",
+        "source": {
+          "id": "72bbcd9c095a3d51c97cdda7a97dba31",
+          "name": "The Straits Times",
+          "url": "https://www.straitstimes.com",
+          "country": "sg"
+        }
+      },
+      {
+        "id": "e254f2b01e7d6713d0b50792ee2579a9",
+        "title": "British-Iranian taxi driver charged with spying for Iran, accused of surveilling UK foreign office staff",
+        "description": "A British-Iranian taxi driver has been charged under the National Security Act for allegedly spying for Iran by surveilling UK Foreign Office staff. The case has raised national security concerns.",
+        "content": "Siavash Rastinifard/Image: The Daily mail\nA 45-year-old British-Iranian taxi driver has been charged with spying for Iran under the National Security Act, BBC reported. Siavash Rastinifard, from Borehamwood in Hertfordshire, is accused of engaging in... [1787 chars]",
+        "url": "https://timesofindia.indiatimes.com/world/uk/british-iranian-taxi-driver-charged-with-spying-for-iran-accused-of-surveilling-uk-foreign-office-staff/articleshow/136595148.cms",
+        "image": "https://static.toiimg.com/thumb/msid-136595550,width-1280,height-720,imgsize-1226234,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-09T13:53:00Z",
+        "lang": "en",
+        "source": {
+          "id": "9a9a0fb79c70bbf499d39baca94921ae",
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "db3b7a48698d1e1a29ec37e3ca0b46bc",
+        "title": "Man charged with spying on U.K. government staff for Iran",
+        "description": "A 45-year-old British-Iranian man has been charged with spying on U.K. Foreign Office staff for Iran, prompting British authorities to summon Tehran's ambassador in London.",
+        "content": "A British-Iranian man has been charged with spying on U.K. government staff for Iran, authorities said Wednesday.\nSiavash Rastinifard, 45, from Hertfordshire, north of London, is accused of \"engaging in conduct that is likely to assist a foreign inte... [3467 chars]",
+        "url": "https://www.cbsnews.com/news/uk-iran-war-spying-man-charged-foreign-office/",
+        "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/09/97047b60-724d-4b72-a6d8-c46c24c844ea/thumbnail/1200x630/5e50be35dda0bfca09ad0c22c2ab30d8/gettyimages-2263795002.jpg",
+        "publishedAt": "2026-12-09T13:42:19Z",
+        "lang": "en",
+        "source": {
+          "id": "3a3847d645a619320aa3b3484581e395",
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "aade67a0a37b80524e8c6cc9fe103d3b",
+        "title": "British-Iranian national charged with carrying out surveillance on UK Foreign Office staff",
+        "description": "LONDON (AP) — Tensions between the U.K. and Iran deepened Wednesday after a British-Iranian dual national was charged with conducting surveillance on workers at",
+        "content": "LONDON (AP) — Tensions between the U.K. and Iran deepened Wednesday after a British-Iranian dual national was charged with conducting surveillance on workers at Britain’s Foreign Office.\nThe U.K. summoned Iran’s ambassador to the Foreign, Commonwealt... [2675 chars]",
+        "url": "https://wtop.com/world/2026/12/iranian-national-to-appear-in-london-court-to-face-charges-that-he-carried-out-surveillance-on-uk-government-staff/",
+        "image": "https://wtop.com/wp-content/uploads/2026/12/Britain_Iran_Court_71476-scaled.jpg",
+        "publishedAt": "2026-12-09T13:35:52Z",
+        "lang": "en",
+        "source": {
+          "id": "f0fc90dfc09bbf76d69b287e66a5d09d",
+          "name": "WTOP",
+          "url": "https://wtop.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "fa8e0c1a8c0c03ed3f83618e248a2e69",
+        "title": "UK-Iranian national in court charged with spying on UK Foreign Office staff",
+        "description": "By Sam TobinLONDON, Dec 9 (Reuters) - A British-Iranian dual national spied in Britain on UK Foreign Office staff at the behest of an Iran-based handler, prosecutors said on Wednesday, as he appeared in court charged under national security laws.Britain summoned Iran's ambassador in response to what is the latest in a series of security incidents in Britain involving Tehran, though police said the case was not connected to other recent investigations, including one at RAF Fairford, an airbase which had been used by US bombers.",
+        "content": "By Sam Tobin\nLONDON, Dec 9 (Reuters) - A British-Iranian dual national spied in Britain on UK Foreign Office staff at the behest of an Iran-based handler, prosecutors said on Wednesday, as he appeared in court charged under national security laws.\nBr... [2462 chars]",
+        "url": "https://www.al-monitor.com/originals/2026/12/uk-iranian-national-court-charged-spying-uk-foreign-office-staff",
+        "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-09T093051Z_1_LYNXMPEMB80RS_RTROPTP_3_UKRAINE-CRISIS-BRITAIN.JPG?h=c9f93661&itok=Zb00LwVR",
+        "publishedAt": "2026-12-09T13:32:10Z",
+        "lang": "en",
+        "source": {
+          "id": "df3038aaa802741cdad6eb4698aa1552",
+          "name": "Al-Monitor",
+          "url": "https://www.al-monitor.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "740256d16b84016ac7b067368e43688d",
+        "title": "U.K. blames Iran for July cyberattack, charges dual national with spying from inside Foreign Office",
+        "description": "The U.K. government said Wednesday that Iran likely carried out an international cyberattack in July that disrupted a British company. Separately, a British-Iranian dual national was charged with conducting surveillance on workers at Britain's Foreign Office.",
+        "content": "The U.K. government said Wednesday that Iran likely carried out an international cyberattack in July that disrupted a British company.\n\"Iranian state actors, highly likely carried out an offensive cyberattack against industrial devices around the wor... [3129 chars]",
+        "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788",
+        "image": "https://i.cbc.ca/ais/97a382b4-e763-4dff-9d24-18ff5fa32796,1796813413740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6048%2C3402%29%3BResize%3D620",
+        "publishedAt": "2026-12-09T12:45:19Z",
+        "lang": "en",
+        "source": {
+          "id": "8e6a3c91c14a7267c52e13a72ed4cdd6",
+          "name": "CBC.ca",
+          "url": "https://www.cbc.ca",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "0477340c82f74a3595226e823e283e3b",
+        "title": "Iranian national charged with carrying out surveillance on UK Foreign Office staff",
+        "description": "LONDON, Dec 9:  British prosecutors say a British-Iranian dual national will appear in a London court on Wednesday to face charges that he carried out surveillance on staff at the Foreign, Commonwealth and Development Office. The Crown Prosecution Service says...",
+        "content": "LONDON, Dec 9: British prosecutors say a British-Iranian dual national will appear in a London court on Wednesday to face charges that he carried out surveillance on staff at the Foreign, Commonwealth and Development Office.\nThe Crown Prosecution Ser... [1057 chars]",
+        "url": "https://www.dailyexcelsior.com/british-iranian-national-charged-with-carrying-out-surveillance-on-uk-foreign-office-staff/",
+        "image": "https://www.dailyexcelsior.com/sortd-service/imaginary/v22-01/jpg/large/high?url=cHVibGlzaC1kYWlseWV4Y2Vsc2lvci1jb20tcHJvZC1zb3J0ZC9tZWRpYTBiYjA1ZjgwLWYzYmUtMTFmMS04MGQ5LWYxMjM0ZDkwYTIyNS5qcGc=",
+        "publishedAt": "2026-12-09T10:48:16Z",
+        "lang": "en",
+        "source": {
+          "id": "28bc60a23a7bf89e60f893506992a3fe",
+          "name": "Daily Excelsior",
+          "url": "https://www.dailyexcelsior.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "5baf68ece430a7fa4b1c580fcb9f0279",
+        "title": "British-Iranian national charged with spying on UK Foreign Office staff",
+        "description": "British prosecutors say a British-Iranian dual national will appear in a London court on Wednesday to face charges that he carried out surveillance on staff at the Foreign, Commonwealth and Development Office.",
+        "content": "Community Guidelines\nWelcome to the New York Post Community!\nOur community is about connecting people through open and thoughtful conversations. We want our readers to share their views and exchange ideas in a safe space.\nIn order to do so, we've cre... [790 chars]",
+        "url": "https://nypost.com/2026/12/09/world-news/british-iranian-national-siavash-rastinifard-charged-with-spying-on-uk-foreign-office-staff/",
+        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151509421.jpg?quality=75&strip=all&w=1200",
+        "publishedAt": "2026-12-09T09:50:35Z",
+        "lang": "en",
+        "source": {
+          "id": "95a96a1867c4dac6f720e9d08d4c1b96",
+          "name": "New York Post",
+          "url": "https://nypost.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "21d67eaf8a33d2e1200b27049d52ecbc",
+        "title": "UK charges man for spying on Foreign office staff for Iran; summons ambassador",
+        "description": "A dual British-Iranian man has been charged under the National Security Act with spying for Iran after allegedly conducting surveillance on Foreign Office staff in the UK",
+        "content": "A dual British-Iranian man from Borehamwood, Hertfordshire, has been charged with spying for Iran according to British police.\nAuthorities say that Siavash Rastinifard, 45, is accused of engaging in conduct that is likely to assist a foreign intellig... [1623 chars]",
+        "url": "https://www.theweek.in/news/world/2026/12/09/escaped-tiger-spotted-for-fourth-time-on-video-in-vandalur-elephants-brought-to-track-cats-movements.html",
+        "image": "https://img.theweek.in/content/dam/week/week/news/middle-east/images/2025/6/11/Iran Israel spy.jpg",
+        "publishedAt": "2026-12-09T09:35:27Z",
+        "lang": "en",
+        "source": {
+          "id": "7ba4ac19a3c25ba844bbd220fe4c860a",
+          "name": "THE WEEK",
+          "url": "https://www.theweek.in",
+          "country": "in"
+        }
+      }
+    ]
+  },
+  "inflation": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 151305,
+    "articles": [
+      {
+        "id": "ecc4b19e61f42299a6e2215972eeb1d2",
+        "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+        "description": "Gold and silver may see consolidation as investors track US CPI data, the dollar, Fed guidance and monetary policy decisions by major central banks.",
+        "content": "Gold and silver may see consolidation as investors track US CPI data, the dollar, Fed guidance and monetary policy decisions by major central banks.\nGold and silver prices may remain volatile ahead of key US inflation data.| Image: Adobe Stock\nPress ... [3215 chars]",
+        "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
+        "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-04/07/thumb/fitandfill/1200X628/1775547549-1203.jpeg",
+        "publishedAt": "2026-12-13T14:14:10Z",
+        "lang": "en",
+        "source": {
+          "id": "44d394a4e765f82b49b452e4302a72b0",
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "b759f6b474e4e4c5275f92b6157164a5",
+        "title": "ECB set to close year with another rate hike amid higher inflation",
+        "description": "The European Central Bank (ECB) is expected to end a turbulent year with another interest rate hike on Thursday as it seeks to rein in higher inflation, while",
+        "content": "The European Central Bank (ECB) is expected to end a turbulent year with another interest rate hike on Thursday as it seeks to rein in higher inflation, while also preparing for a leadership change.\nThe Iran war energy shock, EU-U.S. trade tensions, ... [3375 chars]",
+        "url": "https://www.europesays.com/3440619/",
+        "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797171194.jpeg",
+        "publishedAt": "2026-12-13T14:13:11Z",
+        "lang": "en",
+        "source": {
+          "id": "ed23d65928efaec6669dd2212a773d9f",
+          "name": "EUROPE SAYS",
+          "url": "https://www.europesays.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "df780e1d556d059776ae73bfa508892a",
+        "title": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power",
+        "description": "The Federal Reserve hiked interest rates by 25 basis points as policymakers aim to return inflation to its 2% target, with PCE inflation at 3.8% as of October.",
+        "content": "Federal Reserve Chair Kevin Warsh discussed how inflation hits consumers and why it's important for the central bank to restore price stability by curbing inflation.\nThe Fed hiked the benchmark federal funds rate by 25 basis points on Wednesday as po... [2526 chars]",
+        "url": "https://www.foxbusiness.com/economy/fed-chair-kevin-warsh-says-rate-hike-aims-protect-americans-buying-power",
+        "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/08/0/0/fed-chair-kevin-warsh-july-01.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-13T14:00:53Z",
+        "lang": "en",
+        "source": {
+          "id": "1b97b25c0ec482f85326378f82f7f815",
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "61c76826cf4a3f488316df27d850b436",
+        "title": "Gold, silver face volatile week ahead of key US inflation print, Fed guidance",
+        "description": "Gold, silver face volatile week ahead of key US inflation print, Fed guidance",
+        "content": "New Delhi, Dec 13 (PTI) Gold and silver prices are likely to remain volatile next week as investors await the upcoming US inflation data, with the dollar and the Federal Reserve’s guidance expected to set the tone for the bullion market, analysts sai... [2869 chars]",
+        "url": "https://www.news18.com/agency-feeds/gold-silver-face-volatile-week-ahead-of-key-us-inflation-print-fed-guidance-10465211.html",
+        "image": "https://images.news18.com/ibnlive/uploads/2025/07/News18_Business_Section_Default_Image_1600x900-2025-07-454f4d093355309283e1b9f3be42698a-16x9.jpg",
+        "publishedAt": "2026-12-13T13:30:08Z",
+        "lang": "en",
+        "source": {
+          "id": "ca84296ef941bfa461f4239a2290cb99",
+          "name": "News18",
+          "url": "https://www.news18.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "53dd6d67cb95274d8e89eb95193d1dab",
+        "title": "November retail inflation may exceed 6.3% as food prices rise",
+        "description": "November's retail inflation is anticipated to reach 6.3% or higher, driven by rising food prices, marking the second consecutive month above the RBI's 6% tolerance threshold.",
+        "content": "Looks like your grocery bill might get a bit heavier, November's retail inflation is expected to come in at 6.3% or slightly higher, mainly because food prices keep climbing.\nThis follows October's CPI already breaking the 6% mark, and if this trend ... [480 chars]",
+        "url": "https://www.newsbytesapp.com/news/business/november-retail-inflation-may-exceed-63-as-food-prices-rise/tldr",
+        "image": "https://i.cdn.newsbytesapp.com/images/l144_15011797166354.jpg",
+        "publishedAt": "2026-12-13T12:53:35Z",
+        "lang": "en",
+        "source": {
+          "id": "eba2f6a49db29efc8343807ba675665f",
+          "name": "NewsBytes",
+          "url": "https://www.newsbytesapp.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "1fe3a1d30d6619daa794e2007f7ea6e0",
+        "title": "Food prices may push November retail inflation to 6.3% or higher",
+        "description": "November CPI likely 6.3%+ driven by food, risking RBI policy pause with persistent elevated inflation through mid-2027.",
+        "content": "Driven by rising food prices, November’s retail inflation is expected to come in at 6.3 per cent or slightly higher. The government will formally release the official data on Monday.\nRetail inflation based on the Consumer Price Index (CPI) crossed th... [2331 chars]",
+        "url": "https://www.thehindubusinessline.com/economy/food-prices-may-push-november-retail-inflation-to-63-or-higher/article71810640.ece",
+        "image": "https://bl-i.thgim.com/public/incoming/437j8f/article71810779.ece/alternates/LANDSCAPE_1200/INFLATION%20STANDALONE%20%20DELHI%202024_03_08_6.jpg",
+        "publishedAt": "2026-12-13T12:37:38Z",
+        "lang": "en",
+        "source": {
+          "id": "680f00482cbf9f314921fefd917871d9",
+          "name": "The Hindu Business Line",
+          "url": "https://www.thehindubusinessline.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "81afff447173459360daf1055f59f579",
+        "title": "Stock market outlook: Inflation data, crude oil and FII flows to guide markets this week",
+        "description": "Domestic inflation data, crude oil prices and foreign investor activity are expected to be the key factors influencing stock market trends this week, as",
+        "content": "After two weeks of gains, Sensex and Nifty look to inflation data for fresh direction (representative image)\nDomestic inflation data, crude oil prices and foreign investor activity are expected to be the key factors influencing stock market trends th... [3488 chars]",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/stock-market-outlook-inflation-data-crude-oil-and-fii-flows-to-guide-markets-this-week/articleshow/136700972.cms",
+        "image": "https://static.toiimg.com/thumb/msid-136701202,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-13T12:36:00Z",
+        "lang": "en",
+        "source": {
+          "id": "9a9a0fb79c70bbf499d39baca94921ae",
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "8e0f56aad5518a31e31fbbad492f0d27",
+        "title": "D-FW Business Datebook: G20, wholesale prices and caroling cops",
+        "description": "From the G20 summit in Florida to new inflation data, housing reports and Texas unemployment figures, here are the top business events to watch this week.",
+        "content": "Monday, Dec. 14\nThe eyes of the financial world will be on Doral, Fla., this week as President Donald Trump welcomes international business and economic leaders to his home state for the G20 Leaders Summit. The U.S. delegation has high hopes of exert... [1545 chars]",
+        "url": "https://www.dallasnews.com/business/article/d-fw-business-datebook-g20-wholesale-prices-22570986.php",
+        "image": "https://s.hdnux.com/photos/01/61/22/52/29698749/5/rawImage.jpg",
+        "publishedAt": "2026-12-13T12:00:00Z",
+        "lang": "en",
+        "source": {
+          "id": "43ce1d937b6aed9ea231b649cb2b7b4b",
+          "name": "The Dallas Morning News",
+          "url": "https://www.dallasnews.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "d544196351ffbc00ac910db53ab09a4f",
+        "title": "DWP confirms new £805 payment for PIP claimants",
+        "description": "It has been announced the benefit will increase with inflation next year.",
+        "content": "The Department for Work and Pensions (DWP) has confirmed that the maximum Personal Independence Payment (PIP) award will rise to £805 next year. The latest figures show that over four million people claim the benefit, which is designed to help with t... [2950 chars]",
+        "url": "https://www.express.co.uk/finance/personalfinance/2272785/dwp-confirms-payment-pip-claimants",
+        "image": "https://cdn.images.express.co.uk/img/dynamic/23/1200x630/7266232.jpg",
+        "publishedAt": "2026-12-13T11:17:00Z",
+        "lang": "en",
+        "source": {
+          "id": "c97ef3cad273a1993c998ca7ddcc5212",
+          "name": "Daily Express",
+          "url": "https://www.express.co.uk",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "58c09cd0366cb585ff4dd3cd718704a0",
+        "title": "Quarterly EU Economic Update: Resilience, Security, and Growth",
+        "description": "The European Commission’s upcoming Economic Forecast, scheduled for release at the end of November, will outline the outlook for growth, inflation,",
+        "content": "In this next installment of our Quarterly EU Economic Update, our speakers will unpack the key findings of the forthcoming Forecast, including:\n• Updated expectations for Euro Area growth, inflation, and labor market performance\n• The evolving impact... [2389 chars]",
+        "url": "https://www.europesays.com/3440334/",
+        "image": "https://www.europesays.com/wp-content/uploads/2026/11/1795553288.jpeg",
+        "publishedAt": "2026-12-13T11:15:19Z",
+        "lang": "en",
+        "source": {
+          "id": "ed23d65928efaec6669dd2212a773d9f",
+          "name": "EUROPE SAYS",
+          "url": "https://www.europesays.com",
+          "country": "us"
+        }
+      }
+    ]
+  },
+  "Netflix": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 155814,
+    "articles": [
+      {
+        "id": "e4106731e4108a814912bc4558ca6544",
+        "title": "Netflix’s Response To Disney’s $175 Million Streaming Hit Is A 12-Episode Must-Watch Series",
+        "description": "Netflix has its own version of one of the best Pixar movies of the last decade, in the form of a one-season, twelve-episode anime with no filler.",
+        "content": "Although it flew largely under the radar, Netflix beat Disney to a fan-favorite concept by two years, with a very different approach to a similar premise. After a legendary streak of successes in the 1990s and the 2000s, Pixar has delivered several m... [4217 chars]",
+        "url": "https://screenrant.com/netflix-response-turning-red-bna/",
+        "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/pixar-s-most-famous-characters-gather-in-disney-infinity-art.jpg?w=1600&h=900&fit=crop",
+        "publishedAt": "2026-12-13T14:00:17Z",
+        "lang": "en",
+        "source": {
+          "id": "6b8b6fae575a37200ef9ef50109518f5",
+          "name": "Screen Rant",
+          "url": "https://screenrant.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "bff8e8a7c5af3f3e0578599a10987416",
+        "title": "End of era on US television: Netflix reportedly wins $4 billion bid for 2030 and 2034 men's World Cups, leaving Fox Sports fuming",
+        "description": "Netflix has reportedly outbid Fox Sports and Amazon for U.S. rights to the 2030 and 2034 FIFA Men's World Cups in a deal valued at $3.75 billion to $4 billion.",
+        "content": "The FIFA World Cup 2026 trophy is displayed during a press event organized by Global Citizen and FIFA to announce the FIFA World Cup Final Halftime Show in New York City, U.S., May 14, 2026.\nThe way American fans watch the biggest tournament in world... [3404 chars]",
+        "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/end-of-era-on-us-television-netflix-reportedly-wins-4-billion-bid-for-2030-and-2034-mens-world-cups-leaving-fox-sports-fuming/articleshow/136701498.cms",
+        "image": "https://static.toiimg.com/thumb/msid-136701624,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-13T13:23:00Z",
+        "lang": "en",
+        "source": {
+          "id": "9a9a0fb79c70bbf499d39baca94921ae",
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "f0bffc0ed715a5d7752e9328f2d9ec1d",
+        "title": "Tantara tops Netflix Korea charts despite criticism around Song Hye",
+        "description": "Netflix's Tantara has climbed to the No 1 position on South Korea's daily series chart, even as its opening episodes attract criticism over scenes involving child actors. The delayed appearance of Song Hye-kyo and Gong Yoo has also become a talking point.",
+        "content": "Netflix's Korean series Tantara has secured the No. 1 position on the platform's daily series rankings in South Korea, just a day after its premiere. However, the show's opening episodes have also sparked debate among viewers, with some questioning i... [3463 chars]",
+        "url": "https://www.indiatvnews.com/entertainment/korean/tantara-tops-netflix-korea-charts-despite-criticism-around-song-hye-kyo-and-gong-yoo-s-late-appearance-2026-12-13-1061750",
+        "image": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/12/file-image-2026-12-13t183744-1797167238.jpg",
+        "publishedAt": "2026-12-13T13:07:40Z",
+        "lang": "en",
+        "source": {
+          "id": "143b993b193f72147f3de29ebcfbf505",
+          "name": "India TV News",
+          "url": "https://www.indiatvnews.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "7cecb8b9adee0760614e105503ee4e61",
+        "title": "Ant and Dec 'sign mega money Netflix deal' to produce 'glamorous' new dating series",
+        "description": "It is claimed Ant and Dec have signed up with ITV rivals Netflix to produce a new dating show, which is said to be a major departure from anything they've done before",
+        "content": "It is claimed Ant and Dec have signed up with ITV rivals Netflix to produce a new dating show, which is said to be a major departure from anything they've done before\nAnt and Dec have bagged a mega money deal with Netflix to produce a new dating show... [2596 chars]",
+        "url": "https://www.mirror.co.uk/tv/tv-news/ant-dec-sign-mega-money-37972888",
+        "image": "https://i2-prod.mirror.co.uk/article37954359.ece/ALTERNATES/s1200d/0_Im-a-Celebrity-Get-Me-Out-of-Here-TV-show-Series-25-Show-1-Australia-16-Nov-2025.jpg",
+        "publishedAt": "2026-12-13T12:40:33Z",
+        "lang": "en",
+        "source": {
+          "id": "105bb16685822879671e4bad332aeec9",
+          "name": "The Mirror",
+          "url": "https://www.mirror.co.uk",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "0d78f7e6dd3e42dd4284ab41f4b67c40",
+        "title": "AnnaSophia Robb, Jonah Hauer-King to Star in Netflix Film 'Accidentally in Love'",
+        "description": "Henry Rowley also joins the cast of the romantic comedy based on Kara McDowell's novel 'This Might Get Awkward'.",
+        "content": "Los Angeles, Dec 13 (PTI) Actors AnnaSophia Robb and Jonah Hauer-King are set to feature in \"Accidentally in Love\" alongside Henry Rowley. The film is based on Kara McDowell's novel \"This Might Get Awkard\" and revolves around an Italian town saves a ... [946 chars]",
+        "url": "https://www.deccanchronicle.com/entertainment/hollywood/annasophia-robb-jonah-hauer-king-to-star-in-netflix-film-accidentally-in-love-2013511",
+        "image": "https://www.deccanchronicle.com/h-upload/2026/12/13/2125991-capture.jpg",
+        "publishedAt": "2026-12-13T12:16:35Z",
+        "lang": "en",
+        "source": {
+          "id": "214d496d625fc657723cf4da80cff8ce",
+          "name": "Deccan Chronicle",
+          "url": "https://www.deccanchronicle.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "172ebd2237b1d69b5674b9a2fc3f0ab6",
+        "title": "How to download TV shows and movies on Netflix to watch offline: A step-by-step guide",
+        "description": "Netflix lets you download TV shows and movies on your smartphone or tablet so you can watch them without an internet connection.",
+        "content": "How to download TV shows and movies on Netflix\nNetflix lets you download TV shows and movies on your smartphone or tablet so you can watch them without an internet connection. This can come in handy when you are travelling, commuting or in a place wi... [2114 chars]",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-tips/how-to-download-tv-shows-and-movies-on-netflix-to-watch-offline-a-step-by-step-guide/articleshow/136700148.cms",
+        "image": "https://static.toiimg.com/thumb/msid-136700230,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-13T11:44:00Z",
+        "lang": "en",
+        "source": {
+          "id": "9a9a0fb79c70bbf499d39baca94921ae",
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "859bfec3a3bd6481548a5883f50907e2",
+        "title": "Purists are mad. The new Pride and Prejudice is fun",
+        "description": "With Olivia Colman’s Mrs Bennet and lively sister dynamics, Dolly Alderton’s Netflix adaptation makes the Jane Austen classic feel fresh and inviting.",
+        "content": "Alderton’s Longbourn, the Bennet family home, looks like a house with five daughters. Kitty and Lydia’s bedroom is full of drawings they’ve made of each other and the names of boys they fancy. They even steal each other’s shoe roses before a ball. Th... [3642 chars]",
+        "url": "https://theprint.in/opinion/pov/pride-and-prejudice-netflix-dolly-alderton-jane-austen/3125425/",
+        "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/PP-1.png",
+        "publishedAt": "2026-12-13T11:43:31Z",
+        "lang": "en",
+        "source": {
+          "id": "34cc62608b4607dc3a776802caadb7bd",
+          "name": "ThePrint",
+          "url": "https://theprint.in",
+          "country": "in"
+        }
+      },
+      {
+        "id": "131cf6163ded22fc781072b65c066599",
+        "title": "Quote of the day on love by Kahlil Gibran: “Let there be spaces in your togetherness, and let the winds of the heavens dance between you”; Why healthy relationships need personal space, individuality",
+        "description": "Most people picture closeness as two lives pressed tightly together. Kahlil Gibran saw it differently. His line, \"Let there be spaces in your togetherness,\" suggests that love lasts when two people are close but not merged. It is an old idea, and it fits today's couples who share a phone plan, a calendar and a Netflix password, yet sometimes forget they are still two separate people.",
+        "content": "News\nRelationships News\nQuote of the day on love by Kahlil Gibran: “Let there be spaces in your togetherness, and let the winds of the heavens dance between you”; Why healthy relationships need personal space, individuality and the freedom to grow wi... [3514 chars]",
+        "url": "https://timesofindia.indiatimes.com/relationships/quote-of-the-day-on-love-by-kahlil-gibran-let-there-be-spaces-in-your-togetherness-and-let-the-winds-of-the-heavens-dance-between-you-why-healthy-relationships-need-personal-space-individuality-and-the-freedom-to-grow-without-growing-apart/photostory/136699669.cms",
+        "image": "https://static.toiimg.com/thumb/msid-136699702,width-1280,height-720,imgsize-28964,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+        "publishedAt": "2026-12-13T11:18:03Z",
+        "lang": "en",
+        "source": {
+          "id": "9a9a0fb79c70bbf499d39baca94921ae",
+          "name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "85017ea63eca03d8421e7cdafddebe59",
+        "title": "Travel Thriller Is One of the Best Sci",
+        "description": "Watch Rian Johnson’s Looper on Netflix. Joseph Gordon-Levitt plays a hit man ordered to kill his future self, played by Bruce Willis.",
+        "content": "Bruce Willis has played some of the most iconic action heroes in Hollywood history. Whether he's taking down a gang of thieves in Die Hard, saving the world in Armageddon, or traveling through time to prevent an apocalyptic future in 12 Monkeys, Will... [5067 chars]",
+        "url": "https://www.polygon.com/looper-sci-fi-thriller-bruce-willis-netflix/",
+        "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/looper-2.jpg?w=1600&h=900&fit=crop",
+        "publishedAt": "2026-12-13T11:00:17Z",
+        "lang": "en",
+        "source": {
+          "id": "812689d196c4f757f8cd7c93422c4f09",
+          "name": "Polygon",
+          "url": "https://www.polygon.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "de76bd50d8ce310249cb02a2ecec3d57",
+        "title": "TV Licence update as BBC DG says '80per cent who pay could pay less'",
+        "description": "Matt Brittin has had his say on the 'Netflix tax' and household levy ideas",
+        "content": "The BBC's director-general Matt Brittin says he welcomes the idea that 80 per cent of people who currently pay for a TV Licence will pay less - while everyone in the country will have to pay.The public broadcaster’s charter is up for renewal, and min... [2928 chars]",
+        "url": "https://www.bristolpost.co.uk/news/uk-world-news/tv-licence-update-bbc-dg-11278357",
+        "image": "https://i2-prod.devonlive.com/news/uk-world-news/article11278361.ece/ALTERNATES/s1200/0_GettyImages-2308288958.jpg",
+        "publishedAt": "2026-12-13T10:39:03Z",
+        "lang": "en",
+        "source": {
+          "id": "5c2044417247ef708f41c539b26a51d4",
+          "name": "Bristol Post",
+          "url": "https://www.bristolpost.co.uk",
+          "country": "gb"
+        }
+      }
+    ]
+  },
+  "Champions League": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 96388,
+    "articles": [
+      {
+        "id": "09533928a50db775177b541a679500cf",
+        "title": "Laporta lays down the gauntlet: 'We want to win the Champions League at any cost'",
+        "description": "Barcelona president Joan Laporta has insisted that winning the Champions League has become Barca's biggest objective this season. Europe has become an obsession at Barcelona.",
+        "content": "Barcelona president Joan Laporta has insisted that winning the Champions League has become Barca's biggest objective this season.\nEurope has become an obsession at Barcelona. It grips every corner of the club, from the president down to the last supp... [2493 chars]",
+        "url": "https://www.yardbarker.com/soccer/articles/laporta_lays_down_the_gauntlet_we_want_to_win_the_champions_league_at_any_cost/s1_17790_44705140",
+        "image": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
+        "publishedAt": "2026-12-13T11:23:14Z",
+        "lang": "en",
+        "source": {
+          "id": "8d71923b22fd94776aed4dd1c611fd91",
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "c85c3a8e1f94c2e61e3d7595c545097e",
+        "title": "Gurugram Gurus gear up for Kabaddi Champions League with a formidable 16",
+        "description": "Gurugram Gurus, a franchise competing in the Kabaddi Champions League (KCL), have assembled a 16-member squad featuring a balanced combination of experienced players and emerging talent as they prepare for the upcoming competition.",
+        "content": "Gurugram (Haryana) [India], December 13 (ANI): Gurugram Gurus, a franchise competing in the Kabaddi Champions League (KCL), have assembled a 16-member squad featuring a balanced combination of experienced players and emerging talent as they prepare f... [2499 chars]",
+        "url": "https://www.tribuneindia.com/news/sports/gurugram-gurus-gear-up-for-kabaddi-champions-league-with-a-formidable-16-member-squad/",
+        "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTdjNDU5YzQwLWY2ZTAtMTFmMS1iZjgyLTViMTFiMDUyNWMyNy5qcGc=",
+        "publishedAt": "2026-12-13T10:32:17Z",
+        "lang": "en",
+        "source": {
+          "id": "c5725557f39c24c8b029ee39900a8406",
+          "name": "The Tribune",
+          "url": "https://www.tribuneindia.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "237a56ea6910e61047b1fa8bbe1e97c4",
+        "title": "Gurugram Gurus gear up for Kabaddi Champions League with formidable squad",
+        "description": "Gurugram Gurus gear up for Kabaddi Champions League with formidable squad - Gurugram Gurus, a franchise competing in the Kabaddi Champions League (KCL), have assembled a 16-member squad featuring a balanced ... Get Latest News on Other Sports only on lokmattimes.com",
+        "content": "Gurugram Gurus, a franchise competing in the Kabaddi Champions League (KCL), have assembled a 16-member squad featuring a balanced combination of experienced players and emerging talent as they prepare for the upcoming competition.\nUnder the guidance... [2529 chars]",
+        "url": "https://www.lokmattimes.com/other-sports/gurugram-gurus-gear-up-for-kabaddi-champions-league-with-formidable-squad-a001-w01/",
+        "image": "https://d3pc1xvrcw35tl.cloudfront.net/ln/feedImages/1200x900/ANI-20261213103101_202612.jpg",
+        "publishedAt": "2026-12-13T10:31:12Z",
+        "lang": "en",
+        "source": {
+          "id": "f2ddccedc9e60d844e7a1045928cad48",
+          "name": "Lokmat Times",
+          "url": "https://www.lokmattimes.com",
+          "country": "in"
+        }
+      },
+      {
+        "id": "ff9b219dd2599800e5eb40a2993a1f59",
+        "title": "All roads lead to the final of the century: Real Madrid and Barcelona face an unprecedented opportunity",
+        "description": "This season's Champions League appears to be opening the door to a possibility European football has long waited for, with Real Madrid and Barcelona establishing themselves at the top of the league phase with two rounds remaining.",
+        "content": "This season's Champions League appears to be opening the door to a possibility European football has long waited for, with Real Madrid and Barcelona establishing themselves at the top of the league phase with two rounds remaining.\nSix games in, Real ... [7173 chars]",
+        "url": "https://www.yardbarker.com/soccer/articles/all_roads_lead_to_the_final_of_the_century_real_madrid_and_barcelona_face_an_unprecedented_opportunity/s1_17790_44704953",
+        "image": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
+        "publishedAt": "2026-12-13T09:22:51Z",
+        "lang": "en",
+        "source": {
+          "id": "8d71923b22fd94776aed4dd1c611fd91",
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "45ea7f9953015e49ab8563218a1f9496",
+        "title": "Arsenal vs. Bournemouth Predictions: Gunners Aiming to Escape Slump",
+        "description": "The Premier League champions added a thumping defeat to Real Madrid to their streak of draws.",
+        "content": "Having suffered a chastening Champions League defeat to Real Madrid on Wednesday, Arsenal welcome Bournemouth to Emirates Stadium this weekend aiming to secure their first win in over a month.\nMikel Arteta had hoped for a statement performance from h... [3002 chars]",
+        "url": "https://www.si.com/soccer/arsenal-vs-bournemouth-predictions-premier-league-12-13-26",
+        "image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1919,h_1079/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01m9gaedtpvw0jcskjsw.jpg",
+        "publishedAt": "2026-12-13T01:00:00Z",
+        "lang": "en",
+        "source": {
+          "id": "9965770f36f6de1ea190915236ad98eb",
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "38d90c2c14f4834dc1561d0a02a51f60",
+        "title": "Man City and Man United frustrated by WSL draws",
+        "description": "MANCHESTER CITY failed to win again in the Women’s Super League as they were held to a 2-2 draw by lowly Crystal Palace.The defending champions suffered back-to-back losses ahead of the international break and they now trail Chelsea by four points after another disappointing afternoon.Abbie Larkin was the hero for Palace, twice cancelling out City goals, first from Laura Blindkilde Brown and then a contested second that saw Mary Fowler’s shot appear to cross the line before it was bundled in by Carlotta Wamser using her arm.",
+        "content": "MANCHESTER CITY failed to win again in the Women’s Super League as they were held to a 2-2 draw by lowly Crystal Palace.\nThe defending champions suffered back-to-back losses ahead of the international break and they now trail Chelsea by four points a... [621 chars]",
+        "url": "https://morningstaronline.co.uk/article/back-man-city-man-united-frustrated-wsl-draws",
+        "image": "https://morningstaronline.co.uk/sites/default/files/styles/wide/public/2026-12/Crystal%20Palace%E2%80%99s%20Abbie%20Larkin%20%28right%29%20wsl%20game%20Barclays%20Women%E2%80%99s%20Super%20League%20match%20360%20Engage%20Stadium%2C%20Sutton%2C%20December%2013%2C%202026.jpg.webp?itok=q0VY94Qa",
+        "publishedAt": "2026-12-13T00:00:00Z",
+        "lang": "en",
+        "source": {
+          "id": "6e38967e862de6c07c77ef45d72183a4",
+          "name": "The Morning Star",
+          "url": "https://morningstaronline.co.uk",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "d98cedcfe24444d860b4f31afa6a7658",
+        "title": "Fabregas: ‘Como find new ways to win, 4-5 years ahead of schedule’",
+        "description": "Cesc Fabregas notes Como’s comeback victory over Bologna showed ‘new ways of winning and different solutions,’ but warns they are in the Champions League",
+        "content": "Cesc Fabregas notes Como’s comeback victory over Bologna showed ‘new ways of winning and different solutions,’ but warns they are in the Champions League ‘four or five years ahead of schedule.’\nThe Lariani were starting to worry that the goal drought... [3725 chars]",
+        "url": "https://www.yardbarker.com/soccer/articles/fabregas_como_find_new_ways_to_win_4_5_years_ahead_of_schedule/s1_17344_44703500",
+        "image": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
+        "publishedAt": "2026-12-12T23:52:36Z",
+        "lang": "en",
+        "source": {
+          "id": "8d71923b22fd94776aed4dd1c611fd91",
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "2cdcff09424243f2f08ce40b3948bb25",
+        "title": "Gary Neville says Chelsea duo Cole Palmer and Morgan Rogers must build on Man City goals after difficult week",
+        "description": "Morgan Rogers and Cole Palmer both scored in Chelseas 3-3 draw against Man City following a difficult week, with the pair reportedly having been escorted out of a London hotel in the early hours of Monday morning; Gary Neville believes they hold the key to Chelseas Champions League fate",
+        "content": "Gary Neville has described Cole Palmer and Morgan Rogers as \"special talents\" but believes the Chelsea pair must now build on their goals against Man City and put together a consistent run of attacking performances after a difficult week off the pitc... [6935 chars]",
+        "url": "https://www.skysports.com/football/news/13623223/gary-neville-says-chelsea-duo-cole-palmer-and-morgan-rogers-must-build-on-man-city-goals-after-difficult-week",
+        "image": "https://e0.365dm.com/26/12/1600x900/skysports-palmer-rogers_7431736.jpg?20261213075919&outputformat=webp",
+        "publishedAt": "2026-12-12T21:49:00Z",
+        "lang": "en",
+        "source": {
+          "id": "976dfe1cd9cb08826eabfef93ffc6da9",
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "def5ea37fbaedb42f5974d97a1f75f65",
+        "title": "Karim Adeyemi involved in three goals as Barcelona claim another emphatic win",
+        "description": "Barcelona continued their impressive run with Karim Adeyemi playing a key role. Four days after their 2-1 win over Manchester City in a Champions League heavyweight clash, Hansi Flick's side proved too strong for bottom club FC Malaga.",
+        "content": "Barcelona continued their impressive run with Karim Adeyemi playing a key role. Four days after their 2-1 win over Manchester City in a Champions League heavyweight clash, Hansi Flick's side proved too strong for bottom club FC Malaga.\nBarcelona domi... [1739 chars]",
+        "url": "https://www.yardbarker.com/soccer/articles/karim_adeyemi_involved_in_three_goals_as_barcelona_claim_another_emphatic_win/s1_17790_44703034",
+        "image": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
+        "publishedAt": "2026-12-12T21:30:37Z",
+        "lang": "en",
+        "source": {
+          "id": "8d71923b22fd94776aed4dd1c611fd91",
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com",
+          "country": "us"
+        }
+      },
+      {
+        "id": "6af8ce76e0c9473e61d872843c47cad9",
+        "title": "Fabregas: ‘Como learning curve, new Chalobah role provides stability’",
+        "description": "Cesc Fabregas explains Trevoh Chalobah’s new Como position, Martin Baturina fitness, and how ‘the process is different’ preparing for Bologna when in the Champions League.",
+        "content": "Cesc Fabregas explains Trevoh Chalobah’s new Como position, Martin Baturina fitness, and how ‘the process is different’ preparing for Bologna when in the Champions League.\nIt kicks off at the Stadio Sinigaglia at 19.45 GMT (20.45 CET).\nYou can follow... [2058 chars]",
+        "url": "https://www.yardbarker.com/soccer/articles/fabregas_como_learning_curve_new_chalobah_role_provides_stability/s1_17344_44702576",
+        "image": "https://us-west-2-gw-2.yardbarker.com/images/yb_white_on_black_medium.jpg",
+        "publishedAt": "2026-12-12T19:27:51Z",
+        "lang": "en",
+        "source": {
+          "id": "8d71923b22fd94776aed4dd1c611fd91",
+          "name": "Yardbarker",
+          "url": "https://www.yardbarker.com",
+          "country": "us"
+        }
+      }
+    ]
+  }
+}
