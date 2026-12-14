@@ -14,6 +14,8 @@ from . import db
 from .analysis import Analysis, analyze, recommend
 from .models import AnalysisPage, Search, SearchPage
 
+logger = logging.getLogger(__name__)
+
 Limit = Annotated[int, Query(ge=1, le=50)]
 Before = Annotated[int | None, Query(gt=0, le=2**63 - 1)]
 RowId = Annotated[int, Path(gt=0, le=2**63 - 1)]
@@ -23,8 +25,6 @@ QUERY_ERROR = "Enter a search term of 1 to 200 characters."
 
 class ErrorResponse(BaseModel):
     detail: str
-
-logger = logging.getLogger(__name__)
 
 
 @asynccontextmanager

@@ -43,20 +43,22 @@ def initialize():
                 recommended boolean NOT NULL DEFAULT false
             );
 
-            -- Upgrade databases created before article recommendations.
-            ALTER TABLE search_results
-                ADD COLUMN IF NOT EXISTS recommended boolean NOT NULL DEFAULT false;
             CREATE INDEX IF NOT EXISTS results_by_search ON search_results (search_id, result_id);
         """)
 
         # ALTER TABLE takes an exclusive lock even with IF NOT EXISTS. Only run
-        # the migration once, so restarts don't wait for an active analysis.
-        has_cursor = db.execute("""
-            SELECT 1 FROM information_schema.columns
+        # each migration once, so restarts don't wait for active readers.
+        columns = db.execute("""
+            SELECT table_name, column_name FROM information_schema.columns
             WHERE table_schema = current_schema()
-              AND table_name = 'analyses' AND column_name = 'id'
-        """).fetchone()
-        if has_cursor is None:
+              AND table_name IN ('analyses', 'search_results')
+        """).fetchall()
+        if ("search_results", "recommended") not in columns:
+            db.execute("""
+                ALTER TABLE search_results
+                    ADD COLUMN IF NOT EXISTS recommended boolean NOT NULL DEFAULT false;
+            """)
+        if ("analyses", "id") not in columns:
             db.execute("""
                 ALTER TABLE analyses ADD COLUMN IF NOT EXISTS id bigint GENERATED ALWAYS AS IDENTITY;
                 CREATE UNIQUE INDEX IF NOT EXISTS analyses_by_id ON analyses (id);
