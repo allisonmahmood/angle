@@ -11,3 +11,9 @@ Angle searches GNews, summarizes each article and labels its tone as positive, n
 Click **Search** to fetch up to ten articles in English. Each new article uses one GPT-6 Luna Responses call for the summary and one Decisions call for sentiment. Both read the headline, description, and available excerpt.
 
 Try the API at [localhost:8000/docs](http://localhost:8000/docs). `POST /api/analyses?query=example` runs a search and `GET /api/analyses` returns the saved history.
+
+## Railway
+
+Railway deploys `main` automatically. Edit [railpack.json](railpack.json) to change the Node and Bun versions or the command that serves Reflex on Railway's `PORT`.
+
+Keep the custom start command and `RAILPACK_PACKAGES` unset in Railway so the repo controls both. Set the health check to `/ping` and keep `DATABASE_URL`, `GNEWS_API_KEY`, `OPENAI_API_KEY` and `REFLEX_SECRET_KEY` in Railway.
