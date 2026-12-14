@@ -1,7 +1,13 @@
 # Angle
 
-Search GNews by keyword and select an article to analyze. A language model summarizes the headline, description, and excerpt, while a decision model classifies the tone of that same text as positive, neutral, or negative. Angle saves the results in PostgreSQL so you can scroll through past headlines, summaries, and sentiment labels.
+Angle searches GNews, summarizes each article and labels its tone as positive, neutral or negative. It saves results in PostgreSQL so you can scroll through past analyses and reuse them when the same article turns up again.
 
 ## Local setup
 
-Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run `uv sync` from the repository root. This sets up Python 3.14.11 and the locked dependencies.
+1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and start PostgreSQL with an empty database.
+2. Copy `.env.example` to `.env`. Add your GNews and OpenAI keys and the PostgreSQL connection URL.
+3. Run `uv run reflex run` and open [localhost:3000](http://localhost:3000). Angle creates the table on startup.
+
+Click **Search** to fetch up to ten articles in English. Each new article uses one GPT-6 Luna Responses call for the summary and one Decisions call for sentiment. Both read the headline, description, and available excerpt.
+
+Try the API at [localhost:8000/docs](http://localhost:8000/docs). `POST /api/analyses?query=example` runs a search and `GET /api/analyses` returns the saved history.
