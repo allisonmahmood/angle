@@ -10,6 +10,8 @@ The selected prompt is `recommendation` in [prompts.toml](../../prompts.toml). I
 
 > Pick the article that best reports what happened about the search topic. Prefer a specific development with enough facts to judge its impact, even if mixed or neutral. Avoid passing mentions, opinion, speculation and how-to pieces. Judge the news, not how emotional the writing is.
 
+[The runner](run.py) sent `input` as a JSON string shaped like `{"search": "...", "articles": [{"id": "1", "headline": "...", "description": "..."}]}`. The choice values were the same one-based strings as the displayed IDs (`"1"`, `"2"`, …). They refer to positions on that page, independent of GNews article IDs.
+
 A single call for ten articles took **131 ms median and 266 ms p95** across 132 requests. These are SDK timings on a reused client. Excluding the two-article Tesla page also excluded the first call of each run. Angle created a new client per search at the time of testing, so the first decision in a search could take longer. GNews, summaries, sentiment and UI time are separate.
 
 ## What Luna picked

@@ -44,13 +44,26 @@ for run in ("grouped", "event", "headlines"):
 assert picks["event/event"].keys() == targets.keys()
 assert all(len(orders) == 3 for orders in picks["event/event"].values())
 assert picks["grouped/event"] == picks["event/event"]
-print("\nMatches in original, reversed and shuffled order. Stable = same article all three times.")
-for name, results in picks.items():
-    print(name)
-    for group, queries in [("GNews", real), ("Mock", mocks), ("All", real | mocks)]:
-        hits = [sum(results[q][i] in targets[q] for q in queries) for i in range(3)]
-        stable = sum(len(set(results[q])) == 1 for q in queries)
-        print(f"  {group} ({len(queries)}) {hits}   stable {stable}")
+
+rules = {
+    "first": "First result",
+    "grouped/basic": "Basic sentiment question",
+    "grouped/coverage": "Compare coverage",
+    "headlines/event": "Event, headlines only",
+    "event/event": "Event, headlines and descriptions",
+}
+scored = real | mocks
+print("\n| Selection rule | GNews, original | Synthetic, original | All, reversed | All, shuffled | Same article in all orders |")
+print("| --- | ---: | ---: | ---: | ---: | ---: |")
+for name, label in rules.items():
+    results = picks[name]
+    cells = [label]
+    for queries, index in [(real, 0), (mocks, 0), (scored, 1), (scored, 2)]:
+        hits = sum(results[q][index] in targets[q] for q in queries)
+        cells.append(f"{hits}/{len(queries)}")
+    stable = sum(len(set(results[q])) == 1 for q in scored)
+    cells.append(f"{stable}/{len(scored)}")
+    print("| " + " | ".join(cells) + " |")
 
 stable_sets = sum(a == b == c for a, b, c in top_three.values())
 print("Stable top-three sets from event probabilities", stable_sets, "of", len(top_three))
