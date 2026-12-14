@@ -130,6 +130,7 @@ class SearchTests(unittest.TestCase):
         decision.answers = [Mock(type="choice", choice="1")]
         repeated = self.search()
         self.assertNotEqual(page["id"], repeated["id"])
+        self.assertTrue(repeated["results"][0]["recommended"])
         self.assertEqual(repeated["results"][1]["analysis"], result)
         self.assertFalse(repeated["results"][1]["recommended"])
 

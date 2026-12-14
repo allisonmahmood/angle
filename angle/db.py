@@ -39,10 +39,13 @@ def initialize():
                 result_id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
                 search_id bigint NOT NULL REFERENCES searches(id),
                 article_id text NOT NULL,
-                article jsonb NOT NULL
+                article jsonb NOT NULL,
+                recommended boolean NOT NULL DEFAULT false
             );
 
-            ALTER TABLE search_results ADD COLUMN IF NOT EXISTS recommended boolean NOT NULL DEFAULT false;
+            -- Upgrade databases created before article recommendations.
+            ALTER TABLE search_results
+                ADD COLUMN IF NOT EXISTS recommended boolean NOT NULL DEFAULT false;
             CREATE INDEX IF NOT EXISTS results_by_search ON search_results (search_id, result_id);
         """)
 
@@ -62,7 +65,7 @@ def initialize():
 
 
 def save_search(
-    query: str, articles: list[Article], recommended_position: int | None
+    query: str, articles: list[Article], recommended_index: int | None = None
 ) -> int:
     """Save the page in GNews order, including searches with no matches."""
     with connect() as db:
@@ -79,9 +82,9 @@ def save_search(
                     search_id,
                     article.id or article.url,
                     Jsonb(article, dumps=ARTICLE.dump_json),
-                    position == recommended_position,
+                    index == recommended_index,
                 )
-                for position, article in enumerate(articles, 1)
+                for index, article in enumerate(articles)
             ],
         )
         return search_id

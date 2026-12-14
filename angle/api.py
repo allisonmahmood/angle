@@ -71,15 +71,15 @@ def create_search(query: str) -> Search:
     except GNewsError as error:
         raise HTTPException(502, "GNews is unavailable. Try again later.") from error
 
-    recommended_position = None
+    recommended_index = None
     if len(page.articles) > 1:
         try:
             with OpenAI(timeout=2, max_retries=0) as client:
-                recommended_position = recommend(client, query, page.articles)
+                recommended_index = recommend(client, query, page.articles)
         except (OpenAIError, OSError, ValueError) as error:
             logger.warning("Skipping article recommendation (%s)", type(error).__name__)
 
-    search_id = db.save_search(query, page.articles, recommended_position)
+    search_id = db.save_search(query, page.articles, recommended_index)
     return get_search(search_id)
 
 

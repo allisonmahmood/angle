@@ -30,7 +30,7 @@ def load_prompts() -> dict[str, str]:
 
 
 def recommend(client: OpenAI, query: str, articles: list[Article]) -> int | None:
-    """Return a one-based position in this search, independent of article IDs."""
+    """Convert Luna's one-based choice to an index into articles."""
     prompt = load_prompts().get("recommendation")
     if not isinstance(prompt, str) or not prompt.strip():
         raise ValueError("Missing or invalid recommendation prompt")
@@ -53,7 +53,7 @@ def recommend(client: OpenAI, query: str, articles: list[Article]) -> int | None
         ],
     ).answers
     if answers and answers[0].type == "choice" and answers[0].choice in positions:
-        return int(answers[0].choice)
+        return int(answers[0].choice) - 1
     return None
 
 
