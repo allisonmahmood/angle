@@ -10,7 +10,7 @@ The selected prompt is `recommendation` in [prompts.toml](../../prompts.toml). I
 
 > Pick the article that best reports what happened about the search topic. Prefer a specific development with enough facts to judge its impact, even if mixed or neutral. Avoid passing mentions, opinion, speculation and how-to pieces. Judge the news, not how emotional the writing is.
 
-A single call for ten articles took **131 ms median and 266 ms p95** across 132 requests. The measurement covers the SDK call on a reused client. GNews, summaries, sentiment and UI time are separate. Angle currently analyzes every uncached result. Promoting one article alone would save no analysis calls.
+A single call for ten articles took **131 ms median and 266 ms p95** across 132 requests. These are SDK timings on a reused client. Excluding the two-article Tesla page also excluded the first call of each run. Angle created a new client per search at the time of testing, so the first decision in a search could take longer. GNews, summaries, sentiment and UI time are separate.
 
 ## What Luna picked
 
@@ -27,6 +27,8 @@ Numbers refer to the original GNews positions. The last column shows whether the
 ## Prompt comparison
 
 Before running Luna I marked [acceptable first picks](targets.tsv) from the supplied headlines and descriptions. I favored direct coverage of the central development with enough information to judge its impact. More than one result could qualify. The targets reflect one reviewer's judgment, including an assumption that Champions League meant European soccer. Tesla was a duplicate check and is excluded below.
+
+I wrote the three prompts after looking at these pages. The event prompt closely follows the scoring criteria, which gives it an advantage. I kept its wording fixed across runs and used the same pages to choose and evaluate it. There was no held-out test set.
 
 | Selection rule | GNews, original | Synthetic, original | All, reversed | All, shuffled | Same article in all orders |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -46,11 +48,11 @@ Before running Luna I marked [acceptable first picks](targets.tsv) from the supp
 
 [Raw GNews pages](gnews.json) include the prior Tesla and British Foreign Office captures and three new English searches for inflation, Netflix and Champions League (max 10, retries disabled). The [synthetic pages](../mock-data/) supply another 400 articles. No database access is needed.
 
-[All three prompts](prompts.json) ran together in [grouped.jsonl](grouped.jsonl). The event prompt also ran by itself [with descriptions](event.jsonl) and [without them](headlines.jsonl). Grouped and standalone event answers matched on all 135 inputs with descriptions. Each file has 45 searches in three orders. Across 405 requests Luna reported 311,799 input tokens and zero output tokens.
+[All three prompts](prompts.json) ran together in [grouped.jsonl](grouped.jsonl). The event prompt also ran by itself [with descriptions](event.jsonl) and [without them](headlines.jsonl). Grouped and standalone event picks matched on all 135 inputs with descriptions. Each file has 45 searches in three orders. Across 405 requests Luna reported 311,799 input tokens and zero output tokens.
 
 Each JSON line records one request's query, order, input variant, elapsed milliseconds, model, answers, probabilities and usage. The choice is a one-based **display** position. Look up `order[int(choice) - 1]` to get its one-based position in the saved page. The input omitted publisher, date, excerpt, prior analyses and target labels. Each shuffled page used Python 3.14's `Random(query).shuffle`.
 
-Recompute offline from the repo root with `python agent/article-ranking/score.py`. To repeat the paid OpenAI calls on the saved pages, use new output paths. The runner uses the archived prompts in `prompts.json` and never calls GNews.
+Recompute offline from the repo root with `python agent/article-ranking/score.py`. To repeat the paid OpenAI calls on the saved pages, use new output paths. If a run stops early, start again with a fresh filename. The runner uses the archived prompts in `prompts.json` and never calls GNews.
 
 ```sh
 dir=agent/article-ranking
