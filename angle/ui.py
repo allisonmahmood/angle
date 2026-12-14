@@ -112,6 +112,7 @@ def analysis(item: rx.vars.ObjectVar[Analysis]) -> rx.Component:
 
 def result(item: rx.vars.ObjectVar[SearchResult]) -> rx.Component:
     article = item.article
+    action = rx.cond(State.analyzing == item.result_id, "Analyzing…", "Analyze")
     return rx.cond(
         item.analysis,
         analysis(item.analysis.to(Analysis)),
@@ -124,8 +125,8 @@ def result(item: rx.vars.ObjectVar[SearchResult]) -> rx.Component:
                     target="_blank",
                 ),
                 rx.el.button(
-                    rx.cond(State.analyzing == item.result_id, "Analyzing…", "Analyze"),
-                    aria_label=f"Analyze {article.title}",
+                    rx.el.span(action),
+                    aria_label=f"{action} {article.title}",
                     on_click=State.analyze(item.result_id),
                     disabled=State.busy,
                 ),

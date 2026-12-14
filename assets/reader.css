@@ -92,7 +92,7 @@
 
 .reader article { padding: 1.75rem 0; overflow-wrap: anywhere; }
 .reader article + article { border-top: 1px solid var(--line); }
-.byline { gap: .875rem; font-size: .875rem; }
+.byline { gap: .875rem; min-height: 48px; margin: -10px 0 -3px; font-size: .875rem; }
 .sentiment { flex: none; gap: .5rem; font-size: .8125rem; color: var(--secondary); text-transform: capitalize; }
 .sentiment::before {
   content: "";
@@ -144,6 +144,31 @@
 .choice { position: relative; }
 .choice .byline a { position: relative; z-index: 1; }
 .choice .byline svg { display: inline; margin-left: .25em; }
-.choice button { flex: none; color: var(--blue); font-weight: 500; }
+
+.choice button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: none;
+  margin-left: auto;
+  min-width: 116px;
+  min-height: 48px;
+}
+
+.choice button span {
+  display: grid;
+  place-items: center;
+  min-width: 99px;
+  min-height: 37px;
+  padding: 0 .25rem;
+  border-radius: 9px;
+  background: #edf3ff;
+  color: #214ec5;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -.02em;
+}
+
+.choice button:enabled:hover span { background: #e2ecff; }
 .choice button::after { content: ""; position: absolute; inset: 0; }
-.choice:has(button:enabled:hover) h2 { color: var(--blue); }
+.choice button:disabled::after { pointer-events: none; }
