@@ -1,0 +1,1702 @@
+{
+  "coffee prices": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 1840,
+    "articles": [
+      {
+        "id": "cdfcfcce7ca43994737d986b0856c815",
+        "title": "Arabica hits record high as frost fears grip Brazil's coffee belt",
+        "description": "Coffee prices surged to an all-time high on Thursday after forecasters warned of a second frost across Minas Gerais, tightening a market already short of beans.",
+        "content": "LONDON, Dec 11 - Arabica coffee futures climbed 6.4% to a record $4.87 a pound on Thursday after forecasters warned that a second frost could hit Brazil's main growing region within days. Traders said coffee prices have now risen 38% since September,... [4918 chars]",
+        "url": "https://www.kestrelreview.example/coffee-prices/arabica-hits-record-high-as-frost-fears-grip-brazil-s-coffee-belt",
+        "image": "https://images.kestrelreview.example/2026/12/arabica-hits-record-high-as-frost-fears-grip-bra-992.jpg",
+        "publishedAt": "2026-12-11T16:42:08Z",
+        "lang": "en",
+        "source": {
+          "id": "6a1e8165535068c5808b30a8025f12ae",
+          "name": "Kestrel Financial Review",
+          "url": "https://www.kestrelreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "d52790be1703b6ccd71f71d3ceb8a097",
+        "title": "Bramblecup to raise coffee prices for the third time this year",
+        "description": "The 2,300-store chain says a latte will cost about 30 cents more from January as record bean costs squeeze margins. Read more at harborledger.example.",
+        "content": "Bramblecup Coffee said Thursday it will raise menu prices by an average of 6% in January, its third increase in twelve months, as the chain struggles with the highest wholesale coffee prices on record. Chief financial officer Dana Whitlock told inves... [4466 chars]",
+        "url": "https://www.harborledger.example/2026/12/11/bramblecup-to-raise-coffee-prices-for-the-third-time-this-year",
+        "image": "https://images.harborledger.example/2026/12/bramblecup-to-raise-coffee-prices-for-the-third-475.jpg",
+        "publishedAt": "2026-12-11T13:15:40Z",
+        "lang": "en",
+        "source": {
+          "id": "01c0edf5b2cb12c3af20853b29590c86",
+          "name": "The Harbor Ledger",
+          "url": "https://www.harborledger.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "037dc728c4819200bd6744e3b65b1633",
+        "title": "'I can't charge $7 for a flat white': independent cafes feel the squeeze of soaring coffee prices",
+        "description": "Neighborhood coffee shops say they are caught between record bean costs and customers who have already cut back.",
+        "content": "At Third Rail Coffee on Delmar Street, owner Priya Anand keeps a spreadsheet taped beside the espresso machine. It tracks what she pays her roaster each week, and the line has only gone one way. \"Coffee prices are up forty percent since spring,\" she ... [5761 chars]",
+        "url": "https://www.lakeshoretribune.example/2026/12/11/i-can-t-charge-7-for-a-flat-white-independent-cafes-feel-the-squeeze-of-soaring-coffee-pri",
+        "image": "https://images.lakeshoretribune.example/2026/12/i-can-t-charge-7-for-a-flat-white-independent-ca-860.jpg",
+        "publishedAt": "2026-12-11T09:30:00Z",
+        "lang": "en",
+        "source": {
+          "id": "d8cc129065772db2b46ced94959a95a9",
+          "name": "Lakeshore Tribune",
+          "url": "https://www.lakeshoretribune.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "2334baeedab622debd320d71f6450c0e",
+        "title": "Seven ways to keep your coffee habit cheap while prices climb",
+        "description": "Coffee prices are rising at the supermarket and the cafe. Here is how to cut the cost of your daily cup without giving it up.",
+        "content": "Coffee prices are heading up again, and the price of a bag of ground beans at the supermarket has risen by almost a fifth since the summer. The good news is that a few small changes can save a regular drinker more than $300 a year. We asked roasters,... [5856 chars]",
+        "url": "https://www.pennywiseweekly.example/seven-ways-to-keep-your-coffee-habit-cheap-while-prices-climb",
+        "image": "https://images.pennywiseweekly.example/2026/12/seven-ways-to-keep-your-coffee-habit-cheap-while-412.jpg",
+        "publishedAt": "2026-12-10T21:05:17Z",
+        "lang": "en",
+        "source": {
+          "id": "a916cff6e34e2d1c15d722330a3e5e48",
+          "name": "Pennywise Weekly",
+          "url": "https://www.pennywiseweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "c423071b83544fe0198764e60cab3f72",
+        "title": "Record coffee prices are a windfall for growers who escaped the frost",
+        "description": "While drinkers wince, farmers in Colombia, Uganda and northern Queensland are enjoying the best coffee prices of their working lives.",
+        "content": "For the first time in eleven seasons, Marco Belluti expects to clear his farm debt. The Atherton Tablelands grower sold his crop last week at almost double what it fetched two years ago, as record coffee prices lifted returns for producers untouched ... [2672 chars]",
+        "url": "https://www.southerncrossherald.example/news/record-coffee-prices-are-a-windfall-for-growers-who-escaped-the-frost-1371776",
+        "image": "https://images.southerncrossherald.example/2026/12/record-coffee-prices-are-a-windfall-for-growers-776.jpg",
+        "publishedAt": "2026-12-10T18:22:51Z",
+        "lang": "en",
+        "source": {
+          "id": "9036921c4a98ca07bc37d611e3f7bde6",
+          "name": "Southern Cross Herald",
+          "url": "https://www.southerncrossherald.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "a8a2e148b61bac26940d53fc219b57c0",
+        "title": "Why this coffee rally may run out of steam by spring",
+        "description": "Analysts at Greaves Hollis say speculative money, not a shortage of beans, explains much of the jump in coffee prices, and expect a pullback once frost risk passes.",
+        "content": "The surge in coffee prices looks dramatic on a chart, but analysts are split over how long it can last. In a note to clients on Wednesday, commodities house Greaves Hollis argued that hedge funds have piled into arabica at the fastest pace since 2021... [2367 chars]",
+        "url": "https://www.marketmurmur.example/why-this-coffee-rally-may-run-out-of-steam-by-spring",
+        "image": "https://images.marketmurmur.example/2026/12/why-this-coffee-rally-may-run-out-of-steam-by-sp-326.jpg",
+        "publishedAt": "2026-12-10T14:48:33Z",
+        "lang": "en",
+        "source": {
+          "id": "75a2cb67ced464926a8221a8f459d92c",
+          "name": "Market Murmur",
+          "url": "https://www.marketmurmur.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "0f49a552a0da68cc242a15513bede553",
+        "title": "Opinion: Coffee chains are using the frost as cover to fleece us",
+        "description": "Beans make up pennies of a £4 cappuccino. So why do rising coffee prices always arrive on the menu board within days, and never leave?",
+        "content": "Let us do some arithmetic the big chains would rather we did not. The coffee in a £4 cappuccino costs roughly 22p. Even if wholesale coffee prices double, that is another 22p. Yet somehow every frost, drought and shipping delay turns into a 40p incre... [4171 chars]",
+        "url": "https://www.tallowfieldgazette.example/opinion/opinion-coffee-chains-are-using-the-frost-as-cover-to-fleece-us",
+        "image": "https://images.tallowfieldgazette.example/2026/12/opinion-coffee-chains-are-using-the-frost-as-cov-657.jpg",
+        "publishedAt": "2026-12-10T08:10:00Z",
+        "lang": "en",
+        "source": {
+          "id": "46f0722b668cb057d2283ca4bbb7e933",
+          "name": "Tallowfield Gazette",
+          "url": "https://www.tallowfieldgazette.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "9e0afe9ff8308cf4bd821bad0ec81c3f",
+        "title": "UK roasters warn of shortages as coffee prices hit importers",
+        "description": "Fennick & Lowe, which supplies more than 900 British cafes, says some single-origin lines will be withdrawn in the new year because of the rising cost of green coffee.",
+        "content": "British roasters are warning that some coffees will disappear from shelves in the new year as importers struggle to finance shipments at record prices. Fennick & Lowe, which supplies more than 900 cafes, said on Tuesday it would withdraw six single-o... [958 chars]",
+        "url": "https://www.northbridgedaily.example/coffee-prices/uk-roasters-warn-of-shortages-as-coffee-prices-hit-importers",
+        "image": "https://images.northbridgedaily.example/2026/12/uk-roasters-warn-of-shortages-as-coffee-prices-h-114.jpg",
+        "publishedAt": "2026-12-09T17:36:29Z",
+        "lang": "en",
+        "source": {
+          "id": "7ce784b180fa7e45a73aab64c865ee02",
+          "name": "Northbridge Business Daily",
+          "url": "https://www.northbridgedaily.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "55d9beccc088d9aca904ebb554fc865b",
+        "title": "Grocers brace shoppers for higher coffee prices by February",
+        "description": "Canadian supermarket buyers say shelf prices for ground and instant coffee will rise 10% to 15% early next year as existing contracts expire.",
+        "content": "TORONTO - Shoppers who have so far been shielded from the jump in coffee prices should expect that to change early next year, grocery buyers said Tuesday. Most supermarkets buy coffee on contracts of three to six months, and the cheaper deals signed ... [1615 chars]",
+        "url": "https://www.cedarwire.example/news/grocers-brace-shoppers-for-higher-coffee-prices-by-february-9586836",
+        "image": "https://images.cedarwire.example/2026/12/grocers-brace-shoppers-for-higher-coffee-prices-836.jpg",
+        "publishedAt": "2026-12-09T12:02:44Z",
+        "lang": "en",
+        "source": {
+          "id": "84477fb06cb945519c935759a361904a",
+          "name": "Cedar Wire",
+          "url": "https://www.cedarwire.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "a2f9cc55f50d3a8563fc9026615e5b85",
+        "title": "Tea sellers eye an opening as coffee prices bite",
+        "description": "Assam and Darjeeling exporters report a rise in enquiries from European buyers, and some cafe chains are quietly promoting chai as coffee prices climb.",
+        "content": "KOLKATA: Tea exporters are reporting their busiest December in years as buyers in Europe and the Gulf look for alternatives to costly coffee. The Eastern Tea Traders Association said enquiries from overseas were up by a quarter compared with last yea... [4421 chars]",
+        "url": "https://www.indusbusinessstandard.example/news/tea-sellers-eye-an-opening-as-coffee-prices-bite-1220689",
+        "image": "https://images.indusbusinessstandard.example/2026/12/tea-sellers-eye-an-opening-as-coffee-prices-bite-689.jpg",
+        "publishedAt": "2026-12-08T06:55:12Z",
+        "lang": "en",
+        "source": {
+          "id": "18f0ea31f8f8a2eb4f72bfa1349834c7",
+          "name": "Indus Business Standard",
+          "url": "https://www.indusbusinessstandard.example",
+          "country": "in"
+        }
+      }
+    ]
+  },
+  "minimum wage": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 3127,
+    "articles": [
+      {
+        "id": "d3dcd56e2b9221fb353dff2d05d7e913",
+        "title": "Minimum wage to rise to £13.05 an hour from April",
+        "description": "Ministers have accepted the pay body's recommendation in full, giving around 2.9 million workers a 6.1% rise. Employers warn the increase will cost jobs.",
+        "content": "The minimum wage will rise to £13.05 an hour from April after ministers accepted the independent pay body's recommendation in full. The 6.1% increase is worth about £1,400 a year to a full-time worker and will reach an estimated 2.9 million people. T... [2751 chars]",
+        "url": "https://www.northbridgedaily.example/minimum-wage/minimum-wage-to-rise-to-13-05-an-hour-from-april",
+        "image": "https://images.northbridgedaily.example/2026/12/minimum-wage-to-rise-to-13-05-an-hour-from-april-358.jpg",
+        "publishedAt": "2026-12-12T10:04:19Z",
+        "lang": "en",
+        "source": {
+          "id": "7ce784b180fa7e45a73aab64c865ee02",
+          "name": "Northbridge Business Daily",
+          "url": "https://www.northbridgedaily.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "40948c6c87be02b36b4720c42ef9f758",
+        "title": "Unions hail minimum wage rise as 'a proper pay packet at last'",
+        "description": "Labour groups welcomed the increase to £13.05 but said the government must now close the gap for younger workers and crack down on employers who underpay.",
+        "content": "Trade unions gave a warm welcome on Friday to the largest cash increase in the minimum wage for three years. Mel Ockenden, general secretary of the retail and distribution union URDW, said members who had \"spent two winters choosing between heating a... [1018 chars]",
+        "url": "https://www.theworkbench.example/unions-hail-minimum-wage-rise-as-a-proper-pay-packet-at-last",
+        "image": "https://images.theworkbench.example/2026/12/unions-hail-minimum-wage-rise-as-a-proper-pay-pa-836.jpg",
+        "publishedAt": "2026-12-12T08:47:55Z",
+        "lang": "en",
+        "source": {
+          "id": "6635abea66969764dd015a634e784cf3",
+          "name": "The Workbench",
+          "url": "https://www.theworkbench.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "bf79a1be44052e367de89b5fdc03116e",
+        "title": "Pubs and restaurants say minimum wage increase is 'the final straw'",
+        "description": "Hospitality bosses warn of closures and shorter opening hours, saying the new minimum wage comes on top of higher business rates and energy costs.",
+        "content": "Publicans and restaurateurs reacted with dismay to the new minimum wage, warning that hundreds of venues will cut hours or close for good. The Licensed Hospitality Federation said the increase would add £1.1bn to the sector's wage bill. \"We want to p... [4126 chars]",
+        "url": "https://www.tallowfieldgazette.example/minimum-wage/pubs-and-restaurants-say-minimum-wage-increase-is-the-final-straw",
+        "image": "https://images.tallowfieldgazette.example/2026/12/pubs-and-restaurants-say-minimum-wage-increase-i-358.jpg",
+        "publishedAt": "2026-12-12T07:20:00Z",
+        "lang": "en",
+        "source": {
+          "id": "46f0722b668cb057d2283ca4bbb7e933",
+          "name": "Tallowfield Gazette",
+          "url": "https://www.tallowfieldgazette.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "0344c6b861768103683e7d885ff2ffaf",
+        "title": "Will a higher minimum wage push up inflation? Economists are divided",
+        "description": "Some forecasters expect firms to pass on the cost of the minimum wage rise through prices. Others say the effect will be too small to trouble the Bank.",
+        "content": "A 6.1% increase in the minimum wage has reopened an old argument among economists. Analysts at Morland Pryce estimate the rise will add 0.2 percentage points to services inflation by the summer as employers pass on costs. Others think that is too glo... [1345 chars]",
+        "url": "https://www.kestrelreview.example/minimum-wage/will-a-higher-minimum-wage-push-up-inflation-economists-are-divided",
+        "image": "https://images.kestrelreview.example/2026/12/will-a-higher-minimum-wage-push-up-inflation-eco-989.jpg",
+        "publishedAt": "2026-12-11T19:12:36Z",
+        "lang": "en",
+        "source": {
+          "id": "6a1e8165535068c5808b30a8025f12ae",
+          "name": "Kestrel Financial Review",
+          "url": "https://www.kestrelreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "69f136d5d26bbb174fb720d2e99e86d8",
+        "title": "Minimum wage rise: what it means for your pay, and how to check you are getting it",
+        "description": "The new minimum wage rates take effect on 1 April. Here is who qualifies, what you should be paid, and what to do if your employer gets it wrong.",
+        "content": "From 1 April the minimum wage for workers aged 21 and over will be £13.05 an hour, up from £12.30. If you are paid monthly, you may not see the full increase until your May payslip. Apprentices and under-21s are on different rates. Last year more tha... [1519 chars]",
+        "url": "https://www.consumersentinel.example/minimum-wage/minimum-wage-rise-what-it-means-for-your-pay-and-how-to-check-you-are-getting-it",
+        "image": "https://images.consumersentinel.example/2026/12/minimum-wage-rise-what-it-means-for-your-pay-and-488.jpg",
+        "publishedAt": "2026-12-11T15:30:02Z",
+        "lang": "en",
+        "source": {
+          "id": "0328a45b887da17756e9af59f2a3ab0a",
+          "name": "Consumer Sentinel",
+          "url": "https://www.consumersentinel.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "7f18c8e61f6738a564779fdabac5d71c",
+        "title": "British minimum wage now well ahead of Ireland's, and Border employers are worried",
+        "description": "With sterling strong and the UK minimum wage rising again, businesses in Donegal and Louth fear losing staff to jobs a short drive north.",
+        "content": "Employers along the Border say they will struggle to hold on to staff after Britain confirmed a further increase in its minimum wage. At current exchange rates the new UK rate is worth about €15.60 an hour, compared with €14.15 in the Republic from J... [5547 chars]",
+        "url": "https://www.quaysidecourier.example/minimum-wage/british-minimum-wage-now-well-ahead-of-ireland-s-and-border-employers-are-worried",
+        "image": "https://images.quaysidecourier.example/2026/12/british-minimum-wage-now-well-ahead-of-ireland-s-724.jpg",
+        "publishedAt": "2026-12-11T11:58:40Z",
+        "lang": "en",
+        "source": {
+          "id": "11cb8a53db32b3a758c4724e0b0ebd85",
+          "name": "Quayside Courier",
+          "url": "https://www.quaysidecourier.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "200e286b93d56c98398132b63ba3857a",
+        "title": "A small-town bakery owner does the math on a higher minimum wage",
+        "description": "For one shop with eleven employees, the latest minimum wage increase means an extra $19,000 a year. She says she will find it, and that her staff deserve it.",
+        "content": "Jo Marchetti has run the same corner bakery for sixteen years and has heard the same warning every time the minimum wage goes up: this is the one that will finish small businesses. She has stopped believing it. \"It's nineteen thousand dollars I have ... [4850 chars]",
+        "url": "https://www.meridianpost.example/2026/12/10/a-small-town-bakery-owner-does-the-math-on-a-higher-minimum-wage",
+        "image": "https://images.meridianpost.example/2026/12/a-small-town-bakery-owner-does-the-math-on-a-hig-596.jpg",
+        "publishedAt": "2026-12-10T22:41:13Z",
+        "lang": "en",
+        "source": {
+          "id": "c69632ac6ba8681d84dd30c84dd300dc",
+          "name": "Meridian Post",
+          "url": "https://www.meridianpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "b571bb47309d41310d8e192660ba50bd",
+        "title": "Opinion: The minimum wage has become a blunt tool for a job it was never designed to do",
+        "description": "Raising the minimum wage is popular and cheap for governments. That does not make it the best way to help low-income families.",
+        "content": "Nobody campaigns against a pay rise, which is exactly why the minimum wage is such an attractive policy for politicians. It costs the Treasury nothing and the bill lands on someone else's desk. But fewer than a fifth of minimum wage earners live in t... [3322 chars]",
+        "url": "https://www.harborledger.example/2026/12/10/opinion-the-minimum-wage-has-become-a-blunt-tool-for-a-job-it-was-never-designed-to-do",
+        "image": "https://images.harborledger.example/2026/12/opinion-the-minimum-wage-has-become-a-blunt-tool-442.jpg",
+        "publishedAt": "2026-12-10T16:09:27Z",
+        "lang": "en",
+        "source": {
+          "id": "01c0edf5b2cb12c3af20853b29590c86",
+          "name": "The Harbor Ledger",
+          "url": "https://www.harborledger.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "6c21dc53a43bb1b257da38b4712b2dde",
+        "title": "'I can finally take my kids on holiday': workers on what the minimum wage rise means to them",
+        "description": "Care assistants, warehouse pickers and baristas tell us how they plan to spend an extra £1,400 a year.",
+        "content": "Shanice Oyelaran has not had a week away in six years. The 34-year-old care assistant from Wolverhampton works nights on the minimum wage and says every pound has been spoken for before it arrives. The increase announced this week changes that. \"It s... [5456 chars]",
+        "url": "https://www.dailyupturn.example/i-can-finally-take-my-kids-on-holiday-workers-on-what-the-minimum-wage-rise-means-to-them",
+        "image": "https://images.dailyupturn.example/2026/12/i-can-finally-take-my-kids-on-holiday-workers-on-386.jpg",
+        "publishedAt": "2026-12-10T09:33:51Z",
+        "lang": "en",
+        "source": {
+          "id": "fea9b4a62affc34a3dccf8839cb96dc5",
+          "name": "The Daily Upturn",
+          "url": "https://www.dailyupturn.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "deb6838db241c881651bf3d659a42199",
+        "title": "Care homes warn they cannot fund minimum wage increase without more public money",
+        "description": "Operators say fees paid by local authorities have not kept pace with the minimum wage, leaving providers to choose between cutting beds and going under.",
+        "content": "Care home operators have warned that a new minimum wage increase will push some providers into insolvency unless public funding rises to match. Around two thirds of residents' fees are set by local authorities, and operators say those rates have lagg... [1173 chars]",
+        "url": "https://www.tablebaybusiness.example/minimum-wage/care-homes-warn-they-cannot-fund-minimum-wage-increase-without-more-public-money",
+        "image": "https://images.tablebaybusiness.example/2026/12/care-homes-warn-they-cannot-fund-minimum-wage-in-605.jpg",
+        "publishedAt": "2026-12-09T13:17:08Z",
+        "lang": "en",
+        "source": {
+          "id": "f1dfbcf7274f9f7f8f8b482f7e398a56",
+          "name": "Table Bay Business",
+          "url": "https://www.tablebaybusiness.example",
+          "country": "za"
+        }
+      }
+    ]
+  },
+  "interest rates": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 9455,
+    "articles": [
+      {
+        "id": "a27873efb7e6dead01bce4daf96bbe2e",
+        "title": "The three dissenters matter more than the hold",
+        "description": "A 6-3 split tells you where interest rates are going. We look at who switched sides, why, and what the bond market made of it.",
+        "content": "Forget the headline. Everyone knew interest rates would stay at 3.5% this week. The news was in the vote. Three members of the committee wanted to cut now, up from one in November, and one of the switchers is an internal member who almost never break... [3929 chars]",
+        "url": "https://www.marketmurmur.example/the-three-dissenters-matter-more-than-the-hold",
+        "image": "https://images.marketmurmur.example/2026/12/the-three-dissenters-matter-more-than-the-hold-908.jpg",
+        "publishedAt": "2026-12-12T19:03:27Z",
+        "lang": "en",
+        "source": {
+          "id": "75a2cb67ced464926a8221a8f459d92c",
+          "name": "Market Murmur",
+          "url": "https://www.marketmurmur.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "5b3a7d0c64d856571001d7de6ec2ea40",
+        "title": "Fury from mortgage holders as Bank refuses to cut interest rates before Christmas",
+        "description": "Families coming off cheap fixed deals say the Bank is out of touch after it kept interest rates on hold for a fourth meeting in a row.",
+        "content": "Hard-pressed homeowners rounded on the Bank last night after it refused to cut interest rates for the fourth meeting running. Campaigners said the decision would cost a typical family remortgaging this winter an extra £190 a month. \"They sit in their... [2233 chars]",
+        "url": "https://www.tallowfieldgazette.example/interest-rates/fury-from-mortgage-holders-as-bank-refuses-to-cut-interest-rates-before-christmas",
+        "image": "https://images.tallowfieldgazette.example/2026/12/fury-from-mortgage-holders-as-bank-refuses-to-cu-347.jpg",
+        "publishedAt": "2026-12-12T17:44:18Z",
+        "lang": "en",
+        "source": {
+          "id": "46f0722b668cb057d2283ca4bbb7e933",
+          "name": "Tallowfield Gazette",
+          "url": "https://www.tallowfieldgazette.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "f12e6d692bcb8d63c11ea6e9587ab092",
+        "title": "Interest rates held: what it means for your mortgage and savings",
+        "description": "No change today, but lenders are already trimming fixed deals. Here is what borrowers and savers should do before interest rates fall.",
+        "content": "The decision to hold interest rates at 3.5% means no immediate change for the 600,000 households on tracker mortgages. But the bigger news for borrowers is what comes next. With a cut expected in February, several lenders have already trimmed their f... [1027 chars]",
+        "url": "https://www.consumersentinel.example/interest-rates/interest-rates-held-what-it-means-for-your-mortgage-and-savings",
+        "image": "https://images.consumersentinel.example/2026/12/interest-rates-held-what-it-means-for-your-mortg-820.jpg",
+        "publishedAt": "2026-12-12T15:10:00Z",
+        "lang": "en",
+        "source": {
+          "id": "0328a45b887da17756e9af59f2a3ab0a",
+          "name": "Consumer Sentinel",
+          "url": "https://www.consumersentinel.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "102cfd960545f3af9c33c14d31d72aa8",
+        "title": "Pound slips and shares rally as traders bet on lower interest rates",
+        "description": "Sterling fell half a cent against the dollar and housebuilders led the stock market higher after the Bank hinted that interest rates will fall early next year.",
+        "content": "Sterling fell and shares in housebuilders jumped on Thursday afternoon after the Bank signalled that interest rates are likely to fall in February. The pound dropped 0.4% to $1.318, while the main share index closed up 1.1% at a three-week high. Two-... [3564 chars]",
+        "url": "https://www.northbridgedaily.example/interest-rates/pound-slips-and-shares-rally-as-traders-bet-on-lower-interest-rates",
+        "image": "https://images.northbridgedaily.example/2026/12/pound-slips-and-shares-rally-as-traders-bet-on-l-244.jpg",
+        "publishedAt": "2026-12-12T13:55:42Z",
+        "lang": "en",
+        "source": {
+          "id": "7ce784b180fa7e45a73aab64c865ee02",
+          "name": "Northbridge Business Daily",
+          "url": "https://www.northbridgedaily.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "106c6bfb5e086ebefdd33360bb02701f",
+        "title": "Bank holds interest rates at 3.5% but signals February cut",
+        "description": "Policymakers voted 6-3 to leave interest rates unchanged, with the governor saying inflation is 'on a clear path' back to target.",
+        "content": "The Bank kept interest rates on hold at 3.5% on Thursday in a closer vote than markets had expected, with three of its nine policymakers backing an immediate cut. Minutes of the meeting showed a majority now believe inflation is \"on a clear path\" bac... [4468 chars]",
+        "url": "https://www.kestrelreview.example/interest-rates/bank-holds-interest-rates-at-3-5-but-signals-february-cut",
+        "image": "https://images.kestrelreview.example/2026/12/bank-holds-interest-rates-at-3-5-but-signals-feb-998.jpg",
+        "publishedAt": "2026-12-12T12:31:05Z",
+        "lang": "en",
+        "source": {
+          "id": "6a1e8165535068c5808b30a8025f12ae",
+          "name": "Kestrel Financial Review",
+          "url": "https://www.kestrelreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "bde881d75f1bd937bb042b324a238f15",
+        "title": "At last, some good news for first-time buyers as interest rates look set to fall",
+        "description": "Mortgage brokers report the busiest week for enquiries since spring as lenders cut fixed deals in anticipation of lower interest rates.",
+        "content": "After three years of being priced out, first-time buyers have reason for cheer. Lenders have begun cutting mortgage deals ahead of an expected fall in interest rates, and on Wednesday the first five-year fix below 4% since 2022 arrived on the market.... [4925 chars]",
+        "url": "https://www.dailyupturn.example/at-last-some-good-news-for-first-time-buyers-as-interest-rates-look-set-to-fall",
+        "image": "https://images.dailyupturn.example/2026/12/at-last-some-good-news-for-first-time-buyers-as-939.jpg",
+        "publishedAt": "2026-12-11T20:26:39Z",
+        "lang": "en",
+        "source": {
+          "id": "fea9b4a62affc34a3dccf8839cb96dc5",
+          "name": "The Daily Upturn",
+          "url": "https://www.dailyupturn.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "d1c05417e1da365d0dbc59ad99deb455",
+        "title": "Small firms say high interest rates are choking investment",
+        "description": "A survey of 1,200 business owners finds nearly half have shelved plans to expand because of borrowing costs, and few expect quick relief.",
+        "content": "Almost half of small business owners have postponed or abandoned investment plans because of high interest rates, according to a survey published Wednesday by the Chamber of Independent Enterprise. The poll of 1,200 firms found the average rate on a ... [2690 chars]",
+        "url": "https://www.harborledger.example/2026/12/11/small-firms-say-high-interest-rates-are-choking-investment",
+        "image": "https://images.harborledger.example/2026/12/small-firms-say-high-interest-rates-are-choking-903.jpg",
+        "publishedAt": "2026-12-11T14:39:50Z",
+        "lang": "en",
+        "source": {
+          "id": "01c0edf5b2cb12c3af20853b29590c86",
+          "name": "The Harbor Ledger",
+          "url": "https://www.harborledger.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "b1e8484ea6481f9a906f2c5aa00bbb95",
+        "title": "Where interest rates are heading around the world in 2027",
+        "description": "From Sydney to Frankfurt, central banks are moving at different speeds. We chart who is cutting interest rates, who is waiting and who might yet raise them.",
+        "content": "Central banks spent two years raising interest rates more or less in step. The way down is proving far less orderly. Europe has already cut five times, Britain is inching towards its next move, and in Australia stubborn services inflation has revived... [2460 chars]",
+        "url": "https://www.southerncrossherald.example/news/where-interest-rates-are-heading-around-the-world-in-2027-9762301",
+        "image": "https://images.southerncrossherald.example/2026/12/where-interest-rates-are-heading-around-the-worl-301.jpg",
+        "publishedAt": "2026-12-11T05:14:22Z",
+        "lang": "en",
+        "source": {
+          "id": "9036921c4a98ca07bc37d611e3f7bde6",
+          "name": "Southern Cross Herald",
+          "url": "https://www.southerncrossherald.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "ba112749eb754bc36c2b562a78813837",
+        "title": "Opinion: Savers have waited fifteen years for decent interest rates. Leave them alone",
+        "description": "Every headline treats lower interest rates as good news. For millions of retired people living on their savings, it is nothing of the sort.",
+        "content": "There is an assumption in nearly all coverage of central banks that lower interest rates are good and higher ones are bad. Tell that to my mother. She is 81, owns her home outright and for more than a decade earned next to nothing on the savings she ... [2792 chars]",
+        "url": "https://www.meridianpost.example/2026/12/10/opinion-savers-have-waited-fifteen-years-for-decent-interest-rates-leave-them-alone",
+        "image": "https://images.meridianpost.example/2026/12/opinion-savers-have-waited-fifteen-years-for-dec-398.jpg",
+        "publishedAt": "2026-12-10T18:50:06Z",
+        "lang": "en",
+        "source": {
+          "id": "c69632ac6ba8681d84dd30c84dd300dc",
+          "name": "Meridian Post",
+          "url": "https://www.meridianpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "2349c47d0671fb4e0683e93da930410b",
+        "title": "Asian markets steady ahead of a busy week for interest rates decisions",
+        "description": "Shares in Singapore, Tokyo and Sydney were little changed as investors waited for central banks in Britain, Switzerland and Norway to set interest rates.",
+        "content": "SINGAPORE - Asian stock markets were little changed on Wednesday as investors held back ahead of interest rates decisions from three European central banks. The regional benchmark index rose 0.1%. Currency traders said the main focus was on Britain, ... [5142 chars]",
+        "url": "https://www.lioncityledger.example/interest-rates/asian-markets-steady-ahead-of-a-busy-week-for-interest-rates-decisions",
+        "image": "https://images.lioncityledger.example/2026/12/asian-markets-steady-ahead-of-a-busy-week-for-in-996.jpg",
+        "publishedAt": "2026-12-10T03:08:45Z",
+        "lang": "en",
+        "source": {
+          "id": "f9caf458511af7ce260d0d0544a01a4b",
+          "name": "The Lion City Ledger",
+          "url": "https://www.lioncityledger.example",
+          "country": "sg"
+        }
+      }
+    ]
+  },
+  "airline fees": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 612,
+    "articles": [
+      {
+        "id": "0a8887090f1faf6f473cc014908530a5",
+        "title": "Senators demand answers from Skylark over 'junk' airline fees",
+        "description": "Four lawmakers have written to the carrier's chief executive asking how the new carry-on charge was set, as regulators weigh rules to force airline fees into advertised fares.",
+        "content": "Four senators wrote to Skylark Air's chief executive on Thursday demanding an explanation for the carrier's new carry-on charge, calling it a \"junk fee dressed up as efficiency.\" The letter asks how much revenue the airline expects to collect and whe... [1523 chars]",
+        "url": "https://www.ridgelinedispatch.example/2026/12/11/senators-demand-answers-from-skylark-over-junk-airline-fees",
+        "image": "https://images.ridgelinedispatch.example/2026/12/senators-demand-answers-from-skylark-over-junk-a-237.jpg",
+        "publishedAt": "2026-12-11T21:16:48Z",
+        "lang": "en",
+        "source": {
+          "id": "34f3448806f695076085be7beb38fcfd",
+          "name": "Ridgeline Dispatch",
+          "url": "https://www.ridgelinedispatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "190741518a3f6c9fb61215f847c77248",
+        "title": "How to dodge the new airline fees: a route-by-route guide",
+        "description": "Carry-on charges, seat selection, even printing a boarding pass. We break down airline fees at nine carriers and show how to avoid the worst of them.",
+        "content": "Airline fees now account for almost a quarter of what budget carriers earn, and after this week's announcement from Skylark Air that share is only going up. The base fare you see on a search page is increasingly a fiction. We compared the true cost o... [5106 chars]",
+        "url": "https://www.pennywiseweekly.example/how-to-dodge-the-new-airline-fees-a-route-by-route-guide",
+        "image": "https://images.pennywiseweekly.example/2026/12/how-to-dodge-the-new-airline-fees-a-route-by-rou-846.jpg",
+        "publishedAt": "2026-12-11T18:40:10Z",
+        "lang": "en",
+        "source": {
+          "id": "a916cff6e34e2d1c15d722330a3e5e48",
+          "name": "Pennywise Weekly",
+          "url": "https://www.pennywiseweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "8764fc3df328385acca4aeaf87dad3c4",
+        "title": "Skylark shares jump 8% as investors cheer new bag fee",
+        "description": "Wall Street likes airline fees a good deal more than passengers do. Analysts estimate the carry-on charge could add $310 million to annual revenue.",
+        "content": "Shares in Skylark Air rose 8.2% on Thursday, their best day in more than a year, after the carrier said it would charge for overhead-bin bags. Analysts at Tolland Reyes estimated that the move could bring in $310 million a year at almost no cost. \"Ai... [1293 chars]",
+        "url": "https://www.marketmurmur.example/skylark-shares-jump-8-as-investors-cheer-new-bag-fee",
+        "image": "https://images.marketmurmur.example/2026/12/skylark-shares-jump-8-as-investors-cheer-new-bag-847.jpg",
+        "publishedAt": "2026-12-11T16:25:57Z",
+        "lang": "en",
+        "source": {
+          "id": "75a2cb67ced464926a8221a8f459d92c",
+          "name": "Market Murmur",
+          "url": "https://www.marketmurmur.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "eb58a6c258146862ff8363b8085156a0",
+        "title": "Skylark Air to charge for carry-on bags in overhead bins",
+        "description": "The budget carrier will add a carry-on fee of up to $65 from March, the latest in a wave of new airline fees. Passengers may still bring one small item free.",
+        "content": "Skylark Air will begin charging passengers for carry-on bags placed in overhead bins, the budget carrier said Thursday, becoming the largest airline in the country to do so. The fee will start at $35 when paid at booking and rise to $65 at the gate. ... [2375 chars]",
+        "url": "https://www.meridianpost.example/2026/12/11/skylark-air-to-charge-for-carry-on-bags-in-overhead-bins",
+        "image": "https://images.meridianpost.example/2026/12/skylark-air-to-charge-for-carry-on-bags-in-overh-460.jpg",
+        "publishedAt": "2026-12-11T15:02:33Z",
+        "lang": "en",
+        "source": {
+          "id": "c69632ac6ba8681d84dd30c84dd300dc",
+          "name": "Meridian Post",
+          "url": "https://www.meridianpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "0e75e62c5349f326d9cf0d63a8d8464f",
+        "title": "'It's a tax on having children': families react to carry-on airline fees",
+        "description": "Parents at the city's airport say new airline fees will add hundreds of dollars to a holiday trip, with no realistic way of packing lighter.",
+        "content": "Kelsey Brandt was already dreading the flight to her in-laws with a toddler and a five-year-old. Then she read about the new carry-on charge. \"Diapers, snacks, a change of clothes, the tablet. You cannot fit that under a seat,\" she said at Gate B14 o... [1630 chars]",
+        "url": "https://www.lakeshoretribune.example/2026/12/10/it-s-a-tax-on-having-children-families-react-to-carry-on-airline-fees",
+        "image": "https://images.lakeshoretribune.example/2026/12/it-s-a-tax-on-having-children-families-react-to-813.jpg",
+        "publishedAt": "2026-12-10T23:44:02Z",
+        "lang": "en",
+        "source": {
+          "id": "d8cc129065772db2b46ced94959a95a9",
+          "name": "Lakeshore Tribune",
+          "url": "https://www.lakeshoretribune.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "e797bb073fe3b2b0896a8576e30bd3ac",
+        "title": "Altamont Airways vows no carry-on charge and takes a swipe at its rival",
+        "description": "The full-service carrier launched an advertising campaign promising 'the price you see is the price you fly', seeking to win customers angered by airline fees.",
+        "content": "Altamont Airways moved quickly on Wednesday to exploit anger over its rival's new charges, promising that it would never bill passengers for a carry-on bag. A campaign across airports and social media carries the line \"The price you see is the price ... [1367 chars]",
+        "url": "https://www.harborledger.example/2026/12/10/altamont-airways-vows-no-carry-on-charge-and-takes-a-swipe-at-its-rival",
+        "image": "https://images.harborledger.example/2026/12/altamont-airways-vows-no-carry-on-charge-and-tak-819.jpg",
+        "publishedAt": "2026-12-10T14:07:31Z",
+        "lang": "en",
+        "source": {
+          "id": "01c0edf5b2cb12c3af20853b29590c86",
+          "name": "The Harbor Ledger",
+          "url": "https://www.harborledger.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "32d39f279b62dbe621165529ca2d5f34",
+        "title": "Flight attendants: new airline fees will make us the bag police",
+        "description": "The cabin crew union says members will face abuse at the gate when they enforce carry-on charges, and wants extra staff and training before the fee begins.",
+        "content": "The union representing 9,000 Skylark Air flight attendants warned on Wednesday that its members will bear the brunt of passenger anger over the carrier's new carry-on charge. \"Management announces airline fees from a boardroom and we enforce them at ... [845 chars]",
+        "url": "https://www.theworkbench.example/flight-attendants-new-airline-fees-will-make-us-the-bag-police",
+        "image": "https://images.theworkbench.example/2026/12/flight-attendants-new-airline-fees-will-make-us-625.jpg",
+        "publishedAt": "2026-12-10T10:52:19Z",
+        "lang": "en",
+        "source": {
+          "id": "6635abea66969764dd015a634e784cf3",
+          "name": "The Workbench",
+          "url": "https://www.theworkbench.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "67e352c67f8a93f19cafb32438f2bb00",
+        "title": "Opinion: In defence of airline fees",
+        "description": "Nobody likes paying for a bag. But unbundled fares have made flying cheaper for those who travel light, and banning airline fees would raise prices for all of us.",
+        "content": "It is fashionable to loathe airline fees, and I understand why. No one enjoys being charged for something that used to be free. But it was never free. The cost of your neighbour's enormous wheelie case was simply folded into your ticket. Unbundling h... [4592 chars]",
+        "url": "https://www.tallowfieldgazette.example/opinion/opinion-in-defence-of-airline-fees",
+        "image": "https://images.tallowfieldgazette.example/2026/12/opinion-in-defence-of-airline-fees-45.jpg",
+        "publishedAt": "2026-12-09T19:28:44Z",
+        "lang": "en",
+        "source": {
+          "id": "46f0722b668cb057d2283ca4bbb7e933",
+          "name": "Tallowfield Gazette",
+          "url": "https://www.tallowfieldgazette.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "721e0f7d15583cf468a5ec75d82ef612",
+        "title": "EU moves to cap airline fees for hand luggage",
+        "description": "MEPs backed a proposal guaranteeing passengers one cabin bag at no extra cost, setting up a fight with low-cost carriers who say fares will rise.",
+        "content": "Passengers flying within Europe would be guaranteed a free cabin bag under proposals backed by MEPs on Tuesday, in a direct challenge to the airline fees that underpin the low-cost model. The transport committee voted 31 to 9 for a standard bag size ... [1840 chars]",
+        "url": "https://www.quaysidecourier.example/airline-fees/eu-moves-to-cap-airline-fees-for-hand-luggage",
+        "image": "https://images.quaysidecourier.example/2026/12/eu-moves-to-cap-airline-fees-for-hand-luggage-680.jpg",
+        "publishedAt": "2026-12-09T12:35:20Z",
+        "lang": "en",
+        "source": {
+          "id": "11cb8a53db32b3a758c4724e0b0ebd85",
+          "name": "Quayside Courier",
+          "url": "https://www.quaysidecourier.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "1609920db563b7f12d16ff3591bcde24",
+        "title": "Could carry-on charges come here? What Australian travellers should know about airline fees",
+        "description": "Local budget carriers say they have no plans to copy the American carry-on fee, but aviation analysts are not so sure.",
+        "content": "Australian budget airlines insist they have no plans to follow an American carrier in charging for overhead-locker bags. Aviation analysts are sceptical. Airline fees already make up a rising share of revenue at local low-cost operators, and stricter... [5603 chars]",
+        "url": "https://www.southerncrossherald.example/news/could-carry-on-charges-come-here-what-australian-travellers-should-know-about-airline-fees-3835374",
+        "image": "https://images.southerncrossherald.example/2026/12/could-carry-on-charges-come-here-what-australian-374.jpg",
+        "publishedAt": "2026-12-08T02:19:36Z",
+        "lang": "en",
+        "source": {
+          "id": "9036921c4a98ca07bc37d611e3f7bde6",
+          "name": "Southern Cross Herald",
+          "url": "https://www.southerncrossherald.example",
+          "country": "au"
+        }
+      }
+    ]
+  },
+  "tech layoffs": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 2296,
+    "articles": [
+      {
+        "id": "2b1ccd51ceb3b85bbf03adf367f25124",
+        "title": "'I found out when my badge stopped working': Orbitline staff describe a chaotic day",
+        "description": "Employees caught up in the latest tech layoffs say they were locked out of systems before receiving any message from the company.",
+        "content": "Tomas Reyes arrived at Orbitline's Austin campus on Friday morning, held his badge to the reader and watched the light turn red. It was, he said, how he learned that eight years at the company were over. Several employees caught in the tech layoffs t... [5379 chars]",
+        "url": "https://www.ridgelinedispatch.example/2026/12/12/i-found-out-when-my-badge-stopped-working-orbitline-staff-describe-a-chaotic-day",
+        "image": "https://images.ridgelinedispatch.example/2026/12/i-found-out-when-my-badge-stopped-working-orbitl-956.jpg",
+        "publishedAt": "2026-12-12T19:05:53Z",
+        "lang": "en",
+        "source": {
+          "id": "34f3448806f695076085be7beb38fcfd",
+          "name": "Ridgeline Dispatch",
+          "url": "https://www.ridgelinedispatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "e4859e4443e1e8de5991051adc7a6fb9",
+        "title": "Up to 350 Dublin jobs at risk as Orbitline confirms global cuts",
+        "description": "Staff at the company's Grand Canal Dock offices were told a consultation would begin next week. The Government said it was 'deeply concerned' by continued tech layoffs.",
+        "content": "As many as 350 jobs are at risk at Orbitline's European headquarters in Dublin after the US software company confirmed plans to cut 9% of its global workforce. Staff at the Grand Canal Dock offices were told on Friday afternoon that a thirty-day cons... [1435 chars]",
+        "url": "https://www.quaysidecourier.example/tech-layoffs/up-to-350-dublin-jobs-at-risk-as-orbitline-confirms-global-cuts",
+        "image": "https://images.quaysidecourier.example/2026/12/up-to-350-dublin-jobs-at-risk-as-orbitline-confi-926.jpg",
+        "publishedAt": "2026-12-12T17:12:40Z",
+        "lang": "en",
+        "source": {
+          "id": "11cb8a53db32b3a758c4724e0b0ebd85",
+          "name": "Quayside Courier",
+          "url": "https://www.quaysidecourier.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "180913cebbb7220fdf4821a5ae2a6060",
+        "title": "Orbitline stock climbs 5% after job cuts, extending a pattern investors now expect",
+        "description": "Tech layoffs have become a reliable way to lift a share price. Orbitline's cuts are forecast to save $780 million a year.",
+        "content": "Orbitline shares rose 5.1% in afternoon trading after the company announced thousands of job cuts, the latest sign that investors reward tech layoffs almost by reflex. Analysts at Brandt Calloway estimated annual savings of $780 million and lifted th... [3550 chars]",
+        "url": "https://www.marketmurmur.example/orbitline-stock-climbs-5-after-job-cuts-extending-a-pattern-investors-now-expect",
+        "image": "https://images.marketmurmur.example/2026/12/orbitline-stock-climbs-5-after-job-cuts-extendin-442.jpg",
+        "publishedAt": "2026-12-12T15:48:29Z",
+        "lang": "en",
+        "source": {
+          "id": "75a2cb67ced464926a8221a8f459d92c",
+          "name": "Market Murmur",
+          "url": "https://www.marketmurmur.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "9fb3d195686e049c5b33546cbde1073b",
+        "title": "Orbitline to cut 4,200 jobs as tech layoffs gather pace",
+        "description": "The cloud software group will shed 9% of its workforce, saying AI tools have reduced the need for support and engineering staff. It is the largest round of tech layoffs this quarter.",
+        "content": "Orbitline Systems said on Friday it will cut about 4,200 jobs, or 9% of its workforce, in the largest round of tech layoffs announced this quarter. Chief executive Martin Kessel told staff in a memo that artificial intelligence tools had \"changed the... [5356 chars]",
+        "url": "https://www.harborledger.example/2026/12/12/orbitline-to-cut-4-200-jobs-as-tech-layoffs-gather-pace",
+        "image": "https://images.harborledger.example/2026/12/orbitline-to-cut-4-200-jobs-as-tech-layoffs-gath-290.jpg",
+        "publishedAt": "2026-12-12T14:20:11Z",
+        "lang": "en",
+        "source": {
+          "id": "01c0edf5b2cb12c3af20853b29590c86",
+          "name": "The Harbor Ledger",
+          "url": "https://www.harborledger.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "4f3addff6465ebb6bdbcef19bc353b10",
+        "title": "Orbitline's Bengaluru centre spared the worst of tech layoffs, sources say",
+        "description": "People familiar with the plans say fewer than 200 roles will go in India, and that some support work will move to Bengaluru from the United States.",
+        "content": "BENGALURU: Orbitline's India operations will escape the worst of the tech layoffs the company announced this week, according to three people familiar with the plans. Fewer than 200 of the 6,500 staff at its Bengaluru development centre are expected t... [2223 chars]",
+        "url": "https://www.indusbusinessstandard.example/news/orbitline-s-bengaluru-centre-spared-the-worst-of-tech-layoffs-sources-say-4345930",
+        "image": "https://images.indusbusinessstandard.example/2026/12/orbitline-s-bengaluru-centre-spared-the-worst-of-930.jpg",
+        "publishedAt": "2026-12-12T09:30:15Z",
+        "lang": "en",
+        "source": {
+          "id": "18f0ea31f8f8a2eb4f72bfa1349834c7",
+          "name": "Indus Business Standard",
+          "url": "https://www.indusbusinessstandard.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "f6a1f1bcd6b0ffc002c30303c7c14c29",
+        "title": "Is AI really behind the tech layoffs, or is it a convenient excuse?",
+        "description": "Executives increasingly cite artificial intelligence when cutting staff. Economists who have studied the numbers say over-hiring and high borrowing costs explain more.",
+        "content": "When technology companies announce job cuts these days, artificial intelligence is usually given as the reason. The evidence is thinner than the press releases suggest. A study of 60 firms by the Institute for Work and Technology found that those mak... [4370 chars]",
+        "url": "https://www.kestrelreview.example/tech-layoffs/is-ai-really-behind-the-tech-layoffs-or-is-it-a-convenient-excuse",
+        "image": "https://images.kestrelreview.example/2026/12/is-ai-really-behind-the-tech-layoffs-or-is-it-a-390.jpg",
+        "publishedAt": "2026-12-11T16:57:04Z",
+        "lang": "en",
+        "source": {
+          "id": "6a1e8165535068c5808b30a8025f12ae",
+          "name": "Kestrel Financial Review",
+          "url": "https://www.kestrelreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "c184e1e85584d83df210bc1ce71ee499",
+        "title": "Laid off in March, hiring by November: the founders building on tech layoffs",
+        "description": "Dozens of start-ups have been launched this year by engineers who lost their jobs at large companies. Many of them are now recruiting former colleagues.",
+        "content": "When Ifeoma Chukwu lost her job in the spring she gave herself a fortnight to be miserable. Then she rang two former teammates. Eight months on, their logistics start-up employs nineteen people, eleven of them casualties of tech layoffs elsewhere. \"B... [1816 chars]",
+        "url": "https://www.dailyupturn.example/laid-off-in-march-hiring-by-november-the-founders-building-on-tech-layoffs",
+        "image": "https://images.dailyupturn.example/2026/12/laid-off-in-march-hiring-by-november-the-founder-29.jpg",
+        "publishedAt": "2026-12-11T11:14:37Z",
+        "lang": "en",
+        "source": {
+          "id": "fea9b4a62affc34a3dccf8839cb96dc5",
+          "name": "The Daily Upturn",
+          "url": "https://www.dailyupturn.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "f258687ecdcea5c6b4c7ca65461c42eb",
+        "title": "Tech layoffs fuel a union drive that the industry long resisted",
+        "description": "Organisers say enquiries from software workers have tripled this year, as repeated rounds of cuts erode the belief that tech jobs are secure.",
+        "content": "For most of its history the technology industry has been almost untouched by unions. Its workers were well paid, in demand and saw little need. Three years of tech layoffs have changed that. The Alliance of Digital Workers says enquiries have tripled... [5308 chars]",
+        "url": "https://www.theworkbench.example/tech-layoffs-fuel-a-union-drive-that-the-industry-long-resisted",
+        "image": "https://images.theworkbench.example/2026/12/tech-layoffs-fuel-a-union-drive-that-the-industr-810.jpg",
+        "publishedAt": "2026-12-11T08:42:50Z",
+        "lang": "en",
+        "source": {
+          "id": "6635abea66969764dd015a634e784cf3",
+          "name": "The Workbench",
+          "url": "https://www.theworkbench.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "2767192266a7621cb7af808d0949122a",
+        "title": "Caught in the tech layoffs? A financial checklist for your first 30 days",
+        "description": "From severance negotiation to health cover and stock options, here are the decisions to make quickly if your job is cut, and the ones that can wait.",
+        "content": "Losing a job is a shock, and shock is a poor state in which to sign paperwork. If you have been caught up in tech layoffs this month, the first rule is not to agree to anything on the day. Most severance offers allow at least a week to respond, and m... [1158 chars]",
+        "url": "https://www.pennywiseweekly.example/caught-in-the-tech-layoffs-a-financial-checklist-for-your-first-30-days",
+        "image": "https://images.pennywiseweekly.example/2026/12/caught-in-the-tech-layoffs-a-financial-checklist-693.jpg",
+        "publishedAt": "2026-12-10T20:31:18Z",
+        "lang": "en",
+        "source": {
+          "id": "a916cff6e34e2d1c15d722330a3e5e48",
+          "name": "Pennywise Weekly",
+          "url": "https://www.pennywiseweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "32eac64117359bf457fbfbb37c7e1786",
+        "title": "Opinion: Tech layoffs are no longer a correction. They are the business model",
+        "description": "Three years ago the industry said it had over-hired. That excuse has run out. Cutting staff has become a routine way to please shareholders.",
+        "content": "In 2023 we were told that tech layoffs were a one-off, the painful but necessary unwinding of a pandemic hiring spree. That explanation has long since expired. Companies posting record profits now trim their payrolls every winter as routinely as they... [3656 chars]",
+        "url": "https://www.meridianpost.example/2026/12/10/opinion-tech-layoffs-are-no-longer-a-correction-they-are-the-business-model",
+        "image": "https://images.meridianpost.example/2026/12/opinion-tech-layoffs-are-no-longer-a-correction-465.jpg",
+        "publishedAt": "2026-12-10T13:09:26Z",
+        "lang": "en",
+        "source": {
+          "id": "c69632ac6ba8681d84dd30c84dd300dc",
+          "name": "Meridian Post",
+          "url": "https://www.meridianpost.example",
+          "country": "us"
+        }
+      }
+    ]
+  },
+  "housing market": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 5108,
+    "articles": [
+      {
+        "id": "a2d7c013ee4f777fd3ad5ca7f1c76359",
+        "title": "Bidding wars return to the city's housing market, and buyers are not happy",
+        "description": "Agents report multiple offers on modest homes in the northern suburbs for the first time since 2022, as the local housing market heats up again.",
+        "content": "The three-bedroom ranch on Ferncliff Avenue was listed on a Thursday. By Sunday evening it had eleven offers, four of them above the asking price. Local agents say bidding wars have come back to the housing market this fall with a speed that has surp... [4884 chars]",
+        "url": "https://www.lakeshoretribune.example/2026/12/12/bidding-wars-return-to-the-city-s-housing-market-and-buyers-are-not-happy",
+        "image": "https://images.lakeshoretribune.example/2026/12/bidding-wars-return-to-the-city-s-housing-market-244.jpg",
+        "publishedAt": "2026-12-12T18:20:07Z",
+        "lang": "en",
+        "source": {
+          "id": "d8cc129065772db2b46ced94959a95a9",
+          "name": "Lakeshore Tribune",
+          "url": "https://www.lakeshoretribune.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "f4d8d05bd95c97492b75c07bb378b7c2",
+        "title": "Homebuilder stocks surge on signs the housing market has turned",
+        "description": "Shares in the largest builders rose as much as 7% after strong sales data. Some analysts warn that the rally assumes more rate cuts than are likely.",
+        "content": "Homebuilder stocks posted their strongest session since the summer on Friday after sales figures suggested the housing market has finally turned a corner. Castell Homes gained 7.3% and Whitmore Ridge added 5.8%. Not everyone was convinced. \"The marke... [1062 chars]",
+        "url": "https://www.marketmurmur.example/homebuilder-stocks-surge-on-signs-the-housing-market-has-turned",
+        "image": "https://images.marketmurmur.example/2026/12/homebuilder-stocks-surge-on-signs-the-housing-ma-663.jpg",
+        "publishedAt": "2026-12-12T16:34:15Z",
+        "lang": "en",
+        "source": {
+          "id": "75a2cb67ced464926a8221a8f459d92c",
+          "name": "Market Murmur",
+          "url": "https://www.marketmurmur.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "03a56627bb94333341aafc25a06eaf0b",
+        "title": "Home sales jump 6% as cheaper mortgages revive the housing market",
+        "description": "Sales of existing homes rose in November at the fastest pace in almost two years, a sign the housing market is thawing after a long freeze.",
+        "content": "Sales of previously owned homes rose 6.1% in November, the largest monthly gain in almost two years, as lower mortgage rates drew buyers back into the housing market. The national realtors' group said Friday that sales reached an annual rate of 4.38 ... [2161 chars]",
+        "url": "https://www.harborledger.example/2026/12/12/home-sales-jump-6-as-cheaper-mortgages-revive-the-housing-market",
+        "image": "https://images.harborledger.example/2026/12/home-sales-jump-6-as-cheaper-mortgages-revive-th-651.jpg",
+        "publishedAt": "2026-12-12T15:00:42Z",
+        "lang": "en",
+        "source": {
+          "id": "01c0edf5b2cb12c3af20853b29590c86",
+          "name": "The Harbor Ledger",
+          "url": "https://www.harborledger.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "ccbd1702603e56cb8891c13efb4122e3",
+        "title": "'We got the keys on Tuesday': first-time buyers find a way into the housing market",
+        "description": "Falling mortgage rates and more homes for sale have opened a door that many young buyers thought was closed for good.",
+        "content": "Daniel and Mireya Castro had been saving for six years and had been outbid nine times. On Tuesday they finally picked up the keys to a two-bedroom townhouse. The couple are among a growing number of first-time buyers getting into the housing market a... [5308 chars]",
+        "url": "https://www.dailyupturn.example/we-got-the-keys-on-tuesday-first-time-buyers-find-a-way-into-the-housing-market",
+        "image": "https://images.dailyupturn.example/2026/12/we-got-the-keys-on-tuesday-first-time-buyers-fin-506.jpg",
+        "publishedAt": "2026-12-12T11:45:30Z",
+        "lang": "en",
+        "source": {
+          "id": "fea9b4a62affc34a3dccf8839cb96dc5",
+          "name": "The Daily Upturn",
+          "url": "https://www.dailyupturn.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "aae685ecaef0137438ffc3646013e494",
+        "title": "A stronger housing market is bad news for renters hoping to buy",
+        "description": "Economists warn that rising sales will push prices further from the reach of tenants, whose rents have already climbed 31% in five years.",
+        "content": "For the millions of renters hoping one day to own a home, a recovering housing market is a mixed blessing at best. Lower mortgage rates help, but they also bring out competing buyers and push up prices. Economists at the Center for Shelter Policy est... [1516 chars]",
+        "url": "https://www.ridgelinedispatch.example/2026/12/11/a-stronger-housing-market-is-bad-news-for-renters-hoping-to-buy",
+        "image": "https://images.ridgelinedispatch.example/2026/12/a-stronger-housing-market-is-bad-news-for-renter-249.jpg",
+        "publishedAt": "2026-12-11T22:10:58Z",
+        "lang": "en",
+        "source": {
+          "id": "34f3448806f695076085be7beb38fcfd",
+          "name": "Ridgeline Dispatch",
+          "url": "https://www.ridgelinedispatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "881e039c277023b60b3d82e3e8bc6b41",
+        "title": "Housing market recovery rests on shaky foundations, economists warn",
+        "description": "Household debt is high, unemployment is edging up and prices remain stretched against incomes. Some forecasters see the rebound fading by mid-2027.",
+        "content": "The rebound in the housing market has been greeted with relief by estate agents and lenders. Economists are more cautious. Prices remain close to record highs relative to incomes, unemployment has risen for four months and a quarter of recent sales w... [2939 chars]",
+        "url": "https://www.kestrelreview.example/housing-market/housing-market-recovery-rests-on-shaky-foundations-economists-warn",
+        "image": "https://images.kestrelreview.example/2026/12/housing-market-recovery-rests-on-shaky-foundatio-981.jpg",
+        "publishedAt": "2026-12-11T17:26:44Z",
+        "lang": "en",
+        "source": {
+          "id": "6a1e8165535068c5808b30a8025f12ae",
+          "name": "Kestrel Financial Review",
+          "url": "https://www.kestrelreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "093705c8722aa56f2ca0b72f9ae06d72",
+        "title": "Canada's housing market diverges, with Prairie cities booming as Toronto condos sink",
+        "description": "Calgary and Saskatoon posted double-digit price gains last month. In Toronto, unsold condominiums have reached their highest level in three decades.",
+        "content": "CALGARY - Canada no longer has one housing market but several, and they are heading in opposite directions. Prices in Calgary and Saskatoon rose more than 10% over the past year as newcomers arrived from costlier provinces. In Toronto, by contrast, t... [4218 chars]",
+        "url": "https://www.cedarwire.example/news/canada-s-housing-market-diverges-with-prairie-cities-booming-as-toronto-condos-sink-5253831",
+        "image": "https://images.cedarwire.example/2026/12/canada-s-housing-market-diverges-with-prairie-ci-831.jpg",
+        "publishedAt": "2026-12-11T13:40:12Z",
+        "lang": "en",
+        "source": {
+          "id": "84477fb06cb945519c935759a361904a",
+          "name": "Cedar Wire",
+          "url": "https://www.cedarwire.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "05110d1fd9633b718b4e89e0d8d87570",
+        "title": "Housing market auction clearance rates slide as sellers refuse to budge",
+        "description": "Clearance rates in Sydney and Melbourne fell below 60% at the weekend, with vendors holding out for prices that buyers will no longer pay.",
+        "content": "Auction clearance rates fell below 60% in both Sydney and Melbourne at the weekend, the weakest result for the housing market since the winter. Agents blamed a stand-off between sellers anchored to last year's prices and buyers wary of another rate r... [4692 chars]",
+        "url": "https://www.southerncrossherald.example/news/housing-market-auction-clearance-rates-slide-as-sellers-refuse-to-budge-3614870",
+        "image": "https://images.southerncrossherald.example/2026/12/housing-market-auction-clearance-rates-slide-as-870.jpg",
+        "publishedAt": "2026-12-11T04:55:29Z",
+        "lang": "en",
+        "source": {
+          "id": "9036921c4a98ca07bc37d611e3f7bde6",
+          "name": "Southern Cross Herald",
+          "url": "https://www.southerncrossherald.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "001b68cae47cee7ad989f82e1b1ea19a",
+        "title": "Buying in a rising housing market: five mistakes to avoid",
+        "description": "When prices start moving, panic sets in. Here is how to keep a clear head, from skipping the inspection to stretching your budget too far.",
+        "content": "A housing market that is picking up speed is the most dangerous kind for a buyer. Fear of missing out leads people to waive inspections, exceed their budgets and bid on homes they have seen for fifteen minutes. We asked agents, inspectors and mortgag... [5498 chars]",
+        "url": "https://www.pennywiseweekly.example/buying-in-a-rising-housing-market-five-mistakes-to-avoid",
+        "image": "https://images.pennywiseweekly.example/2026/12/buying-in-a-rising-housing-market-five-mistakes-287.jpg",
+        "publishedAt": "2026-12-10T19:15:36Z",
+        "lang": "en",
+        "source": {
+          "id": "a916cff6e34e2d1c15d722330a3e5e48",
+          "name": "Pennywise Weekly",
+          "url": "https://www.pennywiseweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "699da46129edfe1889a015da4d023022",
+        "title": "Opinion: A 'healthy' housing market is one where prices fall",
+        "description": "We cheer every time homes get more expensive, as if that were good news. For anyone under forty it is the opposite.",
+        "content": "Listen to how we talk about the housing market. Rising prices are a recovery. Falling prices are a slump, a crisis, a crash. We do not speak this way about anything else we need to live. Nobody calls it a recovery when bread goes up. A generation has... [2446 chars]",
+        "url": "https://www.tallowfieldgazette.example/opinion/opinion-a-healthy-housing-market-is-one-where-prices-fall",
+        "image": "https://images.tallowfieldgazette.example/2026/12/opinion-a-healthy-housing-market-is-one-where-pr-998.jpg",
+        "publishedAt": "2026-12-10T07:30:00Z",
+        "lang": "en",
+        "source": {
+          "id": "46f0722b668cb057d2283ca4bbb7e933",
+          "name": "Tallowfield Gazette",
+          "url": "https://www.tallowfieldgazette.example",
+          "country": "gb"
+        }
+      }
+    ]
+  },
+  "grocery prices": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 1473,
+    "articles": [
+      {
+        "id": "5bfb7db112ca4d4e90cf084f8a6bc031",
+        "title": "Relief at the checkout: shoppers welcome the first real fall in grocery prices for four years",
+        "description": "Families tell us what lower grocery prices mean for their weekly budget, and food banks say they hope the cuts will ease demand this winter.",
+        "content": "Maureen Addo checked her receipt twice before she believed it. Her usual Friday shop had come to £71.40, almost nine pounds less than a week earlier. \"It's the first time in four years that grocery prices have gone the right way,\" said the mother of ... [3890 chars]",
+        "url": "https://www.dailyupturn.example/relief-at-the-checkout-shoppers-welcome-the-first-real-fall-in-grocery-prices-for-four-yea",
+        "image": "https://images.dailyupturn.example/2026/12/relief-at-the-checkout-shoppers-welcome-the-firs-74.jpg",
+        "publishedAt": "2026-12-12T16:22:09Z",
+        "lang": "en",
+        "source": {
+          "id": "fea9b4a62affc34a3dccf8839cb96dc5",
+          "name": "The Daily Upturn",
+          "url": "https://www.dailyupturn.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "ec6048d461e21602cf0d2655d9aac3dd",
+        "title": "Farmers fear they will pay for cheaper grocery prices",
+        "description": "Dairy and vegetable producers say supermarkets always pass the cost of a price war down the supply chain, and that some farms will not survive another squeeze.",
+        "content": "Farmers warned on Friday that they, not supermarket shareholders, would end up paying for lower grocery prices. The Growers and Dairy Producers Union said members had already been asked by buyers to \"share the investment\" in price cuts. \"We have hear... [5865 chars]",
+        "url": "https://www.tallowfieldgazette.example/grocery-prices/farmers-fear-they-will-pay-for-cheaper-grocery-prices",
+        "image": "https://images.tallowfieldgazette.example/2026/12/farmers-fear-they-will-pay-for-cheaper-grocery-p-46.jpg",
+        "publishedAt": "2026-12-12T14:50:38Z",
+        "lang": "en",
+        "source": {
+          "id": "46f0722b668cb057d2283ca4bbb7e933",
+          "name": "Tallowfield Gazette",
+          "url": "https://www.tallowfieldgazette.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "0e14c1781aa6cbff29aaf5b8aee52c3c",
+        "title": "Are grocery prices really falling? We checked 200 items",
+        "description": "Our researchers compared prices before and after the supermarket's announcement. Most cuts were real, though some products had been made more expensive only weeks earlier.",
+        "content": "When a supermarket announces lower grocery prices, it pays to read the small print. Our researchers tracked 200 items at Fairacre for eight weeks before Friday's announcement. The good news is that 164 of them are cheaper than at any point in that pe... [1948 chars]",
+        "url": "https://www.consumersentinel.example/grocery-prices/are-grocery-prices-really-falling-we-checked-200-items",
+        "image": "https://images.consumersentinel.example/2026/12/are-grocery-prices-really-falling-we-checked-200-634.jpg",
+        "publishedAt": "2026-12-12T13:05:14Z",
+        "lang": "en",
+        "source": {
+          "id": "0328a45b887da17756e9af59f2a3ab0a",
+          "name": "Consumer Sentinel",
+          "url": "https://www.consumersentinel.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "34d42e3a85338eee86d6bd198fc10e52",
+        "title": "Supermarket shares slide as investors fear a costly battle over grocery prices",
+        "description": "Fairacre fell 6% and rival Dunmore's lost 4% as the City weighed up what a price war would do to already thin profit margins.",
+        "content": "Shares in the big supermarkets fell sharply on Friday as investors took fright at the prospect of a prolonged fight over grocery prices. Fairacre dropped 6.2% and Dunmore's 4.4%, wiping more than £1.3bn from their combined value. Analysts at Morland ... [2591 chars]",
+        "url": "https://www.kestrelreview.example/grocery-prices/supermarket-shares-slide-as-investors-fear-a-costly-battle-over-grocery-prices",
+        "image": "https://images.kestrelreview.example/2026/12/supermarket-shares-slide-as-investors-fear-a-cos-221.jpg",
+        "publishedAt": "2026-12-12T10:38:50Z",
+        "lang": "en",
+        "source": {
+          "id": "6a1e8165535068c5808b30a8025f12ae",
+          "name": "Kestrel Financial Review",
+          "url": "https://www.kestrelreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "2767322003ca933f50bec75a51bbe5f8",
+        "title": "Fairacre cuts grocery prices on 1,000 staples, firing first shot in a supermarket price war",
+        "description": "The country's second-largest grocer says it will spend £240m lowering the cost of milk, bread, eggs and other basics. Rivals are expected to respond within days.",
+        "content": "Fairacre Markets has cut grocery prices on more than 1,000 everyday items in the most aggressive move by a major supermarket for a decade. The chain said on Friday that milk, bread, eggs, pasta and fresh vegetables would be reduced by an average of 1... [1958 chars]",
+        "url": "https://www.northbridgedaily.example/grocery-prices/fairacre-cuts-grocery-prices-on-1-000-staples-firing-first-shot-in-a-supermarket-price-war",
+        "image": "https://images.northbridgedaily.example/2026/12/fairacre-cuts-grocery-prices-on-1-000-staples-fi-830.jpg",
+        "publishedAt": "2026-12-12T09:12:25Z",
+        "lang": "en",
+        "source": {
+          "id": "7ce784b180fa7e45a73aab64c865ee02",
+          "name": "Northbridge Business Daily",
+          "url": "https://www.northbridgedaily.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "273837932a603b2e4401d9197adc8ff1",
+        "title": "Food inflation falls to 2.1%, the lowest in almost five years",
+        "description": "Official figures show grocery prices rising at the slowest annual pace since early 2022, helped by cheaper dairy, cooking oil and cereals.",
+        "content": "Food inflation fell to 2.1% in November, its lowest level in almost five years, official figures showed on Thursday. Grocery prices are now rising more slowly than wages for the first sustained period since 2021. Cheaper butter, cooking oil and break... [1235 chars]",
+        "url": "https://www.harborledger.example/2026/12/11/food-inflation-falls-to-2-1-the-lowest-in-almost-five-years",
+        "image": "https://images.harborledger.example/2026/12/food-inflation-falls-to-2-1-the-lowest-in-almost-537.jpg",
+        "publishedAt": "2026-12-11T20:04:47Z",
+        "lang": "en",
+        "source": {
+          "id": "01c0edf5b2cb12c3af20853b29590c86",
+          "name": "The Harbor Ledger",
+          "url": "https://www.harborledger.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "765269a4cecf1a6784ad8b4a13fa1349",
+        "title": "Discounters shrug off rivals' move on grocery prices",
+        "description": "The German-owned chains that have taken a fifth of the market say they will 'not be beaten on price' and are opening a combined 90 stores next year.",
+        "content": "Discount supermarkets say they are unmoved by larger rivals' attempts to compete on grocery prices and will press ahead with their fastest expansion in five years. Korben and Aldane, which together hold about a fifth of the market, plan 90 new stores... [753 chars]",
+        "url": "https://www.checkoutcounter.example/discounters-shrug-off-rivals-move-on-grocery-prices",
+        "image": "https://images.checkoutcounter.example/2026/12/discounters-shrug-off-rivals-move-on-grocery-pri-756.jpg",
+        "publishedAt": "2026-12-11T15:31:20Z",
+        "lang": "en",
+        "source": {
+          "id": "19d5f6db11aea80cf14cb00ef3e6cbf0",
+          "name": "Checkout Counter",
+          "url": "https://www.checkoutcounter.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "eaadcca7dd994a4b175ad6846ed46440",
+        "title": "Opinion: Don't thank the supermarkets for lower grocery prices",
+        "description": "The chains that are now congratulating themselves made record profits while families cut back on fresh food. A price cut is the least they owe us.",
+        "content": "Forgive me if I do not join the applause. The supermarkets now trumpeting lower grocery prices are the same ones that raised them faster than their own costs in 2023 and 2024 and reported the best profits in their history while doing so. What we are ... [3900 chars]",
+        "url": "https://www.meridianpost.example/2026/12/11/opinion-don-t-thank-the-supermarkets-for-lower-grocery-prices",
+        "image": "https://images.meridianpost.example/2026/12/opinion-don-t-thank-the-supermarkets-for-lower-g-784.jpg",
+        "publishedAt": "2026-12-11T10:17:55Z",
+        "lang": "en",
+        "source": {
+          "id": "c69632ac6ba8681d84dd30c84dd300dc",
+          "name": "Meridian Post",
+          "url": "https://www.meridianpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "a56830688627154a5b9353ef455ad87c",
+        "title": "Why grocery prices are easing overseas but still rising in Canada",
+        "description": "A weaker dollar, fewer competitors and long supply routes help explain why Canadian shoppers are not seeing the relief arriving in other countries.",
+        "content": "OTTAWA - While shoppers abroad are beginning to see grocery prices fall, Canadians are still paying 3.8% more for food than a year ago. Economists point to three causes: a weak dollar that makes imported produce expensive, long and costly supply rout... [3451 chars]",
+        "url": "https://www.cedarwire.example/news/why-grocery-prices-are-easing-overseas-but-still-rising-in-canada-4947002",
+        "image": "https://images.cedarwire.example/2026/12/why-grocery-prices-are-easing-overseas-but-still-2.jpg",
+        "publishedAt": "2026-12-10T17:48:03Z",
+        "lang": "en",
+        "source": {
+          "id": "84477fb06cb945519c935759a361904a",
+          "name": "Cedar Wire",
+          "url": "https://www.cedarwire.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "14264d3720cabc9ceed68c780d481fc1",
+        "title": "Traders in Mile 12 say grocery prices have doubled in a year, and customers are buying by the cup",
+        "description": "At Lagos's largest food market, sellers of rice, tomatoes and palm oil describe shrinking sales as households struggle with the cost of staples.",
+        "content": "LAGOS - At her stall in Mile 12 market, Mama Bisi now sells rice by the cup. A year ago nearly all her customers bought it by the half-bag. \"Nobody has that money again,\" she said. Traders across the market say grocery prices have roughly doubled in ... [3386 chars]",
+        "url": "https://www.lagoscommercemonitor.example/news/traders-in-mile-12-say-grocery-prices-have-doubled-in-a-year-and-customers-are-buying-by-t-3039009",
+        "image": "https://images.lagoscommercemonitor.example/2026/12/traders-in-mile-12-say-grocery-prices-have-doubl-9.jpg",
+        "publishedAt": "2026-12-09T08:26:31Z",
+        "lang": "en",
+        "source": {
+          "id": "35abf11c079556237aa091243bc2ca32",
+          "name": "Lagos Commerce Monitor",
+          "url": "https://www.lagoscommercemonitor.example",
+          "country": "ng"
+        }
+      }
+    ]
+  },
+  "energy bills": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 2764,
+    "articles": [
+      {
+        "id": "85a63d04752039b631beebde1978cec1",
+        "title": "Suppliers' profits under scrutiny as energy bills climb",
+        "description": "Voltwise, the largest domestic energy supplier, reported a 22% rise in half-year earnings a fortnight before the regulator approved higher energy bills.",
+        "content": "Energy suppliers faced renewed criticism on Thursday after it emerged that the country's largest, Voltwise, increased its half-year profit by 22% shortly before regulators approved a rise in energy bills. The company made £418m from supplying homes i... [3356 chars]",
+        "url": "https://www.harborledger.example/2026/12/11/suppliers-profits-under-scrutiny-as-energy-bills-climb",
+        "image": "https://images.harborledger.example/2026/12/suppliers-profits-under-scrutiny-as-energy-bills-960.jpg",
+        "publishedAt": "2026-12-11T14:10:52Z",
+        "lang": "en",
+        "source": {
+          "id": "01c0edf5b2cb12c3af20853b29590c86",
+          "name": "The Harbor Ledger",
+          "url": "https://www.harborledger.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "366a5e92eb97f2ec10fd82cb90a4d170",
+        "title": "Explained: why energy bills are rising when wholesale gas is getting cheaper",
+        "description": "Network upgrades, policy levies and unpaid customer debt now make up more of your bill than the energy itself.",
+        "content": "Wholesale gas costs a tenth less than it did a year ago, so the announcement of higher energy bills has puzzled many households. The explanation lies in everything else on the bill. Charges for rebuilding the electricity network, levies that fund low... [1424 chars]",
+        "url": "https://www.kestrelreview.example/energy-bills/explained-why-energy-bills-are-rising-when-wholesale-gas-is-getting-cheaper",
+        "image": "https://images.kestrelreview.example/2026/12/explained-why-energy-bills-are-rising-when-whole-439.jpg",
+        "publishedAt": "2026-12-11T11:25:39Z",
+        "lang": "en",
+        "source": {
+          "id": "6a1e8165535068c5808b30a8025f12ae",
+          "name": "Kestrel Financial Review",
+          "url": "https://www.kestrelreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "ce64ee666c95cdac42b3505cc4986cfa",
+        "title": "Pensioners 'will be too scared to put the heating on' as energy bills rise again",
+        "description": "Charities say the increase in energy bills comes at the worst possible time, with a cold snap forecast and winter payments restricted to the poorest.",
+        "content": "Pensioners will be left shivering in their homes this winter after regulators waved through yet another rise in energy bills, charities warned last night. Later Life Alliance said its helpline had taken a record number of calls from older people frig... [5203 chars]",
+        "url": "https://www.tallowfieldgazette.example/energy-bills/pensioners-will-be-too-scared-to-put-the-heating-on-as-energy-bills-rise-again",
+        "image": "https://images.tallowfieldgazette.example/2026/12/pensioners-will-be-too-scared-to-put-the-heating-823.jpg",
+        "publishedAt": "2026-12-11T09:48:27Z",
+        "lang": "en",
+        "source": {
+          "id": "46f0722b668cb057d2283ca4bbb7e933",
+          "name": "Tallowfield Gazette",
+          "url": "https://www.tallowfieldgazette.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "9b52e5175f034bf49e26d334ac89feff",
+        "title": "Energy bills are going up in January. Should you fix now?",
+        "description": "With the price cap rising and several fixed tariffs priced below it, switching could save you more than £150. We compare the best deals and explain the catches.",
+        "content": "With energy bills set to rise again on 1 January, the question we are asked most is whether to fix. For many households the answer is now yes. Eleven suppliers are offering twelve-month fixed tariffs below the new price cap, and the cheapest would sa... [2693 chars]",
+        "url": "https://www.consumersentinel.example/energy-bills/energy-bills-are-going-up-in-january-should-you-fix-now",
+        "image": "https://images.consumersentinel.example/2026/12/energy-bills-are-going-up-in-january-should-you-30.jpg",
+        "publishedAt": "2026-12-11T08:30:44Z",
+        "lang": "en",
+        "source": {
+          "id": "0328a45b887da17756e9af59f2a3ab0a",
+          "name": "Consumer Sentinel",
+          "url": "https://www.consumersentinel.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "86c9251e371b67c64a96344c67a9708f",
+        "title": "Energy bills to rise 4% in January as regulator lifts price cap",
+        "description": "A typical household will pay £1,812 a year for gas and electricity from 1 January, £70 more than now. The regulator blamed higher network charges.",
+        "content": "Energy bills will rise by 4% from 1 January after the regulator raised its price cap for the second quarter in a row. A typical household paying by direct debit will be charged £1,812 a year for gas and electricity, an increase of £70. Wholesale cost... [4450 chars]",
+        "url": "https://www.northbridgedaily.example/energy-bills/energy-bills-to-rise-4-in-january-as-regulator-lifts-price-cap",
+        "image": "https://images.northbridgedaily.example/2026/12/energy-bills-to-rise-4-in-january-as-regulator-l-660.jpg",
+        "publishedAt": "2026-12-11T07:02:16Z",
+        "lang": "en",
+        "source": {
+          "id": "7ce784b180fa7e45a73aab64c865ee02",
+          "name": "Northbridge Business Daily",
+          "url": "https://www.northbridgedaily.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "08a51e7903d64a9f5b85791027885ff8",
+        "title": "Energy bills and stagnant pay leave shift workers rationing heat",
+        "description": "A survey of 3,000 low-paid workers finds one in three has gone without heating this year so as to afford food or rent.",
+        "content": "One in three low-paid workers has gone without heating at some point this year because of the cost, according to a survey that lays bare how energy bills are shaping daily life. The poll of 3,000 people in retail, care and warehousing found night-shi... [5405 chars]",
+        "url": "https://www.theworkbench.example/energy-bills-and-stagnant-pay-leave-shift-workers-rationing-heat",
+        "image": "https://images.theworkbench.example/2026/12/energy-bills-and-stagnant-pay-leave-shift-worker-479.jpg",
+        "publishedAt": "2026-12-10T18:37:21Z",
+        "lang": "en",
+        "source": {
+          "id": "6635abea66969764dd015a634e784cf3",
+          "name": "The Workbench",
+          "url": "https://www.theworkbench.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "8a263c2733cd70af9ca8a0b1ead1152a",
+        "title": "The street that halved its energy bills by sharing solar panels",
+        "description": "Forty households in a Bristol terrace pooled their roofs and a battery the size of a garden shed. Two winters on, the numbers are in.",
+        "content": "On Harcourt Terrace the news about rising energy bills was met this week with something close to a shrug. Two years ago forty households on the Bristol street agreed to pool their rooftops, install shared solar panels and split the cost of a battery ... [5667 chars]",
+        "url": "https://www.dailyupturn.example/the-street-that-halved-its-energy-bills-by-sharing-solar-panels",
+        "image": "https://images.dailyupturn.example/2026/12/the-street-that-halved-its-energy-bills-by-shari-367.jpg",
+        "publishedAt": "2026-12-10T12:08:15Z",
+        "lang": "en",
+        "source": {
+          "id": "fea9b4a62affc34a3dccf8839cb96dc5",
+          "name": "The Daily Upturn",
+          "url": "https://www.dailyupturn.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "970260933f62ae3e8cf0ae28f9929d81",
+        "title": "Irish households still pay the highest energy bills in western Europe",
+        "description": "New figures from the statistics agency show electricity prices here are 42% above the EU average, despite three rounds of cuts by suppliers.",
+        "content": "Irish households continue to pay the highest energy bills in western Europe, according to figures published on Wednesday. Electricity prices in the Republic were 42% above the EU average in the first half of the year, even after three rounds of price... [1290 chars]",
+        "url": "https://www.quaysidecourier.example/energy-bills/irish-households-still-pay-the-highest-energy-bills-in-western-europe",
+        "image": "https://images.quaysidecourier.example/2026/12/irish-households-still-pay-the-highest-energy-bi-22.jpg",
+        "publishedAt": "2026-12-10T09:14:48Z",
+        "lang": "en",
+        "source": {
+          "id": "11cb8a53db32b3a758c4724e0b0ebd85",
+          "name": "Quayside Courier",
+          "url": "https://www.quaysidecourier.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "e1b64aff720df46bf6c901f30464d400",
+        "title": "Opinion: The price cap was meant to protect us from high energy bills. It has failed",
+        "description": "Seven years after it was introduced, the cap has killed competition and left bills higher than in most of Europe. It is time to admit the experiment has not worked.",
+        "content": "The price cap was sold as a shield for the vulnerable. Seven years on it is the price, the number towards which every supplier's tariff gravitates, updated each quarter by a regulator rather than by competition. Before the cap about a fifth of custom... [1112 chars]",
+        "url": "https://www.meridianpost.example/2026/12/09/opinion-the-price-cap-was-meant-to-protect-us-from-high-energy-bills-it-has-failed",
+        "image": "https://images.meridianpost.example/2026/12/opinion-the-price-cap-was-meant-to-protect-us-fr-444.jpg",
+        "publishedAt": "2026-12-09T21:50:06Z",
+        "lang": "en",
+        "source": {
+          "id": "c69632ac6ba8681d84dd30c84dd300dc",
+          "name": "Meridian Post",
+          "url": "https://www.meridianpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "46711e43dd45989258674513d796ca27",
+        "title": "Summer energy bills relief as rebates extended for another six months",
+        "description": "Households will receive a further $150 credit on their power bills under a federal scheme renewed on Tuesday, as forecasters warn of a hot, expensive summer.",
+        "content": "CANBERRA - Households will receive another $150 off their energy bills after the federal government extended its rebate scheme for six months. The credit will be applied automatically in two instalments from January. The Treasurer said the measure wo... [4937 chars]",
+        "url": "https://www.southerncrossherald.example/news/summer-energy-bills-relief-as-rebates-extended-for-another-six-months-9672790",
+        "image": "https://images.southerncrossherald.example/2026/12/summer-energy-bills-relief-as-rebates-extended-f-790.jpg",
+        "publishedAt": "2026-12-09T03:33:40Z",
+        "lang": "en",
+        "source": {
+          "id": "9036921c4a98ca07bc37d611e3f7bde6",
+          "name": "Southern Cross Herald",
+          "url": "https://www.southerncrossherald.example",
+          "country": "au"
+        }
+      }
+    ]
+  },
+  "four-day week": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 389,
+    "articles": [
+      {
+        "id": "e24b4bb48ceac58d2cd35dbc594339b6",
+        "title": "Does the four-day week work? What the evidence says, and what it leaves out",
+        "description": "Trials report impressive results, but the companies that sign up are not typical. Researchers urge caution before drawing conclusions for the wider economy.",
+        "content": "Supporters of the four-day week can point to a growing pile of encouraging trial results. Critics can point to a flaw common to nearly all of them. The companies that volunteer tend to be office-based, profitable and already keen on the idea. \"We are... [1386 chars]",
+        "url": "https://www.kestrelreview.example/four-day-week/does-the-four-day-week-work-what-the-evidence-says-and-what-it-leaves-out",
+        "image": "https://images.kestrelreview.example/2026/12/does-the-four-day-week-work-what-the-evidence-sa-630.jpg",
+        "publishedAt": "2026-12-12T12:40:19Z",
+        "lang": "en",
+        "source": {
+          "id": "6a1e8165535068c5808b30a8025f12ae",
+          "name": "Kestrel Financial Review",
+          "url": "https://www.kestrelreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "bfa0c9908b231bc1f331e95b82c6dcff",
+        "title": "'I got my Fridays back and my blood pressure down': life on a four-day week",
+        "description": "Castlemere employees who took part in the pilot describe what changed at work and at home when the fifth day disappeared.",
+        "content": "Before the trial, claims handler Gareth Molyneux saw his daughters for an hour on a weekday evening if the traffic was kind. Now he does the school run every Friday. \"I got my Fridays back and my blood pressure down,\" he said. He is one of 600 Castle... [2602 chars]",
+        "url": "https://www.theworkbench.example/i-got-my-fridays-back-and-my-blood-pressure-down-life-on-a-four-day-week",
+        "image": "https://images.theworkbench.example/2026/12/i-got-my-fridays-back-and-my-blood-pressure-down-932.jpg",
+        "publishedAt": "2026-12-12T10:22:47Z",
+        "lang": "en",
+        "source": {
+          "id": "6635abea66969764dd015a634e784cf3",
+          "name": "The Workbench",
+          "url": "https://www.theworkbench.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "deb18e94d431cf487908f3a36e54235e",
+        "title": "Castlemere makes four-day week permanent for 3,000 staff after trial",
+        "description": "The insurer says productivity held steady and staff turnover fell by a third during an eighteen-month pilot. Employees keep full pay for 32 hours.",
+        "content": "Castlemere Mutual will move all 3,000 of its employees to a permanent four-day week from February, becoming the largest private employer in the country to do so. The insurer said an eighteen-month trial had shown no fall in output, a 34% drop in staf... [5633 chars]",
+        "url": "https://www.northbridgedaily.example/four-day-week/castlemere-makes-four-day-week-permanent-for-3-000-staff-after-trial",
+        "image": "https://images.northbridgedaily.example/2026/12/castlemere-makes-four-day-week-permanent-for-3-0-126.jpg",
+        "publishedAt": "2026-12-12T08:15:33Z",
+        "lang": "en",
+        "source": {
+          "id": "7ce784b180fa7e45a73aab64c865ee02",
+          "name": "Northbridge Business Daily",
+          "url": "https://www.northbridgedaily.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "5b5e166dcfb3599550605c4eafa808d7",
+        "title": "Rivals in no hurry to follow as insurer adopts four-day week",
+        "description": "Large employers contacted by the Ledger praised the experiment but said customer demands and shift patterns make a four-day week impractical for them.",
+        "content": "Castlemere's competitors showed little appetite on Thursday for following it into a four-day week. Of twelve large financial employers contacted by the Ledger, none said they planned a similar move. Several pointed out that customers expect service f... [3933 chars]",
+        "url": "https://www.harborledger.example/2026/12/11/rivals-in-no-hurry-to-follow-as-insurer-adopts-four-day-week",
+        "image": "https://images.harborledger.example/2026/12/rivals-in-no-hurry-to-follow-as-insurer-adopts-f-474.jpg",
+        "publishedAt": "2026-12-11T19:55:08Z",
+        "lang": "en",
+        "source": {
+          "id": "01c0edf5b2cb12c3af20853b29590c86",
+          "name": "The Harbor Ledger",
+          "url": "https://www.harborledger.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "e0efdd8a7eecc312312976670d4c2a50",
+        "title": "Opinion: The four-day week is a perk for the laptop class",
+        "description": "Nurses, bus drivers and shop workers will go on working five days, or six, so that office staff can enjoy a long weekend. Call it what it is.",
+        "content": "How lovely for them. Three thousand insurance workers will from February enjoy a four-day week on full pay, and we are invited to celebrate this as the future of work. It is nothing of the kind. It is the future of comfortable desk work. The nurse, t... [4763 chars]",
+        "url": "https://www.tallowfieldgazette.example/opinion/opinion-the-four-day-week-is-a-perk-for-the-laptop-class",
+        "image": "https://images.tallowfieldgazette.example/2026/12/opinion-the-four-day-week-is-a-perk-for-the-lapt-254.jpg",
+        "publishedAt": "2026-12-11T16:08:52Z",
+        "lang": "en",
+        "source": {
+          "id": "46f0722b668cb057d2283ca4bbb7e933",
+          "name": "Tallowfield Gazette",
+          "url": "https://www.tallowfieldgazette.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "d344267fb237d78066583ad56521ad65",
+        "title": "Volunteering, night classes and a village choir: what people do with a four-day week",
+        "description": "Researchers who followed 2,000 workers found that the extra day off was mostly spent on family, community and learning, not on the sofa.",
+        "content": "What do people do with a whole extra day? Not, it turns out, very much television. Researchers who followed 2,000 workers through a year of the four-day week found the time went mainly on caring for relatives, volunteering, exercise and study. One ac... [4820 chars]",
+        "url": "https://www.dailyupturn.example/volunteering-night-classes-and-a-village-choir-what-people-do-with-a-four-day-week",
+        "image": "https://images.dailyupturn.example/2026/12/volunteering-night-classes-and-a-village-choir-w-330.jpg",
+        "publishedAt": "2026-12-11T13:27:36Z",
+        "lang": "en",
+        "source": {
+          "id": "fea9b4a62affc34a3dccf8839cb96dc5",
+          "name": "The Daily Upturn",
+          "url": "https://www.dailyupturn.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "545c6de24f780e7bb38b64d60bd1fc78",
+        "title": "Calls for public sector four-day week pilot as Irish firms report hiring boost",
+        "description": "The Civic Staff Union says the State should test reduced hours in at least two departments, pointing to companies that have used a four-day week to attract scarce staff.",
+        "content": "The country's largest public service union has called on the Government to pilot a four-day week in at least two departments next year. The Civic Staff Union said private firms offering reduced hours were finding it markedly easier to recruit in a ti... [4468 chars]",
+        "url": "https://www.quaysidecourier.example/four-day-week/calls-for-public-sector-four-day-week-pilot-as-irish-firms-report-hiring-boost",
+        "image": "https://images.quaysidecourier.example/2026/12/calls-for-public-sector-four-day-week-pilot-as-i-826.jpg",
+        "publishedAt": "2026-12-11T09:41:15Z",
+        "lang": "en",
+        "source": {
+          "id": "11cb8a53db32b3a758c4724e0b0ebd85",
+          "name": "Quayside Courier",
+          "url": "https://www.quaysidecourier.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "d054cdbd6e4a5ee507f20961994eb647",
+        "title": "Small businesses say a four-day week would break them",
+        "description": "A survey by the employers' chamber finds eight in ten small firms could not afford to cut hours without cutting pay, as unions push the idea in wage talks.",
+        "content": "Eight in ten small businesses say they could not survive a move to a four-day week on full pay, according to a survey released as unions prepare to raise the idea in national wage talks. The Chamber of Small Employers polled 1,500 firms. Cafe owner S... [5642 chars]",
+        "url": "https://www.southerncrossherald.example/news/small-businesses-say-a-four-day-week-would-break-them-3555441",
+        "image": "https://images.southerncrossherald.example/2026/12/small-businesses-say-a-four-day-week-would-break-441.jpg",
+        "publishedAt": "2026-12-10T23:18:29Z",
+        "lang": "en",
+        "source": {
+          "id": "9036921c4a98ca07bc37d611e3f7bde6",
+          "name": "Southern Cross Herald",
+          "url": "https://www.southerncrossherald.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "6ab8d17d440122dd1defd73094bfa46a",
+        "title": "How to ask your boss for a four-day week (and get a yes)",
+        "description": "You do not have to wait for your employer to run a trial. Career coaches share the pitch that works, and the mistakes that sink a request.",
+        "content": "You do not need to work for a pioneering company to try a four-day week. Many employees have negotiated one for themselves, and career coaches say the approach is nearly always the same. Do not open with what you want. Open with a plan for how the wo... [4245 chars]",
+        "url": "https://www.pennywiseweekly.example/how-to-ask-your-boss-for-a-four-day-week-and-get-a-yes",
+        "image": "https://images.pennywiseweekly.example/2026/12/how-to-ask-your-boss-for-a-four-day-week-and-get-739.jpg",
+        "publishedAt": "2026-12-10T17:04:41Z",
+        "lang": "en",
+        "source": {
+          "id": "a916cff6e34e2d1c15d722330a3e5e48",
+          "name": "Pennywise Weekly",
+          "url": "https://www.pennywiseweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "3a8cf0813fb8d083fc202a5379bdca46",
+        "title": "Singapore employers remain cool on four-day week despite flexible work rules",
+        "description": "Two years after guidelines required firms to consider flexible work requests, a poll finds only 4% offer a four-day week and most have no plans to.",
+        "content": "SINGAPORE - Two years after employers here were required to give fair consideration to requests for flexible work, the four-day week remains a rarity. A poll of 800 companies by recruitment firm Halden Park found only 4% offer it, and 71% said they h... [4158 chars]",
+        "url": "https://www.lioncityledger.example/four-day-week/singapore-employers-remain-cool-on-four-day-week-despite-flexible-work-rules",
+        "image": "https://images.lioncityledger.example/2026/12/singapore-employers-remain-cool-on-four-day-week-537.jpg",
+        "publishedAt": "2026-12-09T06:12:57Z",
+        "lang": "en",
+        "source": {
+          "id": "f9caf458511af7ce260d0d0544a01a4b",
+          "name": "The Lion City Ledger",
+          "url": "https://www.lioncityledger.example",
+          "country": "sg"
+        }
+      }
+    ]
+  },
+  "holiday shopping": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 4021,
+    "articles": [
+      {
+        "id": "51b1c22bbd19624b48056c388561355a",
+        "title": "Buy now, pay later use soars during holiday shopping, and counselors are worried",
+        "description": "Installment plans were used for $9.6 billion of purchases in November. Credit counselors say many shoppers are juggling several loans at once.",
+        "content": "Shoppers leaned on buy now, pay later plans more heavily than ever this holiday shopping season, splitting $9.6 billion of purchases into installments in November alone. Credit counselors say the trend worries them. Nearly half of users have three or... [1725 chars]",
+        "url": "https://www.pennywiseweekly.example/buy-now-pay-later-use-soars-during-holiday-shopping-and-counselors-are-worried",
+        "image": "https://images.pennywiseweekly.example/2026/12/buy-now-pay-later-use-soars-during-holiday-shopp-962.jpg",
+        "publishedAt": "2026-12-12T17:45:03Z",
+        "lang": "en",
+        "source": {
+          "id": "a916cff6e34e2d1c15d722330a3e5e48",
+          "name": "Pennywise Weekly",
+          "url": "https://www.pennywiseweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "3365b1b98b71a98b4a36de72dbce2545",
+        "title": "Record holiday shopping weekend masks thin margins for retailers",
+        "description": "Discounts averaged 28% across apparel and electronics. Store executives say they bought sales at the expense of profit and expect a difficult January.",
+        "content": "The headline numbers from the holiday shopping weekend were strong, but retail executives were in no mood to celebrate. Average discounts reached 28% in clothing and electronics, the deepest in six years, and several chains opened their sales a full ... [2732 chars]",
+        "url": "https://www.checkoutcounter.example/record-holiday-shopping-weekend-masks-thin-margins-for-retailers",
+        "image": "https://images.checkoutcounter.example/2026/12/record-holiday-shopping-weekend-masks-thin-margi-334.jpg",
+        "publishedAt": "2026-12-12T15:12:40Z",
+        "lang": "en",
+        "source": {
+          "id": "19d5f6db11aea80cf14cb00ef3e6cbf0",
+          "name": "Checkout Counter",
+          "url": "https://www.checkoutcounter.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "b62db51e88886176d82b03bef41954d3",
+        "title": "Holiday shopping spending up 3.8% as online sales set a record",
+        "description": "Retailers took in more over the five days from Thanksgiving than ever before, though much of the gain reflects higher prices and heavy discounting.",
+        "content": "Americans spent 3.8% more on holiday shopping over the long Thanksgiving weekend than a year ago, with online sales reaching a record $44.2 billion, according to figures released Friday by the Retail Data Council. Adjusted for inflation the increase ... [3555 chars]",
+        "url": "https://www.harborledger.example/2026/12/12/holiday-shopping-spending-up-3-8-as-online-sales-set-a-record",
+        "image": "https://images.harborledger.example/2026/12/holiday-shopping-spending-up-3-8-as-online-sales-808.jpg",
+        "publishedAt": "2026-12-12T13:30:26Z",
+        "lang": "en",
+        "source": {
+          "id": "01c0edf5b2cb12c3af20853b29590c86",
+          "name": "The Harbor Ledger",
+          "url": "https://www.harborledger.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "abebb186968cdcdbe9a435ff7ccc557f",
+        "title": "Downtown shops say holiday shopping crowds are back",
+        "description": "After several lean years, independent retailers on Main Street report their busiest start to December since before the pandemic.",
+        "content": "The line outside Hollis & Daughter Toys stretched past the bakery on Saturday morning, and owner Bev Hollis could not stop smiling. Independent stores downtown say the holiday shopping season has started better than any since 2019. Free weekend parki... [3135 chars]",
+        "url": "https://www.lakeshoretribune.example/2026/12/12/downtown-shops-say-holiday-shopping-crowds-are-back",
+        "image": "https://images.lakeshoretribune.example/2026/12/downtown-shops-say-holiday-shopping-crowds-are-b-257.jpg",
+        "publishedAt": "2026-12-12T10:05:51Z",
+        "lang": "en",
+        "source": {
+          "id": "d8cc129065772db2b46ced94959a95a9",
+          "name": "Lakeshore Tribune",
+          "url": "https://www.lakeshoretribune.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "f863100a8e32ef364781ea90112538c4",
+        "title": "Retail stocks split as holiday shopping data reveals winners and losers",
+        "description": "Discount chains and online marketplaces rallied on strong early sales, while department stores and mid-priced apparel brands sold off.",
+        "content": "Retail stocks went in two directions on Thursday as early holiday shopping data sorted the sector into winners and losers. Discounter Pennant Stores jumped 9% after raising its sales forecast. Department store operator Aldridge & Vane fell 11% after ... [5871 chars]",
+        "url": "https://www.marketmurmur.example/retail-stocks-split-as-holiday-shopping-data-reveals-winners-and-losers",
+        "image": "https://images.marketmurmur.example/2026/12/retail-stocks-split-as-holiday-shopping-data-rev-637.jpg",
+        "publishedAt": "2026-12-11T21:28:14Z",
+        "lang": "en",
+        "source": {
+          "id": "75a2cb67ced464926a8221a8f459d92c",
+          "name": "Market Murmur",
+          "url": "https://www.marketmurmur.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "cd3d74060e61a6962ee9a2a861223bee",
+        "title": "Warehouse workers describe exhausting pace of holiday shopping rush",
+        "description": "Staff at fulfilment centres say mandatory overtime, missed breaks and rising injury rates are the hidden cost of next-day delivery in December.",
+        "content": "Behind every record in online holiday shopping is a warehouse, and inside it are people walking fifteen miles a shift. Workers at three fulfilment centres told the Dispatch that mandatory overtime began in mid-November and that sixty-hour weeks are n... [1433 chars]",
+        "url": "https://www.ridgelinedispatch.example/2026/12/11/warehouse-workers-describe-exhausting-pace-of-holiday-shopping-rush",
+        "image": "https://images.ridgelinedispatch.example/2026/12/warehouse-workers-describe-exhausting-pace-of-ho-94.jpg",
+        "publishedAt": "2026-12-11T18:03:37Z",
+        "lang": "en",
+        "source": {
+          "id": "34f3448806f695076085be7beb38fcfd",
+          "name": "Ridgeline Dispatch",
+          "url": "https://www.ridgelinedispatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "e35414c3a383294fd4f71ee91ee9957a",
+        "title": "One in five holiday shopping 'deals' was cheaper earlier in the year, our investigation finds",
+        "description": "We tracked prices on 300 products for twelve months. Many seasonal discounts were calculated from inflated 'was' prices that few customers ever paid.",
+        "content": "Retailers promise the lowest prices of the year during the holiday shopping season. Our twelve-month investigation suggests that shoppers should be sceptical. Of 300 products we tracked across eight major retailers, 61 had been cheaper at some earlie... [1924 chars]",
+        "url": "https://www.consumersentinel.example/holiday-shopping/one-in-five-holiday-shopping-deals-was-cheaper-earlier-in-the-year-our-investigation-finds",
+        "image": "https://images.consumersentinel.example/2026/12/one-in-five-holiday-shopping-deals-was-cheaper-e-443.jpg",
+        "publishedAt": "2026-12-11T14:16:22Z",
+        "lang": "en",
+        "source": {
+          "id": "0328a45b887da17756e9af59f2a3ab0a",
+          "name": "Consumer Sentinel",
+          "url": "https://www.consumersentinel.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "1b52c85e27292b7475055a5eaa0925a6",
+        "title": "Second-hand gifts lose their stigma as holiday shopping goes pre-loved",
+        "description": "Resale sites report record December traffic, and surveys suggest most people would now be happy to receive a used gift.",
+        "content": "Giving someone a second-hand present used to require an apology. This year it is closer to a boast. Resale platforms say holiday shopping traffic is up by half on last December, and in one survey 68% of adults said they would be pleased to get a pre-... [5850 chars]",
+        "url": "https://www.dailyupturn.example/second-hand-gifts-lose-their-stigma-as-holiday-shopping-goes-pre-loved",
+        "image": "https://images.dailyupturn.example/2026/12/second-hand-gifts-lose-their-stigma-as-holiday-s-259.jpg",
+        "publishedAt": "2026-12-11T10:49:58Z",
+        "lang": "en",
+        "source": {
+          "id": "fea9b4a62affc34a3dccf8839cb96dc5",
+          "name": "The Daily Upturn",
+          "url": "https://www.dailyupturn.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "a586ddec216d24d8b220973cf001625a",
+        "title": "Postal strike threat hangs over holiday shopping deliveries",
+        "description": "Union members have voted 89% in favour of a walkout that could begin within a week, and retailers are urging customers to order early.",
+        "content": "OTTAWA - Retailers are urging Canadians to finish their holiday shopping early after postal workers voted 89% in favour of strike action that could begin as soon as next week. Talks between the union and the postal service resumed Wednesday with a fe... [2520 chars]",
+        "url": "https://www.cedarwire.example/news/postal-strike-threat-hangs-over-holiday-shopping-deliveries-9369470",
+        "image": "https://images.cedarwire.example/2026/12/postal-strike-threat-hangs-over-holiday-shopping-470.jpg",
+        "publishedAt": "2026-12-10T20:37:45Z",
+        "lang": "en",
+        "source": {
+          "id": "84477fb06cb945519c935759a361904a",
+          "name": "Cedar Wire",
+          "url": "https://www.cedarwire.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "87de7cf37ef40dad252c678dfa2f4fb2",
+        "title": "Opinion: I skipped holiday shopping this year. Nobody noticed",
+        "description": "My family agreed to give up presents for adults and spend a day together instead. It was easier than I expected, and I suspect we are not alone.",
+        "content": "In October I sent my family a slightly nervous email. Could we, I asked, give up holiday shopping for the adults this year and just spend a day together? I expected a fight. What I got, within the hour, was five replies that all said some version of ... [4203 chars]",
+        "url": "https://www.meridianpost.example/2026/12/10/opinion-i-skipped-holiday-shopping-this-year-nobody-noticed",
+        "image": "https://images.meridianpost.example/2026/12/opinion-i-skipped-holiday-shopping-this-year-nob-637.jpg",
+        "publishedAt": "2026-12-10T12:54:09Z",
+        "lang": "en",
+        "source": {
+          "id": "c69632ac6ba8681d84dd30c84dd300dc",
+          "name": "Meridian Post",
+          "url": "https://www.meridianpost.example",
+          "country": "us"
+        }
+      }
+    ]
+  }
+}

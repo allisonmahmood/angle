@@ -1,0 +1,1702 @@
+{
+  "film festival": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 1384,
+    "articles": [
+      {
+        "id": "ef5a8fe0eb4571dd6e30151fae1ffb27",
+        "title": "Debut drama 'Salt Season' takes top prize at Harbour Lights film festival",
+        "description": "Imogen Vale's first feature won the Golden Beacon on closing night, beating a field that included two former winners of the festival's top award.",
+        "content": "PORT MERROW - Imogen Vale's debut feature Salt Season won the Golden Beacon at the Harbour Lights film festival on Saturday night, a rare result for a first-time director in a competition that has favored established names for most of its 31-year his... [3558 chars]",
+        "url": "https://www.screennotes.example/culture/2026/12/12/debut-drama-salt-season-takes-top-prize-at-harbour-lights-film-festival",
+        "image": "https://images.screennotes.example/2026/12/ef5a8fe0eb45.jpg",
+        "publishedAt": "2026-12-12T10:56:21Z",
+        "lang": "en",
+        "source": {
+          "id": "d80597bf82bbef70673112743ad87d97",
+          "name": "Screen Notes",
+          "url": "https://www.screennotes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "c48bdc51eb7be405bcd12b22b4a8a306",
+        "title": "Harbour Lights film festival closes with record crowds and a surprise winner",
+        "description": "Organizers said ticket sales passed 212,000 across ten days, the best result since the festival moved to the waterfront in 2014.",
+        "content": "The Harbour Lights film festival wrapped up its ten-day run with record attendance and a winner few critics had tipped. Organizers said 212,000 tickets were sold across 46 screens, up 9 percent on last year, as visitors packed the waterfront venues d... [3991 chars]",
+        "url": "https://www.harbourledger.example/culture/2026/12/12/harbour-lights-film-festival-closes-with-record-crowds-and-a-surprise-winner",
+        "image": "https://images.harbourledger.example/2026/12/c48bdc51eb7b.jpg",
+        "publishedAt": "2026-12-12T05:00:52Z",
+        "lang": "en",
+        "source": {
+          "id": "f2d4c9a0ec79563a36398bbfffb5bc66",
+          "name": "The Harbour Ledger",
+          "url": "https://www.harbourledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "adcfcc48617244d2a712948f1432f6b4",
+        "title": "Why the 'Salt Season' win is a problem for the film festival circuit",
+        "description": "Our critic argues the jury rewarded a safe, tasteful film over the bolder work that made this year's lineup worth talking about.",
+        "content": "There is nothing wrong with Salt Season. That is precisely the problem. Imogen Vale's quiet coastal drama is handsome, well acted and almost entirely forgettable, and its victory at the Harbour Lights film festival says more about juries afraid of co... [3502 chars]",
+        "url": "https://www.metrocourier.example/culture/2026/12/11/why-the-salt-season-win-is-a-problem-for-the-film-festival-circuit",
+        "image": "https://images.metrocourier.example/2026/12/adcfcc486172.jpg",
+        "publishedAt": "2026-12-11T13:01:38Z",
+        "lang": "en",
+        "source": {
+          "id": "aa7957f8fc7e5a1108cc2107f22e8350",
+          "name": "Metro Courier",
+          "url": "https://www.metrocourier.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "7e0d5dd7699a59df2c0cbb3eb833d69a",
+        "title": "Imogen Vale on her film festival win: 'I kept waiting for someone to correct the envelope'",
+        "description": "The first-time director talks about making Salt Season on a shoestring budget in her home village and what comes next after the Golden Beacon.",
+        "content": "Imogen Vale was still holding the Golden Beacon when she sat down with us an hour after the ceremony, and she admitted she had not let go of it since. 'I kept waiting for someone to come back on stage and correct the envelope,' she said, laughing. Sa... [1808 chars]",
+        "url": "https://www.stagelightweekly.example/culture/2026/12/11/imogen-vale-on-her-film-festival-win-i-kept-waiting-for-someone-to-correct-the-e",
+        "image": "https://images.stagelightweekly.example/2026/12/7e0d5dd7699a.jpg",
+        "publishedAt": "2026-12-11T04:45:19Z",
+        "lang": "en",
+        "source": {
+          "id": "8eb79ed770ffa689f5cfb387c9105a39",
+          "name": "Stagelight Weekly",
+          "url": "https://www.stagelightweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "9aafd6f5305bd47e751fd750d8117cab",
+        "title": "Irish co-production among the winners at Harbour Lights film festival",
+        "description": "Dublin-based Greyhound Pictures shared the screenplay award for 'The Long Field', a rural thriller shot in County Clare.",
+        "content": "An Irish co-production has picked up the screenplay award at the Harbour Lights film festival, capping a strong year for homegrown cinema. The Long Field, a slow-burning rural thriller produced by Dublin-based Greyhound Pictures and shot in County Cl... [5451 chars]",
+        "url": "https://www.eveninglantern.example/culture/2026/12/09/irish-co-production-among-the-winners-at-harbour-lights-film-festival",
+        "image": "https://images.eveninglantern.example/2026/12/9aafd6f5305b.jpg",
+        "publishedAt": "2026-12-09T06:51:23Z",
+        "lang": "en",
+        "source": {
+          "id": "6f01e49ad49785ae4efea06512aeacb0",
+          "name": "The Evening Lantern",
+          "url": "https://www.eveninglantern.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "6aaca9919c63d59cf9d6dc2d4fd61700",
+        "title": "Streaming bidding war erupts over film festival winner 'Salt Season'",
+        "description": "Three platforms are said to be competing for worldwide rights to the Golden Beacon winner, with offers reportedly topping $14 million.",
+        "content": "A bidding war has broken out over Salt Season less than 48 hours after it won the top prize at the Harbour Lights film festival. Sources close to the sales agent said at least three streaming platforms had made offers for worldwide rights, with the h... [1578 chars]",
+        "url": "https://www.pacificdailywire.example/culture/2026/12/08/streaming-bidding-war-erupts-over-film-festival-winner-salt-season",
+        "image": "https://images.pacificdailywire.example/2026/12/6aaca9919c63.jpg",
+        "publishedAt": "2026-12-08T17:30:38Z",
+        "lang": "en",
+        "source": {
+          "id": "86e02fff4aab26533ec1a9a081c50169",
+          "name": "Pacific Daily Wire",
+          "url": "https://www.pacificdailywire.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "f4a24eb8a5cc89b7474144e0c0ab3251",
+        "title": "Indian documentary wins audience award at international film festival",
+        "description": "Ananya Rao's 'River Teachers', about volunteer schools on the Brahmaputra, was voted the festival's most popular film by ticket holders.",
+        "content": "Mumbai filmmaker Ananya Rao's documentary River Teachers has won the audience award at the Harbour Lights film festival, the first Indian film to take the prize. The documentary follows three volunteer teachers who run floating classrooms on the Brah... [6663 chars]",
+        "url": "https://www.deccansignal.example/culture/2026/12/07/indian-documentary-wins-audience-award-at-international-film-festival",
+        "image": "https://images.deccansignal.example/2026/12/f4a24eb8a5cc.jpg",
+        "publishedAt": "2026-12-07T17:25:54Z",
+        "lang": "en",
+        "source": {
+          "id": "825a92792da1f22f715ef98b42a2adaf",
+          "name": "Deccan Signal",
+          "url": "https://www.deccansignal.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "c628f11410bad917adbd117a36b3c955",
+        "title": "Film festival brought $61 million to Port Merrow, city estimates",
+        "description": "Hotels ran at 94 percent occupancy during the festival, but some residents say the event has pushed up short-term rents across the harbor district.",
+        "content": "The Harbour Lights film festival generated an estimated $61 million for the Port Merrow economy this year, according to figures released by the city's tourism office on Monday. Hotels averaged 94 percent occupancy across the ten days. But a residents... [3323 chars]",
+        "url": "https://www.civicrecord.example/culture/2026/12/07/film-festival-brought-61-million-to-port-merrow-city-estimates",
+        "image": "https://images.civicrecord.example/2026/12/c628f11410ba.jpg",
+        "publishedAt": "2026-12-07T01:04:33Z",
+        "lang": "en",
+        "source": {
+          "id": "11f360baa685bb2bbf098893209e0e16",
+          "name": "The Civic Record",
+          "url": "https://www.civicrecord.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "da77fa98a8bd999913e44abfa0e12e67",
+        "title": "Jury member breaks silence over film festival deliberations",
+        "description": "Actor Tomas Lind says the Golden Beacon vote was 'closer than anyone knows' and defends the decision to pass over the favorite.",
+        "content": "One of the seven jurors at this year's Harbour Lights film festival has spoken publicly about the deliberations, a rare break with the festival's tradition of silence. Actor Tomas Lind said the vote for the Golden Beacon was 'closer than anyone knows... [5609 chars]",
+        "url": "https://www.screennotes.example/culture/2026/12/06/jury-member-breaks-silence-over-film-festival-deliberations",
+        "image": "https://images.screennotes.example/2026/12/da77fa98a8bd.jpg",
+        "publishedAt": "2026-12-06T19:21:10Z",
+        "lang": "en",
+        "source": {
+          "id": "d80597bf82bbef70673112743ad87d97",
+          "name": "Screen Notes",
+          "url": "https://www.screennotes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "49639f3edeff77c9bf5f22cb00b9d4ec",
+        "title": "Canadian animators celebrate short film prize at Harbour Lights",
+        "description": "Montreal studio Petit Nord won best short for a hand-painted film about a lighthouse keeper, made over four years by a team of six.",
+        "content": "A tiny Montreal animation studio is celebrating after its hand-painted short won best short film at the Harbour Lights film festival. Petit Nord's The Keeper, a nine-minute film about a lighthouse keeper's final winter, took four years to complete. E... [2536 chars]",
+        "url": "https://www.northshoregazette.example/culture/2026/12/05/canadian-animators-celebrate-short-film-prize-at-harbour-lights",
+        "image": "https://images.northshoregazette.example/2026/12/49639f3edeff.jpg",
+        "publishedAt": "2026-12-05T22:18:15Z",
+        "lang": "en",
+        "source": {
+          "id": "bd2b06d2b8b23897c16ad5f93aedbf0e",
+          "name": "Northshore Gazette",
+          "url": "https://www.northshoregazette.example",
+          "country": "ca"
+        }
+      }
+    ]
+  },
+  "marathon record": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 2917,
+    "articles": [
+      {
+        "id": "f1735d87dd2d638b33c751961bcb6ac8",
+        "title": "Kipchumba smashes marathon record in Valencia with 2:00:41",
+        "description": "Kenya's Daniel Kipchumba took 54 seconds off the world marathon record on a cool, still morning, running the second half in under an hour.",
+        "content": "VALENCIA - Daniel Kipchumba of Kenya broke the men's marathon record on Sunday, crossing the line in 2 hours, 0 minutes and 41 seconds to take 54 seconds off the previous mark. The 26-year-old ran a negative split, covering the second half in 59:58 a... [2630 chars]",
+        "url": "https://www.racinglines.example/sport/2026/12/12/kipchumba-smashes-marathon-record-in-valencia-with-2-00-41",
+        "image": "https://images.racinglines.example/2026/12/f1735d87dd2d.jpg",
+        "publishedAt": "2026-12-12T11:53:38Z",
+        "lang": "en",
+        "source": {
+          "id": "adf865447faba8ac35c1295ace034655",
+          "name": "Racing Lines",
+          "url": "https://www.racinglines.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "702f68fe246cf6e29ecc80d0edef779c",
+        "title": "Marathon record falls as Kipchumba leaves rivals in his wake",
+        "description": "A ferocious surge at 32km broke the lead pack and set up the fastest marathon ever run in a race that will be talked about for years.",
+        "content": "The moment came at 32 kilometers. Daniel Kipchumba glanced over his shoulder, saw four men still with him, and simply left. Within two kilometers the lead was 40 seconds; by the finish the marathon record had been rewritten and the sub-two-hour barri... [7256 chars]",
+        "url": "https://www.fieldsidesport.example/sport/2026/12/11/marathon-record-falls-as-kipchumba-leaves-rivals-in-his-wake",
+        "image": "https://images.fieldsidesport.example/2026/12/702f68fe246c.jpg",
+        "publishedAt": "2026-12-11T12:08:12Z",
+        "lang": "en",
+        "source": {
+          "id": "ae0f346ddf57be336bc83e9941c6a1e7",
+          "name": "Fieldside Sport",
+          "url": "https://www.fieldsidesport.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "c3689061a161498fb54c834f263f4ab2",
+        "title": "Is the new marathon record a triumph of athletes or of shoes?",
+        "description": "Kipchumba wore an unreleased prototype in Valencia. Some coaches say the sport needs clearer limits before records lose their meaning.",
+        "content": "Daniel Kipchumba's marathon record is a staggering athletic feat. It is also the latest in a string of record runs in unreleased prototype shoes, and a growing number of coaches and former athletes are asking whether the sport's governing body has do... [6150 chars]",
+        "url": "https://www.metrocourier.example/sport/2026/12/11/is-the-new-marathon-record-a-triumph-of-athletes-or-of-shoes",
+        "image": "https://images.metrocourier.example/2026/12/c3689061a161.jpg",
+        "publishedAt": "2026-12-11T11:36:38Z",
+        "lang": "en",
+        "source": {
+          "id": "aa7957f8fc7e5a1108cc2107f22e8350",
+          "name": "Metro Courier",
+          "url": "https://www.metrocourier.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "f1f3eb97156c28da26690fdbc178d1e3",
+        "title": "Marathon record: what Kipchumba's 2:00:41 means for the sub-two dream",
+        "description": "Sports scientists say a legal sub-two-hour marathon is now within reach, though perhaps not for another five years.",
+        "content": "Daniel Kipchumba's 2:00:41 in Valencia has reignited the debate over when, not whether, someone will run a legal sub-two-hour marathon. Exercise physiologists at the University of Otago say the margin is now just 41 seconds, roughly 0.6 percent, and ... [7780 chars]",
+        "url": "https://www.kiwimorningpost.example/sport/2026/12/10/marathon-record-what-kipchumba-s-2-00-41-means-for-the-sub-two-dream",
+        "image": "https://images.kiwimorningpost.example/2026/12/f1f3eb97156c.jpg",
+        "publishedAt": "2026-12-10T21:58:25Z",
+        "lang": "en",
+        "source": {
+          "id": "01634e3fefddb3ffde97f1971f6a22ae",
+          "name": "Kiwi Morning Post",
+          "url": "https://www.kiwimorningpost.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "3495664736028699bc71595cdd9f8818",
+        "title": "South Africa's Mokoena third behind marathon record run",
+        "description": "Thabo Mokoena set a national record of 2:03:12 in Valencia, taking more than a minute off a mark that had stood since 2019.",
+        "content": "Thabo Mokoena finished third in Valencia on Sunday and set a South African record of 2:03:12 in the race where Daniel Kipchumba broke the world marathon record. Mokoena, 29, took 74 seconds off the national mark and said he had run the race of his li... [2044 chars]",
+        "url": "https://www.capeherald.example/sport/2026/12/09/south-africa-s-mokoena-third-behind-marathon-record-run",
+        "image": "https://images.capeherald.example/2026/12/349566473602.jpg",
+        "publishedAt": "2026-12-09T20:32:32Z",
+        "lang": "en",
+        "source": {
+          "id": "8fc1bf8639c42fdbf71504ee22304b2a",
+          "name": "Cape Herald",
+          "url": "https://www.capeherald.example",
+          "country": "za"
+        }
+      },
+      {
+        "id": "28ab55c9203e8d3ec52751657e7cf6a8",
+        "title": "Kipchumba's coach reveals altitude camp behind marathon record",
+        "description": "Twelve weeks at 2,400 meters and a strict 'no racing' policy since spring set up the record-breaking run in Valencia, his coach says.",
+        "content": "The coach behind Daniel Kipchumba's marathon record says the run in Valencia was built on twelve weeks at altitude and a decision to skip every spring race. Italian coach Marco Bellini said the pair agreed in March that Valencia would be the only tar... [1485 chars]",
+        "url": "https://www.pacificdailywire.example/sport/2026/12/09/kipchumba-s-coach-reveals-altitude-camp-behind-marathon-record",
+        "image": "https://images.pacificdailywire.example/2026/12/28ab55c9203e.jpg",
+        "publishedAt": "2026-12-09T13:09:14Z",
+        "lang": "en",
+        "source": {
+          "id": "86e02fff4aab26533ec1a9a081c50169",
+          "name": "Pacific Daily Wire",
+          "url": "https://www.pacificdailywire.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "5a5b216efc9a2b0abc8dfd9f31630320",
+        "title": "Doping questions shadow marathon record as testing data is withheld",
+        "description": "Kipchumba has never failed a test, but campaigners want the sport's integrity unit to publish how often he was tested before Valencia.",
+        "content": "Daniel Kipchumba has never failed a drugs test and there is no suggestion he has broken any rule. But within hours of his marathon record in Valencia, anti-doping campaigners called on the sport's integrity unit to publish how often he had been teste... [6734 chars]",
+        "url": "https://www.harbourledger.example/sport/2026/12/08/doping-questions-shadow-marathon-record-as-testing-data-is-withheld",
+        "image": "https://images.harbourledger.example/2026/12/5a5b216efc9a.jpg",
+        "publishedAt": "2026-12-08T14:37:01Z",
+        "lang": "en",
+        "source": {
+          "id": "f2d4c9a0ec79563a36398bbfffb5bc66",
+          "name": "The Harbour Ledger",
+          "url": "https://www.harbourledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "2b9c4a217a84b3ecad84744caa84cf78",
+        "title": "Women's race in Valencia ends just short of marathon record",
+        "description": "Ethiopia's Hiwot Bekele ran 2:10:02, the third-fastest time in history, but faded in the final 5km after being on world record pace.",
+        "content": "Ethiopia's Hiwot Bekele came within 26 seconds of the women's marathon record in Valencia on Sunday, running 2:10:02 in a race overshadowed by Daniel Kipchumba's men's world record. Bekele was on record pace at 35 kilometers before a headwind on the ... [7624 chars]",
+        "url": "https://www.deccansignal.example/sport/2026/12/08/women-s-race-in-valencia-ends-just-short-of-marathon-record",
+        "image": "https://images.deccansignal.example/2026/12/2b9c4a217a84.jpg",
+        "publishedAt": "2026-12-08T06:56:09Z",
+        "lang": "en",
+        "source": {
+          "id": "825a92792da1f22f715ef98b42a2adaf",
+          "name": "Deccan Signal",
+          "url": "https://www.deccansignal.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "a4e6a38e364216f450b998bc47068a18",
+        "title": "From goat herder to marathon record holder: the Kipchumba story",
+        "description": "Daniel Kipchumba didn't race until he was 19. Seven years later he is the fastest marathoner in history.",
+        "content": "Daniel Kipchumba did not own a pair of running shoes until he was 17. He spent his teenage years herding goats on the slopes above Iten and ran only to get to school, a round trip of 14 kilometers. On Sunday, seven years after his first race, he brok... [2899 chars]",
+        "url": "https://www.bridgeporttribune.example/sport/2026/12/07/from-goat-herder-to-marathon-record-holder-the-kipchumba-story",
+        "image": "https://images.bridgeporttribune.example/2026/12/a4e6a38e3642.jpg",
+        "publishedAt": "2026-12-07T19:03:26Z",
+        "lang": "en",
+        "source": {
+          "id": "3c3d0f63d7845d541c8cdfb726c8b645",
+          "name": "Bridgeport Tribune",
+          "url": "https://www.bridgeporttribune.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "7fba310ab3aafee94c340333579d8ae9",
+        "title": "Amateur runners share the road on marathon record day",
+        "description": "More than 28,000 runners started behind the elite field in Valencia, many learning of the world record only after they finished.",
+        "content": "For most of the 28,000 runners in Valencia on Sunday, the marathon record was something they heard about over the finish-line speakers hours after it happened. Among them was Auckland physiotherapist Mere Walker, who ran a personal best of 3:41. 'Som... [3400 chars]",
+        "url": "https://www.tasmansports.example/sport/2026/12/05/amateur-runners-share-the-road-on-marathon-record-day",
+        "image": "https://images.tasmansports.example/2026/12/7fba310ab3aa.jpg",
+        "publishedAt": "2026-12-05T18:51:00Z",
+        "lang": "en",
+        "source": {
+          "id": "9d56a585910923674274b1780216a387",
+          "name": "Tasman Sports Hub",
+          "url": "https://www.tasmansports.example",
+          "country": "nz"
+        }
+      }
+    ]
+  },
+  "album release": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 3561,
+    "articles": [
+      {
+        "id": "7c5b5af5fbc0f7c3ff3f85cd787f715f",
+        "title": "Juno Avery's surprise album release 'Glasshouse' is her boldest yet",
+        "description": "Dropped without warning at midnight, the 14-track record trades stadium pop for spare piano, field recordings and long silences.",
+        "content": "Juno Avery has never been an artist who does things quietly, which makes the album release she sprang on fans at midnight on Friday all the more surprising. Glasshouse is 14 tracks of spare piano, rain recorded outside her Nashville studio and long s... [5745 chars]",
+        "url": "https://www.soundcheckmag.example/music/2026/12/11/juno-avery-s-surprise-album-release-glasshouse-is-her-boldest-yet",
+        "image": "https://images.soundcheckmag.example/2026/12/7c5b5af5fbc0.jpg",
+        "publishedAt": "2026-12-11T12:04:19Z",
+        "lang": "en",
+        "source": {
+          "id": "a8b75e629795d1ece5f8c753953fd394",
+          "name": "Soundcheck Magazine",
+          "url": "https://www.soundcheckmag.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "9313877ab684602e9e2dedb58fdec990",
+        "title": "Surprise album release crashes streaming service for 40 minutes",
+        "description": "Demand for Juno Avery's 'Glasshouse' knocked out playback for millions of users shortly after midnight Eastern time.",
+        "content": "A surprise album release by Juno Avery briefly knocked one of the biggest streaming services offline early Saturday, leaving millions of users unable to play music for about 40 minutes. The company said an 'unprecedented spike' in requests for Glassh... [1967 chars]",
+        "url": "https://www.metrocourier.example/music/2026/12/11/surprise-album-release-crashes-streaming-service-for-40-minutes",
+        "image": "https://images.metrocourier.example/2026/12/9313877ab684.jpg",
+        "publishedAt": "2026-12-11T03:24:18Z",
+        "lang": "en",
+        "source": {
+          "id": "aa7957f8fc7e5a1108cc2107f22e8350",
+          "name": "Metro Courier",
+          "url": "https://www.metrocourier.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "1b5d1ba58106d6647a26abfd4978d5bf",
+        "title": "Glasshouse review: Juno Avery's album release is brave but exhausting",
+        "description": "Two stars. Admirable ambition can't rescue a record that mistakes stillness for depth and runs a punishing 71 minutes.",
+        "content": "There is a version of Glasshouse that is a great album. It is about 35 minutes long. The record that Juno Avery actually put out, in a surprise album release on Friday, runs to 71 minutes, and long stretches of it feel less like intimacy than indulge... [1783 chars]",
+        "url": "https://www.lowlandtimes.example/music/2026/12/11/glasshouse-review-juno-avery-s-album-release-is-brave-but-exhausting",
+        "image": "https://images.lowlandtimes.example/2026/12/1b5d1ba58106.jpg",
+        "publishedAt": "2026-12-11T01:28:12Z",
+        "lang": "en",
+        "source": {
+          "id": "f5c9d8ecd52077f69716f85090f45083",
+          "name": "Lowland Times",
+          "url": "https://www.lowlandtimes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "fbc064cb5e299fac5b205950adeb61da",
+        "title": "Inside the secret album release: how Juno Avery kept 'Glasshouse' hidden",
+        "description": "No promo, no leaks, and only nine people who had heard the record. Her label explains how they pulled off the year's best-kept secret.",
+        "content": "Only nine people had heard Glasshouse before it went live at midnight, according to Juno Avery's label, and none of them had a copy. The album release was planned for eight months under the codename 'Greenhouse', with masters stored on a single offli... [5892 chars]",
+        "url": "https://www.stagelightweekly.example/music/2026/12/10/inside-the-secret-album-release-how-juno-avery-kept-glasshouse-hidden",
+        "image": "https://images.stagelightweekly.example/2026/12/fbc064cb5e29.jpg",
+        "publishedAt": "2026-12-10T03:30:20Z",
+        "lang": "en",
+        "source": {
+          "id": "8eb79ed770ffa689f5cfb387c9105a39",
+          "name": "Stagelight Weekly",
+          "url": "https://www.stagelightweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "e818b5fb37d6b7efc9c89faa1d46e577",
+        "title": "Record stores scramble after vinyl album release sells out in hours",
+        "description": "Independent shops in Toronto and Vancouver say they received a fraction of the copies they ordered of Juno Avery's 'Glasshouse'.",
+        "content": "Independent record stores across Canada say they were caught off guard by the surprise album release of Juno Avery's Glasshouse, with limited vinyl pressings selling out within hours on Saturday. Several Toronto shop owners said they received fewer t... [7335 chars]",
+        "url": "https://www.northshoregazette.example/music/2026/12/09/record-stores-scramble-after-vinyl-album-release-sells-out-in-hours",
+        "image": "https://images.northshoregazette.example/2026/12/e818b5fb37d6.jpg",
+        "publishedAt": "2026-12-09T05:52:36Z",
+        "lang": "en",
+        "source": {
+          "id": "bd2b06d2b8b23897c16ad5f93aedbf0e",
+          "name": "Northshore Gazette",
+          "url": "https://www.northshoregazette.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "2e287d5353c993905899f75a272b6f5b",
+        "title": "Juno Avery album release tipped to top charts in 11 countries",
+        "description": "Early sales data suggests 'Glasshouse' could post the biggest opening week for a female artist this year despite having no single.",
+        "content": "Juno Avery's Glasshouse is on course to debut at number one in at least 11 countries, according to early sales data, an unusual feat for an album release with no lead single and no promotional campaign. Industry analysts said the record had been stre... [4707 chars]",
+        "url": "https://www.harbourledger.example/music/2026/12/08/juno-avery-album-release-tipped-to-top-charts-in-11-countries",
+        "image": "https://images.harbourledger.example/2026/12/2e287d5353c9.jpg",
+        "publishedAt": "2026-12-08T15:31:49Z",
+        "lang": "en",
+        "source": {
+          "id": "f2d4c9a0ec79563a36398bbfffb5bc66",
+          "name": "The Harbour Ledger",
+          "url": "https://www.harbourledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "abeb68f50d1fae3e5a526e4a135a69fc",
+        "title": "Fans decode hidden messages in Juno Avery's new album release",
+        "description": "Listeners say the field recordings on 'Glasshouse' include a voicemail, a radio broadcast and a countdown that ends on a date in March.",
+        "content": "Within hours of the album release, fans had begun picking apart the field recordings on Juno Avery's Glasshouse for clues. One widely shared theory says a faint voice on the closing track is reading a countdown that ends on March 14. Avery's team dec... [2116 chars]",
+        "url": "https://www.kiwimorningpost.example/music/2026/12/07/fans-decode-hidden-messages-in-juno-avery-s-new-album-release",
+        "image": "https://images.kiwimorningpost.example/2026/12/abeb68f50d1f.jpg",
+        "publishedAt": "2026-12-07T17:52:16Z",
+        "lang": "en",
+        "source": {
+          "id": "01634e3fefddb3ffde97f1971f6a22ae",
+          "name": "Kiwi Morning Post",
+          "url": "https://www.kiwimorningpost.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "aee44d365cf56e9dbac98261236ba506",
+        "title": "Local session players credited on Juno Avery's album release",
+        "description": "Two Bridgeport musicians who recorded strings for 'Glasshouse' last spring say they had no idea who the album was for.",
+        "content": "Two Bridgeport musicians who played on Juno Avery's surprise album release say they recorded their parts last spring without knowing who the music was for. Cellist Dana Ruiz and violinist Omar Haddad were hired through a Nashville contractor for what... [4634 chars]",
+        "url": "https://www.bridgeporttribune.example/music/2026/12/07/local-session-players-credited-on-juno-avery-s-album-release",
+        "image": "https://images.bridgeporttribune.example/2026/12/aee44d365cf5.jpg",
+        "publishedAt": "2026-12-07T16:53:03Z",
+        "lang": "en",
+        "source": {
+          "id": "3c3d0f63d7845d541c8cdfb726c8b645",
+          "name": "Bridgeport Tribune",
+          "url": "https://www.bridgeporttribune.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "f2c98c64d7ea6f2aa2cfd203e0da67e8",
+        "title": "Juno Avery's album release reignites debate over surprise drops",
+        "description": "Marketing experts say surprise releases work only for the biggest names and can hurt smaller artists competing for attention the same week.",
+        "content": "Juno Avery's surprise album release has reignited a long-running debate in the music industry over whether no-warning drops help or harm the wider market. Marketing executives say the strategy only works for a handful of superstars, and that smaller ... [6846 chars]",
+        "url": "https://www.deccansignal.example/music/2026/12/07/juno-avery-s-album-release-reignites-debate-over-surprise-drops",
+        "image": "https://images.deccansignal.example/2026/12/f2c98c64d7ea.jpg",
+        "publishedAt": "2026-12-07T11:41:08Z",
+        "lang": "en",
+        "source": {
+          "id": "825a92792da1f22f715ef98b42a2adaf",
+          "name": "Deccan Signal",
+          "url": "https://www.deccansignal.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "09375c43d13efe1f24ec6f1a95ee5035",
+        "title": "Glasshouse: an album release that asks you to slow down",
+        "description": "Juno Avery's quiet new record is an act of defiance in an industry built on constant noise, writes our music correspondent.",
+        "content": "We are told that nobody listens to albums any more, that attention is measured in seconds and that every song needs a hook in the first five. Juno Avery's Glasshouse, an album release that arrived without warning on Friday, ignores all of that. It as... [2895 chars]",
+        "url": "https://www.eveninglantern.example/music/2026/12/07/glasshouse-an-album-release-that-asks-you-to-slow-down",
+        "image": "https://images.eveninglantern.example/2026/12/09375c43d13e.jpg",
+        "publishedAt": "2026-12-07T03:03:20Z",
+        "lang": "en",
+        "source": {
+          "id": "6f01e49ad49785ae4efea06512aeacb0",
+          "name": "The Evening Lantern",
+          "url": "https://www.eveninglantern.example",
+          "country": "ie"
+        }
+      }
+    ]
+  },
+  "art auction": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 742,
+    "articles": [
+      {
+        "id": "a97d72c10329a7c2f94b557a45b04fe5",
+        "title": "Lost Halvorsen seascape fetches $38.2 million at New York art auction",
+        "description": "The 1911 painting, missing from public view for more than 80 years, sold after a 14-minute bidding battle between four phone bidders.",
+        "content": "NEW YORK - A seascape by Norwegian painter Ingrid Halvorsen that had not been seen in public since 1942 sold for $38.2 million at an art auction on Thursday night, more than doubling the previous record for the artist. Storm at Utvær was rediscovered... [6794 chars]",
+        "url": "https://www.canvasandcoin.example/arts/2026/12/12/lost-halvorsen-seascape-fetches-38-2-million-at-new-york-art-auction",
+        "image": "https://images.canvasandcoin.example/2026/12/a97d72c10329.jpg",
+        "publishedAt": "2026-12-12T07:05:23Z",
+        "lang": "en",
+        "source": {
+          "id": "aaf636307ce41f8422063b1cefcffef6",
+          "name": "Canvas & Coin",
+          "url": "https://www.canvasandcoin.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "dc522634c08e6fb1493afdf85e6ce8f8",
+        "title": "The Halvorsen sale proves the art auction market is back. Or does it?",
+        "description": "A single record result can mask a market where half the lots sold below estimate and several high-profile works were withdrawn.",
+        "content": "The headlines will focus on the $38.2 million paid for Ingrid Halvorsen's Storm at Utvær, and rightly so. But the rest of Thursday's art auction told a more cautious story. Of the 41 lots offered, 19 sold below their low estimate, six went unsold and... [3581 chars]",
+        "url": "https://www.galleryreview.example/arts/2026/12/09/the-halvorsen-sale-proves-the-art-auction-market-is-back-or-does-it",
+        "image": "https://images.galleryreview.example/2026/12/dc522634c08e.jpg",
+        "publishedAt": "2026-12-09T20:51:37Z",
+        "lang": "en",
+        "source": {
+          "id": "e1ce8ae6926f83ed07ae51122440652f",
+          "name": "The Gallery Review",
+          "url": "https://www.galleryreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "9372a23ee28012ade2955626e1a54096",
+        "title": "Vermont family's attic find sells for millions at art auction",
+        "description": "The Larsen family discovered the Halvorsen painting while clearing their late grandmother's farmhouse and almost sent it to a yard sale.",
+        "content": "When the Larsen family started clearing their grandmother's farmhouse in rural Vermont last spring, the dark painting behind the wardrobe was destined for the yard sale pile. On Thursday it sold for $38.2 million at a Manhattan art auction. 'We thoug... [3351 chars]",
+        "url": "https://www.civicrecord.example/arts/2026/12/09/vermont-family-s-attic-find-sells-for-millions-at-art-auction",
+        "image": "https://images.civicrecord.example/2026/12/9372a23ee280.jpg",
+        "publishedAt": "2026-12-09T14:28:18Z",
+        "lang": "en",
+        "source": {
+          "id": "11f360baa685bb2bbf098893209e0e16",
+          "name": "The Civic Record",
+          "url": "https://www.civicrecord.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "4fc8986419a6ed08a5cd4179e2659f57",
+        "title": "Norway calls for lost painting to return home after art auction",
+        "description": "Norwegian officials say Halvorsen's 'Storm at Utvær' is part of the nation's heritage and urge the unnamed buyer to consider a long-term loan.",
+        "content": "Norway's culture minister has urged the anonymous buyer of Ingrid Halvorsen's Storm at Utvær to allow the painting to be shown in Oslo, after it sold for $38.2 million at a New York art auction. The minister said the work was 'part of Norway's story'... [6161 chars]",
+        "url": "https://www.lowlandtimes.example/arts/2026/12/09/norway-calls-for-lost-painting-to-return-home-after-art-auction",
+        "image": "https://images.lowlandtimes.example/2026/12/4fc8986419a6.jpg",
+        "publishedAt": "2026-12-09T07:21:42Z",
+        "lang": "en",
+        "source": {
+          "id": "f5c9d8ecd52077f69716f85090f45083",
+          "name": "Lowland Times",
+          "url": "https://www.lowlandtimes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "ddaf6a733aca5afdc5e3e36da0c30cc4",
+        "title": "Who bought the Halvorsen? Art auction buyer's identity sparks speculation",
+        "description": "The winning bid came from a phone line handled by the auction house's Asia desk, fueling rumors of a new private museum in Singapore.",
+        "content": "The winning bid for Ingrid Halvorsen's Storm at Utvær came through a telephone line staffed by the auction house's Asia department, and that detail alone was enough to send the art world's rumor mill into overdrive on Friday. Several dealers said the... [4542 chars]",
+        "url": "https://www.metrocourier.example/arts/2026/12/08/who-bought-the-halvorsen-art-auction-buyer-s-identity-sparks-speculation",
+        "image": "https://images.metrocourier.example/2026/12/ddaf6a733aca.jpg",
+        "publishedAt": "2026-12-08T21:27:34Z",
+        "lang": "en",
+        "source": {
+          "id": "aa7957f8fc7e5a1108cc2107f22e8350",
+          "name": "Metro Courier",
+          "url": "https://www.metrocourier.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "ec60a77ab46f719384453cd8d8cecb7f",
+        "title": "Halvorsen art auction record lifts prices for Nordic painters",
+        "description": "Dealers say inquiries for works by Scandinavian modernists have jumped since Thursday's sale, with some galleries raising asking prices.",
+        "content": "Dealers in Nordic art say their phones have not stopped ringing since Thursday's record-breaking art auction in New York. A Sydney gallery that specializes in Scandinavian modernism said it had received more inquiries in two days than in the previous... [7757 chars]",
+        "url": "https://www.pacificdailywire.example/arts/2026/12/07/halvorsen-art-auction-record-lifts-prices-for-nordic-painters",
+        "image": "https://images.pacificdailywire.example/2026/12/ec60a77ab46f.jpg",
+        "publishedAt": "2026-12-07T15:07:09Z",
+        "lang": "en",
+        "source": {
+          "id": "86e02fff4aab26533ec1a9a081c50169",
+          "name": "Pacific Daily Wire",
+          "url": "https://www.pacificdailywire.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "4ca5b84650db2c771fc510c70df894c9",
+        "title": "Restorers reveal what they found under the Halvorsen seascape",
+        "description": "Infrared scans before the art auction showed an earlier composition beneath the storm, including a figure Halvorsen later painted over.",
+        "content": "Before Ingrid Halvorsen's Storm at Utvær went under the hammer, conservators spent four months cleaning and scanning the canvas, and what they found beneath the paint surprised them. Infrared images reveal an earlier composition in which a woman stan... [6439 chars]",
+        "url": "https://www.galleryreview.example/arts/2026/12/07/restorers-reveal-what-they-found-under-the-halvorsen-seascape",
+        "image": "https://images.galleryreview.example/2026/12/4ca5b84650db.jpg",
+        "publishedAt": "2026-12-07T14:25:23Z",
+        "lang": "en",
+        "source": {
+          "id": "e1ce8ae6926f83ed07ae51122440652f",
+          "name": "The Gallery Review",
+          "url": "https://www.galleryreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "34975c5b57b192dc53839f0c1fcff283",
+        "title": "Art auction season ends with mixed results for African modernists",
+        "description": "Works by Irma Stern and Gerard Sekoto peers performed strongly, while several contemporary lots failed to find buyers in London and New York.",
+        "content": "The autumn art auction season has closed with uneven results for African artists, according to an analysis of sales in London and New York. Modernist works from the mid-20th century performed strongly, with several exceeding their high estimates, but... [6578 chars]",
+        "url": "https://www.capeherald.example/arts/2026/12/07/art-auction-season-ends-with-mixed-results-for-african-modernists",
+        "image": "https://images.capeherald.example/2026/12/34975c5b57b1.jpg",
+        "publishedAt": "2026-12-07T11:00:20Z",
+        "lang": "en",
+        "source": {
+          "id": "8fc1bf8639c42fdbf71504ee22304b2a",
+          "name": "Cape Herald",
+          "url": "https://www.capeherald.example",
+          "country": "za"
+        }
+      },
+      {
+        "id": "82928e5d2114163925e276a40b13c88b",
+        "title": "Art auction houses face scrutiny over guarantees after record sale",
+        "description": "Financial guarantees helped secure the Halvorsen consignment. Critics say the practice hides who really profits from headline sales.",
+        "content": "The record-breaking sale of Ingrid Halvorsen's Storm at Utvær was backed by a third-party guarantee, according to a footnote in the art auction catalog, and that detail has renewed scrutiny of a practice critics say obscures who really profits. Under... [2967 chars]",
+        "url": "https://www.prairieobserver.example/arts/2026/12/06/art-auction-houses-face-scrutiny-over-guarantees-after-record-sale",
+        "image": "https://images.prairieobserver.example/2026/12/82928e5d2114.jpg",
+        "publishedAt": "2026-12-06T22:51:31Z",
+        "lang": "en",
+        "source": {
+          "id": "c8d0f746628354fcc35c846126abec83",
+          "name": "The Prairie Observer",
+          "url": "https://www.prairieobserver.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "774b64fbe11c051872153619abb388b0",
+        "title": "Bridgeport museum's small Halvorsen sketch suddenly in the spotlight",
+        "description": "After the record art auction, the Bridgeport Museum of Art says visitors are lining up to see a pencil study the artist made in 1909.",
+        "content": "For decades, a small pencil sketch by Ingrid Halvorsen hung largely unnoticed in a side gallery at the Bridgeport Museum of Art. Since Thursday's record art auction in New York, there has been a line to see it. The museum's director said attendance h... [2659 chars]",
+        "url": "https://www.bridgeporttribune.example/arts/2026/12/05/bridgeport-museum-s-small-halvorsen-sketch-suddenly-in-the-spotlight",
+        "image": "https://images.bridgeporttribune.example/2026/12/774b64fbe11c.jpg",
+        "publishedAt": "2026-12-05T20:01:35Z",
+        "lang": "en",
+        "source": {
+          "id": "3c3d0f63d7845d541c8cdfb726c8b645",
+          "name": "Bridgeport Tribune",
+          "url": "https://www.bridgeporttribune.example",
+          "country": "us"
+        }
+      }
+    ]
+  },
+  "stadium concert": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 1906,
+    "articles": [
+      {
+        "id": "ba8df2ed9e839a9264c843ff1b59a33c",
+        "title": "The Lanterns' stadium concert in Chicago was a three-hour victory lap",
+        "description": "The reunited band played 34 songs to a crowd of 61,000, closing with an acoustic encore that had the whole stadium singing.",
+        "content": "CHICAGO - Twelve years after their acrimonious split, The Lanterns walked onto the stage at Soldier Field on Saturday night and played for three hours and four minutes. The stadium concert, the first of 28 on their reunion tour, drew 61,000 people an... [3404 chars]",
+        "url": "https://www.soundcheckmag.example/music/2026/12/12/the-lanterns-stadium-concert-in-chicago-was-a-three-hour-victory-lap",
+        "image": "https://images.soundcheckmag.example/2026/12/ba8df2ed9e83.jpg",
+        "publishedAt": "2026-12-12T00:38:45Z",
+        "lang": "en",
+        "source": {
+          "id": "a8b75e629795d1ece5f8c753953fd394",
+          "name": "Soundcheck Magazine",
+          "url": "https://www.soundcheckmag.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "386f1a011f5f251d1efbda492be8c9f0",
+        "title": "Stadium concert traffic leaves thousands stranded after show",
+        "description": "Fans waited up to three hours for trains after The Lanterns' reunion show, prompting city officials to promise changes before the next date.",
+        "content": "Thousands of fans were left stranded for up to three hours after The Lanterns' stadium concert in Chicago on Saturday, as transit services struggled to cope with crowds leaving the lakefront. City officials apologized on Sunday and said extra trains ... [5847 chars]",
+        "url": "https://www.civicrecord.example/music/2026/12/11/stadium-concert-traffic-leaves-thousands-stranded-after-show",
+        "image": "https://images.civicrecord.example/2026/12/386f1a011f5f.jpg",
+        "publishedAt": "2026-12-11T19:04:51Z",
+        "lang": "en",
+        "source": {
+          "id": "11f360baa685bb2bbf098893209e0e16",
+          "name": "The Civic Record",
+          "url": "https://www.civicrecord.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "50f01ac6fbd5a133b7ef8ee279ed910f",
+        "title": "Dynamic pricing pushed stadium concert tickets past $900, fans say",
+        "description": "Fans of The Lanterns are furious after seeing face-value seats climb in real time. The band says it didn't know the system was in use.",
+        "content": "Fans who tried to buy tickets for The Lanterns' reunion tour say they watched prices for the same seats climb from $145 to more than $900 while they waited in an online queue. The band said on Sunday that it had not approved dynamic pricing for the s... [2981 chars]",
+        "url": "https://www.metrocourier.example/music/2026/12/09/dynamic-pricing-pushed-stadium-concert-tickets-past-900-fans-say",
+        "image": "https://images.metrocourier.example/2026/12/50f01ac6fbd5.jpg",
+        "publishedAt": "2026-12-09T22:58:26Z",
+        "lang": "en",
+        "source": {
+          "id": "aa7957f8fc7e5a1108cc2107f22e8350",
+          "name": "Metro Courier",
+          "url": "https://www.metrocourier.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "22ac701d00b80707f54d342c986a9c23",
+        "title": "The Lanterns confirm UK stadium concert dates for next summer",
+        "description": "The reunited band will play Wembley, Murrayfield and Cardiff in July, with tickets going on sale in January under a capped-price system.",
+        "content": "The Lanterns will bring their reunion tour to Britain next summer with stadium concert dates in London, Edinburgh and Cardiff, the band announced on Monday. Tickets will go on sale in January, and the band said all UK prices would be fixed at face va... [4843 chars]",
+        "url": "https://www.lowlandtimes.example/music/2026/12/08/the-lanterns-confirm-uk-stadium-concert-dates-for-next-summer",
+        "image": "https://images.lowlandtimes.example/2026/12/22ac701d00b8.jpg",
+        "publishedAt": "2026-12-08T18:23:18Z",
+        "lang": "en",
+        "source": {
+          "id": "f5c9d8ecd52077f69716f85090f45083",
+          "name": "Lowland Times",
+          "url": "https://www.lowlandtimes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "95405eadbf54d6997b72000f58668d22",
+        "title": "Behind the stage: building a stadium concert in 72 hours",
+        "description": "We followed the crew of 140 who assembled The Lanterns' 47-meter stage, which travels in 62 trucks between cities.",
+        "content": "It takes 62 trucks, 140 crew members and about 72 hours to build the stage for The Lanterns' stadium concert, and almost all of it happens while the city sleeps. Production manager Keisha Monroe walked us through the 47-meter steel structure, the 900... [2881 chars]",
+        "url": "https://www.stagelightweekly.example/music/2026/12/08/behind-the-stage-building-a-stadium-concert-in-72-hours",
+        "image": "https://images.stagelightweekly.example/2026/12/95405eadbf54.jpg",
+        "publishedAt": "2026-12-08T00:50:57Z",
+        "lang": "en",
+        "source": {
+          "id": "8eb79ed770ffa689f5cfb387c9105a39",
+          "name": "Stagelight Weekly",
+          "url": "https://www.stagelightweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "0dd535e21e5fbcfb4d1204541504d99a",
+        "title": "Toronto stadium concert sells out in eleven minutes",
+        "description": "Canadian fans snapped up all 52,000 tickets for The Lanterns' August show, with organizers adding a second night almost immediately.",
+        "content": "The Lanterns' first Canadian stadium concert in more than a decade sold out in eleven minutes on Tuesday, according to the promoter, who announced a second Toronto date within the hour. About 52,000 tickets were sold for the August 14 show. Hundreds ... [3833 chars]",
+        "url": "https://www.prairieobserver.example/music/2026/12/07/toronto-stadium-concert-sells-out-in-eleven-minutes",
+        "image": "https://images.prairieobserver.example/2026/12/0dd535e21e5f.jpg",
+        "publishedAt": "2026-12-07T23:53:31Z",
+        "lang": "en",
+        "source": {
+          "id": "c8d0f746628354fcc35c846126abec83",
+          "name": "The Prairie Observer",
+          "url": "https://www.prairieobserver.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "7b134bf4521615998fc25338fc6ecd10",
+        "title": "A stadium concert is not the same as a great gig",
+        "description": "The Lanterns' reunion is a spectacle, but something is lost when a band built on small rooms plays to 60,000 people, our critic writes.",
+        "content": "I first saw The Lanterns in the back room of a Dublin pub in 2009, in front of perhaps 80 people. On Saturday I watched them on a screen the size of a building at a stadium concert in Chicago, and while the songs were the same, the band was not. That... [6312 chars]",
+        "url": "https://www.eveninglantern.example/music/2026/12/07/a-stadium-concert-is-not-the-same-as-a-great-gig",
+        "image": "https://images.eveninglantern.example/2026/12/7b134bf45216.jpg",
+        "publishedAt": "2026-12-07T11:11:54Z",
+        "lang": "en",
+        "source": {
+          "id": "6f01e49ad49785ae4efea06512aeacb0",
+          "name": "The Evening Lantern",
+          "url": "https://www.eveninglantern.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "a73d3be0414fa2b90b72e193fd0c4450",
+        "title": "Stadium concert noise complaints prompt curfew review in Sydney",
+        "description": "Residents near the city's main stadium say a recent run of shows has been too loud and too late. Promoters warn a curfew could cost tours.",
+        "content": "Sydney's council is reviewing noise rules for stadium concert events after residents complained about a run of late shows this spring. Locals say music has been audible more than two kilometers away. Promoters, who are bidding to bring The Lanterns' ... [4979 chars]",
+        "url": "https://www.pacificdailywire.example/music/2026/12/07/stadium-concert-noise-complaints-prompt-curfew-review-in-sydney",
+        "image": "https://images.pacificdailywire.example/2026/12/a73d3be0414f.jpg",
+        "publishedAt": "2026-12-07T05:35:18Z",
+        "lang": "en",
+        "source": {
+          "id": "86e02fff4aab26533ec1a9a081c50169",
+          "name": "Pacific Daily Wire",
+          "url": "https://www.pacificdailywire.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "b80f0e86b108a9616540633c8b7829a7",
+        "title": "Bus company charters sold out for The Lanterns' stadium concert",
+        "description": "A Bridgeport coach operator has added six buses to take fans to the band's New Jersey show after its first trip filled in a day.",
+        "content": "A Bridgeport bus company says it has added six coaches to take fans to The Lanterns' stadium concert in New Jersey next month, after its first charter sold out within a day. Owner Frank DiNapoli said he had not seen demand like it in 30 years. 'Peopl... [4526 chars]",
+        "url": "https://www.bridgeporttribune.example/music/2026/12/06/bus-company-charters-sold-out-for-the-lanterns-stadium-concert",
+        "image": "https://images.bridgeporttribune.example/2026/12/b80f0e86b108.jpg",
+        "publishedAt": "2026-12-06T20:25:25Z",
+        "lang": "en",
+        "source": {
+          "id": "3c3d0f63d7845d541c8cdfb726c8b645",
+          "name": "Bridgeport Tribune",
+          "url": "https://www.bridgeporttribune.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "1da83e37447f630602d3b85702cae117",
+        "title": "Auckland in the running for The Lanterns' stadium concert",
+        "description": "Promoters are in talks to bring the reunion tour to Eden Park in March, though no deal has been signed and capacity limits remain an issue.",
+        "content": "Auckland could host a stadium concert by The Lanterns next March, with promoters confirming early talks about adding Eden Park to the band's reunion tour. Any deal would depend on the stadium's limit on the number of concerts it can hold each year, w... [3516 chars]",
+        "url": "https://www.kiwimorningpost.example/music/2026/12/06/auckland-in-the-running-for-the-lanterns-stadium-concert",
+        "image": "https://images.kiwimorningpost.example/2026/12/1da83e37447f.jpg",
+        "publishedAt": "2026-12-06T14:50:58Z",
+        "lang": "en",
+        "source": {
+          "id": "01634e3fefddb3ffde97f1971f6a22ae",
+          "name": "Kiwi Morning Post",
+          "url": "https://www.kiwimorningpost.example",
+          "country": "nz"
+        }
+      }
+    ]
+  },
+  "museum reopening": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 486,
+    "articles": [
+      {
+        "id": "7eafe66af7e6fda44cad58ee9a4faf9d",
+        "title": "Museum reopening: Halden Gallery returns after a four-year rebuild",
+        "description": "The redesigned museum has doubled its exhibition space and moved its famous tapestry collection into a new climate-controlled hall.",
+        "content": "The Halden Gallery reopened to the public on Saturday after a four-year, £186 million rebuild that has doubled its exhibition space and transformed one of the country's most loved museums. The museum reopening was marked by a free open day that drew ... [5267 chars]",
+        "url": "https://www.galleryreview.example/arts/2026/12/10/museum-reopening-halden-gallery-returns-after-a-four-year-rebuild",
+        "image": "https://images.galleryreview.example/2026/12/7eafe66af7e6.jpg",
+        "publishedAt": "2026-12-10T16:05:32Z",
+        "lang": "en",
+        "source": {
+          "id": "e1ce8ae6926f83ed07ae51122440652f",
+          "name": "The Gallery Review",
+          "url": "https://www.galleryreview.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "e892c6bc568c059b971e15438d5cd76a",
+        "title": "Halden Gallery museum reopening goes £40 million over budget",
+        "description": "An audit shows the rebuild cost far more than planned, with delays blamed on flooding, contractor disputes and rising steel prices.",
+        "content": "The rebuild behind the Halden Gallery's museum reopening this weekend came in £40 million over budget and 19 months late, according to an audit seen by this newspaper. The report blames flooding in the basement levels, a dispute with the original mai... [7138 chars]",
+        "url": "https://www.harbourledger.example/arts/2026/12/10/halden-gallery-museum-reopening-goes-40-million-over-budget",
+        "image": "https://images.harbourledger.example/2026/12/e892c6bc568c.jpg",
+        "publishedAt": "2026-12-10T02:10:14Z",
+        "lang": "en",
+        "source": {
+          "id": "f2d4c9a0ec79563a36398bbfffb5bc66",
+          "name": "The Harbour Ledger",
+          "url": "https://www.harbourledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "828a27acddc2282c74889e93cb723b52",
+        "title": "The Halden museum reopening is a triumph of architecture over art",
+        "description": "The new galleries are breathtaking. The problem is that the building is now more interesting than much of what hangs inside it.",
+        "content": "Walk into the new Halden Gallery and you will look up. Everyone does. The museum reopening has given the city a soaring atrium of pale stone and glass that is easily the most beautiful public room built here in a generation. The trouble starts when y... [3890 chars]",
+        "url": "https://www.lowlandtimes.example/arts/2026/12/09/the-halden-museum-reopening-is-a-triumph-of-architecture-over-art",
+        "image": "https://images.lowlandtimes.example/2026/12/828a27acddc2.jpg",
+        "publishedAt": "2026-12-09T16:13:13Z",
+        "lang": "en",
+        "source": {
+          "id": "f5c9d8ecd52077f69716f85090f45083",
+          "name": "Lowland Times",
+          "url": "https://www.lowlandtimes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "5d5899fcd3532d6cac7a379b90b6831d",
+        "title": "Free entry stays as Halden Gallery confirms museum reopening plans",
+        "description": "Trustees had considered charging for the first time in the museum's history but backed down after public opposition.",
+        "content": "The Halden Gallery will remain free to enter after its museum reopening, its trustees confirmed on Friday, ending months of speculation that the institution would introduce charges for the first time in its 120-year history. A public consultation dre... [3640 chars]",
+        "url": "https://www.civicrecord.example/arts/2026/12/09/free-entry-stays-as-halden-gallery-confirms-museum-reopening-plans",
+        "image": "https://images.civicrecord.example/2026/12/5d5899fcd353.jpg",
+        "publishedAt": "2026-12-09T15:34:17Z",
+        "lang": "en",
+        "source": {
+          "id": "11f360baa685bb2bbf098893209e0e16",
+          "name": "The Civic Record",
+          "url": "https://www.civicrecord.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "2b43bf4d474bd7cc61723720cdcc6cc8",
+        "title": "Irish tapestries take pride of place in Halden museum reopening",
+        "description": "A set of 17th-century Kilkenny tapestries, rarely shown for conservation reasons, are the centerpiece of the gallery's new textile hall.",
+        "content": "Six tapestries woven in Kilkenny in the 1680s are the centerpiece of the new textile hall unveiled at the Halden Gallery's museum reopening this weekend. The tapestries were last shown together in 1987 and have spent most of the past four decades rol... [6118 chars]",
+        "url": "https://www.eveninglantern.example/arts/2026/12/09/irish-tapestries-take-pride-of-place-in-halden-museum-reopening",
+        "image": "https://images.eveninglantern.example/2026/12/2b43bf4d474b.jpg",
+        "publishedAt": "2026-12-09T01:35:34Z",
+        "lang": "en",
+        "source": {
+          "id": "6f01e49ad49785ae4efea06512aeacb0",
+          "name": "The Evening Lantern",
+          "url": "https://www.eveninglantern.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "5d4c65994216fba938d1141742056886",
+        "title": "Museum reopening boom: why galleries are rebuilding now",
+        "description": "From Halden to Hamburg, at least a dozen major museums are reopening after expansions. Directors explain why the timing lined up.",
+        "content": "The Halden Gallery's museum reopening this weekend is part of a wave. At least a dozen major museums in Europe and North America are reopening after rebuilds or expansions between now and the end of next year. Directors say the timing is partly a han... [3879 chars]",
+        "url": "https://www.canvasandcoin.example/arts/2026/12/08/museum-reopening-boom-why-galleries-are-rebuilding-now",
+        "image": "https://images.canvasandcoin.example/2026/12/5d4c65994216.jpg",
+        "publishedAt": "2026-12-08T22:54:39Z",
+        "lang": "en",
+        "source": {
+          "id": "aaf636307ce41f8422063b1cefcffef6",
+          "name": "Canvas & Coin",
+          "url": "https://www.canvasandcoin.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "bd0fb1addfe48683a7d6e28be721cc4e",
+        "title": "Halden museum reopening includes return of looted bronze to Benin",
+        "description": "The gallery handed back a 16th-century bronze plaque in a ceremony days before reopening, and has opened a room explaining its history.",
+        "content": "Days before its museum reopening, the Halden Gallery returned a 16th-century bronze plaque to representatives of the Kingdom of Benin in a private ceremony, the gallery confirmed. A new room at the reopened museum now tells the story of how the plaqu... [5072 chars]",
+        "url": "https://www.capeherald.example/arts/2026/12/08/halden-museum-reopening-includes-return-of-looted-bronze-to-benin",
+        "image": "https://images.capeherald.example/2026/12/bd0fb1addfe4.jpg",
+        "publishedAt": "2026-12-08T04:14:23Z",
+        "lang": "en",
+        "source": {
+          "id": "8fc1bf8639c42fdbf71504ee22304b2a",
+          "name": "Cape Herald",
+          "url": "https://www.capeherald.example",
+          "country": "za"
+        }
+      },
+      {
+        "id": "f5496d3a87769c038ba926857ef27629",
+        "title": "Indian miniatures shine in museum reopening abroad",
+        "description": "The Halden Gallery has given its Mughal and Rajput paintings a dedicated room for the first time, curated with scholars from Jaipur.",
+        "content": "Indian miniature paintings have been given a dedicated gallery for the first time at the Halden Gallery, whose museum reopening this weekend has been praised for widening the institution's focus beyond European art. The room, curated with scholars fr... [2753 chars]",
+        "url": "https://www.deccansignal.example/arts/2026/12/08/indian-miniatures-shine-in-museum-reopening-abroad",
+        "image": "https://images.deccansignal.example/2026/12/f5496d3a8776.jpg",
+        "publishedAt": "2026-12-08T03:53:13Z",
+        "lang": "en",
+        "source": {
+          "id": "825a92792da1f22f715ef98b42a2adaf",
+          "name": "Deccan Signal",
+          "url": "https://www.deccansignal.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "f941efcdc83519e1f724bcbb9bd1c7ea",
+        "title": "Families flood Halden Gallery on museum reopening weekend",
+        "description": "A new hands-on children's floor proved the biggest draw on opening day, with staff turning visitors away by mid-afternoon.",
+        "content": "The biggest crowds at the Halden Gallery's museum reopening on Saturday were not in front of the old masters. They were on the fourth floor, where a new hands-on space for children lets young visitors weave on a loom, mix pigments and build sculpture... [6263 chars]",
+        "url": "https://www.stagelightweekly.example/arts/2026/12/07/families-flood-halden-gallery-on-museum-reopening-weekend",
+        "image": "https://images.stagelightweekly.example/2026/12/f941efcdc835.jpg",
+        "publishedAt": "2026-12-07T18:47:36Z",
+        "lang": "en",
+        "source": {
+          "id": "8eb79ed770ffa689f5cfb387c9105a39",
+          "name": "Stagelight Weekly",
+          "url": "https://www.stagelightweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "55cc8a88394db72a50ddc2a7ee246423",
+        "title": "Accessibility advocates praise Halden museum reopening, with caveats",
+        "description": "Step-free access and tactile models are a big improvement, campaigners say, but signage and seating still fall short.",
+        "content": "Disability campaigners have broadly welcomed the Halden Gallery's museum reopening, saying the rebuilt building is far more accessible than the cramped Victorian galleries it replaced. Every floor now has step-free access, and tactile models of key w... [3650 chars]",
+        "url": "https://www.northshoregazette.example/arts/2026/12/07/accessibility-advocates-praise-halden-museum-reopening-with-caveats",
+        "image": "https://images.northshoregazette.example/2026/12/55cc8a88394d.jpg",
+        "publishedAt": "2026-12-07T10:13:50Z",
+        "lang": "en",
+        "source": {
+          "id": "bd2b06d2b8b23897c16ad5f93aedbf0e",
+          "name": "Northshore Gazette",
+          "url": "https://www.northshoregazette.example",
+          "country": "ca"
+        }
+      }
+    ]
+  },
+  "rugby final": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 2244,
+    "articles": [
+      {
+        "id": "f457c0b0bcd33bff0584578b7536c089",
+        "title": "Rugby final: Harlow Hawks edge Brennock in extra-time classic",
+        "description": "A drop goal with 40 seconds left in extra time gave the Hawks a 27-24 win and their first title in 22 years.",
+        "content": "LONDON - Harlow Hawks won their first league title in 22 years on Saturday after Callum Reid's drop goal with 40 seconds left in extra time sealed a 27-24 victory over Brennock in a rugby final that swung back and forth for more than 100 minutes. Bre... [2236 chars]",
+        "url": "https://www.fieldsidesport.example/sport/2026/12/12/rugby-final-harlow-hawks-edge-brennock-in-extra-time-classic",
+        "image": "https://images.fieldsidesport.example/2026/12/f457c0b0bcd3.jpg",
+        "publishedAt": "2026-12-12T14:33:16Z",
+        "lang": "en",
+        "source": {
+          "id": "ae0f346ddf57be336bc83e9941c6a1e7",
+          "name": "Fieldside Sport",
+          "url": "https://www.fieldsidesport.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "ba712317eaa127c8c733cb1ce671a19e",
+        "title": "Referee decision overshadows rugby final as Brennock fume",
+        "description": "Brennock's coach says a disallowed try in the 78th minute was the wrong call, and has asked for an explanation from the governing body.",
+        "content": "Brennock's head coach accused match officials of costing his side the title after a 78th-minute try was disallowed for a forward pass in the rugby final at Twickenham. Replays appeared to show the ball traveling backwards from the passer's hands. 'Ev... [7048 chars]",
+        "url": "https://www.harbourledger.example/sport/2026/12/12/referee-decision-overshadows-rugby-final-as-brennock-fume",
+        "image": "https://images.harbourledger.example/2026/12/ba712317eaa1.jpg",
+        "publishedAt": "2026-12-12T03:24:38Z",
+        "lang": "en",
+        "source": {
+          "id": "f2d4c9a0ec79563a36398bbfffb5bc66",
+          "name": "The Harbour Ledger",
+          "url": "https://www.harbourledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "6d9b0dac1a9f5ff8f7ff8f9a8c4d9a9e",
+        "title": "Kiwi fly-half Callum Reid the hero of English rugby final",
+        "description": "The 24-year-old from Hamilton kicked 17 points including the winning drop goal, capping a remarkable first season in England.",
+        "content": "Hamilton-born fly-half Callum Reid was the hero of the English rugby final on Saturday, kicking 17 points including a winning drop goal in the dying seconds of extra time. Reid, 24, joined the Harlow Hawks last summer after being overlooked for a Sup... [7506 chars]",
+        "url": "https://www.tasmansports.example/sport/2026/12/11/kiwi-fly-half-callum-reid-the-hero-of-english-rugby-final",
+        "image": "https://images.tasmansports.example/2026/12/6d9b0dac1a9f.jpg",
+        "publishedAt": "2026-12-11T23:48:47Z",
+        "lang": "en",
+        "source": {
+          "id": "9d56a585910923674274b1780216a387",
+          "name": "Tasman Sports Hub",
+          "url": "https://www.tasmansports.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "611e4ab6c4ae408e4d763d212db240d0",
+        "title": "Irish contingent split by rugby final result",
+        "description": "Four Irish internationals played at Twickenham, two on each side. Brennock captain Seán Moran called it the hardest loss of his career.",
+        "content": "There were four Irish internationals on the pitch at Twickenham on Saturday, and the rugby final left them split down the middle. Brennock captain Seán Moran, who has won two titles with the club, called the extra-time defeat the hardest loss of his ... [4633 chars]",
+        "url": "https://www.eveninglantern.example/sport/2026/12/11/irish-contingent-split-by-rugby-final-result",
+        "image": "https://images.eveninglantern.example/2026/12/611e4ab6c4ae.jpg",
+        "publishedAt": "2026-12-11T16:03:03Z",
+        "lang": "en",
+        "source": {
+          "id": "6f01e49ad49785ae4efea06512aeacb0",
+          "name": "The Evening Lantern",
+          "url": "https://www.eveninglantern.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "b8f79aad8dd9a41726a6f2728f144a58",
+        "title": "Rugby final draws record U.S. streaming audience",
+        "description": "More than 1.2 million American viewers watched the English title decider, a sign of growing interest ahead of the next World Cup.",
+        "content": "The English rugby final drew more than 1.2 million viewers in the United States on Saturday, a record for a club match on American streaming, according to the broadcaster. Executives said the extra-time drama helped push the audience higher late in t... [2539 chars]",
+        "url": "https://www.metrocourier.example/sport/2026/12/11/rugby-final-draws-record-u-s-streaming-audience",
+        "image": "https://images.metrocourier.example/2026/12/b8f79aad8dd9.jpg",
+        "publishedAt": "2026-12-11T08:57:36Z",
+        "lang": "en",
+        "source": {
+          "id": "aa7957f8fc7e5a1108cc2107f22e8350",
+          "name": "Metro Courier",
+          "url": "https://www.metrocourier.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "2efbf13e501d017e31042824f4817155",
+        "title": "Hawks' rugby final win completes remarkable rise from near-collapse",
+        "description": "Five years ago the club was weeks from administration. Saturday's title shows what patient rebuilding can do.",
+        "content": "Five years ago, Harlow Hawks were weeks away from going out of business. Players were paid late, the training ground had been sold and the club was bottom of the league. On Saturday they won a rugby final at Twickenham in front of 81,000 people. Few ... [3336 chars]",
+        "url": "https://www.lowlandtimes.example/sport/2026/12/11/hawks-rugby-final-win-completes-remarkable-rise-from-near-collapse",
+        "image": "https://images.lowlandtimes.example/2026/12/2efbf13e501d.jpg",
+        "publishedAt": "2026-12-11T07:52:06Z",
+        "lang": "en",
+        "source": {
+          "id": "f5c9d8ecd52077f69716f85090f45083",
+          "name": "Lowland Times",
+          "url": "https://www.lowlandtimes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "66d2bb1e6cb8578693c83180f3817124",
+        "title": "Springbok winger scores twice in losing rugby final",
+        "description": "Sipho Ndlovu's two tries for Brennock were not enough, but his performance has strengthened his case for a national recall.",
+        "content": "Springbok winger Sipho Ndlovu scored two tries for Brennock in Saturday's rugby final at Twickenham but finished on the losing side as Harlow Hawks won 27-24 in extra time. Ndlovu, 28, has not played for South Africa since 2024, and his performance p... [5084 chars]",
+        "url": "https://www.capeherald.example/sport/2026/12/08/springbok-winger-scores-twice-in-losing-rugby-final",
+        "image": "https://images.capeherald.example/2026/12/66d2bb1e6cb8.jpg",
+        "publishedAt": "2026-12-08T05:59:43Z",
+        "lang": "en",
+        "source": {
+          "id": "8fc1bf8639c42fdbf71504ee22304b2a",
+          "name": "Cape Herald",
+          "url": "https://www.capeherald.example",
+          "country": "za"
+        }
+      },
+      {
+        "id": "75653e521766e56477ef5867188afa03",
+        "title": "Player ratings from an epic rugby final at Twickenham",
+        "description": "Callum Reid earns a nine, but Brennock's back row deserves credit for a ferocious first half. Who stood out and who struggled.",
+        "content": "Harlow Hawks: Callum Reid 9 - Ice-cold with the boot all day and a drop goal that will be replayed for years. Tom Ashby 8 - Relentless at the breakdown. Eoin Gallagher 7 - Won crucial lineouts in extra time. Brennock: Seán Moran 8 - Led from the fron... [7054 chars]",
+        "url": "https://www.fieldsidesport.example/sport/2026/12/07/player-ratings-from-an-epic-rugby-final-at-twickenham",
+        "image": "https://images.fieldsidesport.example/2026/12/75653e521766.jpg",
+        "publishedAt": "2026-12-07T19:59:51Z",
+        "lang": "en",
+        "source": {
+          "id": "ae0f346ddf57be336bc83e9941c6a1e7",
+          "name": "Fieldside Sport",
+          "url": "https://www.fieldsidesport.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "a7a724ca3cee176298f0319c518f59a3",
+        "title": "Concussion concerns after rugby final as player stays on",
+        "description": "Brennock's Jack Turner continued for eight minutes after a heavy head knock, raising fresh questions about head injury protocols.",
+        "content": "Player welfare campaigners have questioned why Brennock flanker Jack Turner stayed on the pitch for eight minutes after an apparent head knock in Saturday's rugby final. Footage shows Turner struggling to stand after a collision. The independent doct... [6325 chars]",
+        "url": "https://www.kiwimorningpost.example/sport/2026/12/06/concussion-concerns-after-rugby-final-as-player-stays-on",
+        "image": "https://images.kiwimorningpost.example/2026/12/a7a724ca3cee.jpg",
+        "publishedAt": "2026-12-06T21:52:19Z",
+        "lang": "en",
+        "source": {
+          "id": "01634e3fefddb3ffde97f1971f6a22ae",
+          "name": "Kiwi Morning Post",
+          "url": "https://www.kiwimorningpost.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "55279e3577178d6733252878506ef0a7",
+        "title": "Harlow celebrates rugby final win with open-top bus parade",
+        "description": "Tens of thousands lined the streets of the market town on Sunday to welcome home their champions.",
+        "content": "Tens of thousands of people lined the streets of Harlow on Sunday as the town's rugby team paraded the league trophy on an open-top bus, a day after winning the rugby final at Twickenham. Police estimated the crowd at more than 40,000, almost half th... [7532 chars]",
+        "url": "https://www.civicrecord.example/sport/2026/12/06/harlow-celebrates-rugby-final-win-with-open-top-bus-parade",
+        "image": "https://images.civicrecord.example/2026/12/55279e357717.jpg",
+        "publishedAt": "2026-12-06T08:58:32Z",
+        "lang": "en",
+        "source": {
+          "id": "11f360baa685bb2bbf098893209e0e16",
+          "name": "The Civic Record",
+          "url": "https://www.civicrecord.example",
+          "country": "us"
+        }
+      }
+    ]
+  },
+  "series finale": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 3128,
+    "articles": [
+      {
+        "id": "82514dae40bb6b1163addf6976d05e72",
+        "title": "'The Quiet Coast' series finale delivers a bittersweet goodbye",
+        "description": "After six seasons, the hit drama ends with a quiet, character-driven episode that ties up its central mystery without any last-minute twist.",
+        "content": "After six seasons, The Quiet Coast has signed off with a series finale that is almost defiantly small. There is no final twist, no shock death and no explosion. Instead, the show's creators give the Morrow family one last dinner, answer the question ... [6032 chars]",
+        "url": "https://www.screennotes.example/entertainment/2026/12/12/the-quiet-coast-series-finale-delivers-a-bittersweet-goodbye",
+        "image": "https://images.screennotes.example/2026/12/82514dae40bb.jpg",
+        "publishedAt": "2026-12-12T21:13:53Z",
+        "lang": "en",
+        "source": {
+          "id": "d80597bf82bbef70673112743ad87d97",
+          "name": "Screen Notes",
+          "url": "https://www.screennotes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "8af002435cf14601cf8fda9e17695372",
+        "title": "Fans furious as 'The Quiet Coast' series finale skips the big reveal",
+        "description": "Social media lit up with complaints that the ending answered the wrong question and left the show's biggest mystery unresolved.",
+        "content": "Fans of The Quiet Coast took to social media in their thousands on Sunday night to complain that the series finale left the show's biggest mystery unanswered. While the episode revealed who started the fire, it said nothing about the identity of the ... [4114 chars]",
+        "url": "https://www.metrocourier.example/entertainment/2026/12/11/fans-furious-as-the-quiet-coast-series-finale-skips-the-big-reveal",
+        "image": "https://images.metrocourier.example/2026/12/8af002435cf1.jpg",
+        "publishedAt": "2026-12-11T10:44:11Z",
+        "lang": "en",
+        "source": {
+          "id": "aa7957f8fc7e5a1108cc2107f22e8350",
+          "name": "Metro Courier",
+          "url": "https://www.metrocourier.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "087f7da175a0a7875655e8daeeb26b8b",
+        "title": "Showrunner defends 'The Quiet Coast' series finale: 'We ended it on purpose'",
+        "description": "Nadia Brandt says she always planned to leave the lighthouse question open, and that answering it would have betrayed the show.",
+        "content": "The Quiet Coast showrunner Nadia Brandt has defended the drama's series finale, saying the decision to leave its central mystery unresolved was planned from the beginning. 'We knew in the writers' room in 2020 that we would never tell people who was ... [3003 chars]",
+        "url": "https://www.stagelightweekly.example/entertainment/2026/12/11/showrunner-defends-the-quiet-coast-series-finale-we-ended-it-on-purpose",
+        "image": "https://images.stagelightweekly.example/2026/12/087f7da175a0.jpg",
+        "publishedAt": "2026-12-11T01:08:32Z",
+        "lang": "en",
+        "source": {
+          "id": "8eb79ed770ffa689f5cfb387c9105a39",
+          "name": "Stagelight Weekly",
+          "url": "https://www.stagelightweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "c578b08dfbc34dd719c95ced57a31ec5",
+        "title": "Series finale review: The Quiet Coast ends as it began, beautifully",
+        "description": "Five stars. A finale that trusts its audience, honors its characters and reminds us why this was the best drama on television.",
+        "content": "It is very hard to end a television show well. Most series finales try to do too much, cramming in answers and cameos until the thing collapses under its own weight. The Quiet Coast does the opposite. Its last episode is 58 minutes of people talking ... [6744 chars]",
+        "url": "https://www.lowlandtimes.example/entertainment/2026/12/09/series-finale-review-the-quiet-coast-ends-as-it-began-beautifully",
+        "image": "https://images.lowlandtimes.example/2026/12/c578b08dfbc3.jpg",
+        "publishedAt": "2026-12-09T10:44:18Z",
+        "lang": "en",
+        "source": {
+          "id": "f5c9d8ecd52077f69716f85090f45083",
+          "name": "Lowland Times",
+          "url": "https://www.lowlandtimes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "381651e4a94cf0f370002d1e4a630421",
+        "title": "'The Quiet Coast' series finale breaks streaming records",
+        "description": "The final episode was watched by 31 million households in its first three days, the biggest debut for a drama on the platform.",
+        "content": "The series finale of The Quiet Coast was watched by 31 million households worldwide in its first three days, according to figures released by the streaming platform on Wednesday, making it the most-watched drama episode in the service's history. View... [2439 chars]",
+        "url": "https://www.pacificdailywire.example/entertainment/2026/12/08/the-quiet-coast-series-finale-breaks-streaming-records",
+        "image": "https://images.pacificdailywire.example/2026/12/381651e4a94c.jpg",
+        "publishedAt": "2026-12-08T08:56:19Z",
+        "lang": "en",
+        "source": {
+          "id": "86e02fff4aab26533ec1a9a081c50169",
+          "name": "Pacific Daily Wire",
+          "url": "https://www.pacificdailywire.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "01a4ab29f30b89821b4c1d2fe653e3b4",
+        "title": "Coromandel town says goodbye to 'The Quiet Coast' after series finale",
+        "description": "Residents of the small town where the drama was filmed held a screening on the beach, and businesses worry about life after the show.",
+        "content": "About 2,000 people gathered on the beach at Te Aroha Bay on Sunday night to watch the series finale of The Quiet Coast, the hit drama filmed in the small Coromandel town for six years. Local businesses say the show transformed the area, bringing tens... [5200 chars]",
+        "url": "https://www.kiwimorningpost.example/entertainment/2026/12/08/coromandel-town-says-goodbye-to-the-quiet-coast-after-series-finale",
+        "image": "https://images.kiwimorningpost.example/2026/12/01a4ab29f30b.jpg",
+        "publishedAt": "2026-12-08T03:19:55Z",
+        "lang": "en",
+        "source": {
+          "id": "01634e3fefddb3ffde97f1971f6a22ae",
+          "name": "Kiwi Morning Post",
+          "url": "https://www.kiwimorningpost.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "bfa92135860d74927fe58a22989883ef",
+        "title": "The best fan theories that the series finale didn't answer",
+        "description": "From the twin brother to the radio signals, we round up the theories that 'The Quiet Coast' left hanging, and which still hold up.",
+        "content": "The series finale of The Quiet Coast may have closed the book on the Morrow family, but it left plenty of loose threads for fans to pull. We've rounded up the five most popular theories that the show never confirmed or denied, from the long-rumored t... [2774 chars]",
+        "url": "https://www.northshoregazette.example/entertainment/2026/12/07/the-best-fan-theories-that-the-series-finale-didn-t-answer",
+        "image": "https://images.northshoregazette.example/2026/12/bfa92135860d.jpg",
+        "publishedAt": "2026-12-07T17:09:46Z",
+        "lang": "en",
+        "source": {
+          "id": "bd2b06d2b8b23897c16ad5f93aedbf0e",
+          "name": "Northshore Gazette",
+          "url": "https://www.northshoregazette.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "925fd575fe6c85eca9dc896b2b037bbf",
+        "title": "Series finale fatigue: why big TV endings keep disappointing",
+        "description": "As 'The Quiet Coast' divides fans, critics say the culture of online theorizing sets endings up to fail before they air.",
+        "content": "The divided reaction to The Quiet Coast's series finale is part of a familiar pattern. Critics and academics say the culture of online theorizing that surrounds big television dramas now makes satisfying endings almost impossible, because fans build ... [1911 chars]",
+        "url": "https://www.deccansignal.example/entertainment/2026/12/07/series-finale-fatigue-why-big-tv-endings-keep-disappointing",
+        "image": "https://images.deccansignal.example/2026/12/925fd575fe6c.jpg",
+        "publishedAt": "2026-12-07T09:43:23Z",
+        "lang": "en",
+        "source": {
+          "id": "825a92792da1f22f715ef98b42a2adaf",
+          "name": "Deccan Signal",
+          "url": "https://www.deccansignal.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "7965c3ba119df7b44ebc9dfb817ac9fe",
+        "title": "'The Quiet Coast' star Eliza Ward on filming the series finale",
+        "description": "The actor describes the last day on set, the scene she couldn't get through without crying and why she kept her character's coat.",
+        "content": "Eliza Ward has played Maggie Morrow for six years, and she says the hardest day of filming The Quiet Coast was the last one. 'We shot the dinner scene from the series finale over two days, and I couldn't get through it without crying,' she said. 'We ... [4422 chars]",
+        "url": "https://www.screennotes.example/entertainment/2026/12/06/the-quiet-coast-star-eliza-ward-on-filming-the-series-finale",
+        "image": "https://images.screennotes.example/2026/12/7965c3ba119d.jpg",
+        "publishedAt": "2026-12-06T22:58:03Z",
+        "lang": "en",
+        "source": {
+          "id": "d80597bf82bbef70673112743ad87d97",
+          "name": "Screen Notes",
+          "url": "https://www.screennotes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "b5ccb719beaee6e97a13b1fab92822d6",
+        "title": "Spin-off rumors grow after 'The Quiet Coast' series finale",
+        "description": "A post-credits scene featuring a minor character has fueled talk of a follow-up series, though the platform has not confirmed plans.",
+        "content": "A short scene after the credits of The Quiet Coast's series finale has sent fans into a frenzy over a possible spin-off. The 40-second clip shows Constable Ruth Abara, a minor character, arriving at a new posting in a remote mountain town. The stream... [7361 chars]",
+        "url": "https://www.prairieobserver.example/entertainment/2026/12/05/spin-off-rumors-grow-after-the-quiet-coast-series-finale",
+        "image": "https://images.prairieobserver.example/2026/12/b5ccb719beae.jpg",
+        "publishedAt": "2026-12-05T22:42:40Z",
+        "lang": "en",
+        "source": {
+          "id": "c8d0f746628354fcc35c846126abec83",
+          "name": "The Prairie Observer",
+          "url": "https://www.prairieobserver.example",
+          "country": "ca"
+        }
+      }
+    ]
+  },
+  "music awards": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 2675,
+    "articles": [
+      {
+        "id": "6306624a52424ad75f84f09ad1acf140",
+        "title": "Music awards nominations: Juno Avery and Kai Mensah lead the field",
+        "description": "Avery's surprise album 'Glasshouse' earned eight nods, while Ghanaian-British rapper Mensah picked up seven including album of the year.",
+        "content": "Juno Avery and Kai Mensah lead the nominations for next year's music awards, announced in Los Angeles on Tuesday. Avery's surprise album Glasshouse, released just three weeks before the eligibility deadline, earned eight nominations including album o... [4473 chars]",
+        "url": "https://www.soundcheckmag.example/music/2026/12/12/music-awards-nominations-juno-avery-and-kai-mensah-lead-the-field",
+        "image": "https://images.soundcheckmag.example/2026/12/6306624a5242.jpg",
+        "publishedAt": "2026-12-12T19:15:21Z",
+        "lang": "en",
+        "source": {
+          "id": "a8b75e629795d1ece5f8c753953fd394",
+          "name": "Soundcheck Magazine",
+          "url": "https://www.soundcheckmag.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "371cdb5349e516fe1723e4bde596d350",
+        "title": "Music awards snubs: the biggest omissions from this year's nominations",
+        "description": "The year's best-selling album was shut out of the major categories, and several critically acclaimed records got nothing at all.",
+        "content": "Every year the music awards nominations bring at least one jaw-dropping snub, and this year there were several. The best-selling album of the year was shut out of every major category, picking up only a nomination for engineering. Two of the most cri... [3210 chars]",
+        "url": "https://www.metrocourier.example/music/2026/12/11/music-awards-snubs-the-biggest-omissions-from-this-year-s-nominations",
+        "image": "https://images.metrocourier.example/2026/12/371cdb5349e5.jpg",
+        "publishedAt": "2026-12-11T19:46:36Z",
+        "lang": "en",
+        "source": {
+          "id": "aa7957f8fc7e5a1108cc2107f22e8350",
+          "name": "Metro Courier",
+          "url": "https://www.metrocourier.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "1dd10be83f6e70b4d426f2f58fd1120b",
+        "title": "British acts set record with 19 music awards nominations",
+        "description": "Kai Mensah, The Lanterns and folk singer Ivy Harrow are among a record number of UK artists recognized by the American academy.",
+        "content": "British artists have received a record 19 nominations for next year's music awards in Los Angeles, the most ever for UK acts. Rapper Kai Mensah leads the British contingent with seven, while the reunited Lanterns picked up two for their live album an... [3314 chars]",
+        "url": "https://www.lowlandtimes.example/music/2026/12/08/british-acts-set-record-with-19-music-awards-nominations",
+        "image": "https://images.lowlandtimes.example/2026/12/1dd10be83f6e.jpg",
+        "publishedAt": "2026-12-08T16:13:23Z",
+        "lang": "en",
+        "source": {
+          "id": "f5c9d8ecd52077f69716f85090f45083",
+          "name": "Lowland Times",
+          "url": "https://www.lowlandtimes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "187ae53b97887e2f5f79a1462188231f",
+        "title": "South African choir earns first music awards nomination",
+        "description": "The Soweto Youth Voices have been nominated for best global music performance for their collaboration with Kai Mensah.",
+        "content": "The Soweto Youth Voices, a 40-member choir of singers aged 14 to 21, have received their first nomination at the music awards for their collaboration with British rapper Kai Mensah. The track Morning Bells, which samples a traditional hymn, is nomina... [1434 chars]",
+        "url": "https://www.capeherald.example/music/2026/12/08/south-african-choir-earns-first-music-awards-nomination",
+        "image": "https://images.capeherald.example/2026/12/187ae53b9788.jpg",
+        "publishedAt": "2026-12-08T06:10:35Z",
+        "lang": "en",
+        "source": {
+          "id": "8fc1bf8639c42fdbf71504ee22304b2a",
+          "name": "Cape Herald",
+          "url": "https://www.capeherald.example",
+          "country": "za"
+        }
+      },
+      {
+        "id": "9523fb8ee70ab0ac12909d9ce10567a9",
+        "title": "Music awards voters changed the rules. Did it work?",
+        "description": "After years of criticism, the academy expanded its voting body and cut the number of categories. This year's list is the first real test.",
+        "content": "Two years ago, the academy behind the music awards promised sweeping changes after a series of controversies over who votes and how. It added 3,000 new members, removed six categories and introduced independent auditing. This week's nominations were ... [4439 chars]",
+        "url": "https://www.stagelightweekly.example/music/2026/12/08/music-awards-voters-changed-the-rules-did-it-work",
+        "image": "https://images.stagelightweekly.example/2026/12/9523fb8ee70a.jpg",
+        "publishedAt": "2026-12-08T04:22:33Z",
+        "lang": "en",
+        "source": {
+          "id": "8eb79ed770ffa689f5cfb387c9105a39",
+          "name": "Stagelight Weekly",
+          "url": "https://www.stagelightweekly.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "9cd92804f342a50dee4cc6b3384c4a81",
+        "title": "Bridgeport producer's first music awards nomination came by text",
+        "description": "Lena Ortiz, who co-produced tracks on Juno Avery's 'Glasshouse', found out she was nominated while waiting at the dentist.",
+        "content": "Bridgeport native Lena Ortiz was sitting in a dentist's waiting room on Tuesday morning when her phone started buzzing. Ortiz, 32, had been nominated for producer of the year at the music awards for her work on Juno Avery's Glasshouse and two other a... [5367 chars]",
+        "url": "https://www.bridgeporttribune.example/music/2026/12/08/bridgeport-producer-s-first-music-awards-nomination-came-by-text",
+        "image": "https://images.bridgeporttribune.example/2026/12/9cd92804f342.jpg",
+        "publishedAt": "2026-12-08T03:39:36Z",
+        "lang": "en",
+        "source": {
+          "id": "3c3d0f63d7845d541c8cdfb726c8b645",
+          "name": "Bridgeport Tribune",
+          "url": "https://www.bridgeporttribune.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "fa769158c8956da73364be4f3f9ae1a2",
+        "title": "Sitar player's crossover album earns music awards nod",
+        "description": "Ravi Iyer's collaboration with a Berlin electronic duo has been nominated in the best dance album category, a first for an Indian classical musician.",
+        "content": "Chennai sitar player Ravi Iyer has become the first Indian classical musician to be nominated in a dance category at the music awards. His album Night Raga, recorded with Berlin electronic duo Kessel, blends traditional ragas with house and techno. I... [4335 chars]",
+        "url": "https://www.deccansignal.example/music/2026/12/07/sitar-player-s-crossover-album-earns-music-awards-nod",
+        "image": "https://images.deccansignal.example/2026/12/fa769158c895.jpg",
+        "publishedAt": "2026-12-07T15:35:51Z",
+        "lang": "en",
+        "source": {
+          "id": "825a92792da1f22f715ef98b42a2adaf",
+          "name": "Deccan Signal",
+          "url": "https://www.deccansignal.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "721920022f5703cb6975fae8f81cc1e6",
+        "title": "Canadian artists shut out of top music awards categories",
+        "description": "No Canadian act received a nomination in the four main categories for the first time in 12 years, prompting questions about the industry's direction.",
+        "content": "For the first time in 12 years, no Canadian artist received a nomination in any of the four main categories at the music awards, a result that has prompted soul-searching in the country's industry. Canadian acts did earn 11 nominations in genre categ... [2361 chars]",
+        "url": "https://www.northshoregazette.example/music/2026/12/07/canadian-artists-shut-out-of-top-music-awards-categories",
+        "image": "https://images.northshoregazette.example/2026/12/721920022f57.jpg",
+        "publishedAt": "2026-12-07T07:05:51Z",
+        "lang": "en",
+        "source": {
+          "id": "bd2b06d2b8b23897c16ad5f93aedbf0e",
+          "name": "Northshore Gazette",
+          "url": "https://www.northshoregazette.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "19b84425c5b672bb760f35ae1c8c41aa",
+        "title": "Are music awards still relevant in the streaming age?",
+        "description": "Viewing figures for the ceremony have halved in a decade, but nominations still drive a measurable sales bump for smaller acts.",
+        "content": "Television audiences for the music awards ceremony have roughly halved over the past decade, and many younger listeners say they pay little attention to the results. Yet the nominations still matter. Analysis of streaming data shows that smaller acts... [1751 chars]",
+        "url": "https://www.harbourledger.example/music/2026/12/06/are-music-awards-still-relevant-in-the-streaming-age",
+        "image": "https://images.harbourledger.example/2026/12/19b84425c5b6.jpg",
+        "publishedAt": "2026-12-06T23:22:11Z",
+        "lang": "en",
+        "source": {
+          "id": "f2d4c9a0ec79563a36398bbfffb5bc66",
+          "name": "The Harbour Ledger",
+          "url": "https://www.harbourledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "367049352604cdec29ad9ac5dedf8adb",
+        "title": "Kiwi singer-songwriter Aroha Tane nominated at music awards",
+        "description": "The 23-year-old from Rotorua picked up a nomination for best new artist after a breakout year on the international festival circuit.",
+        "content": "Rotorua singer-songwriter Aroha Tane has been nominated for best new artist at next year's music awards, becoming only the third New Zealander to be recognized in the category. Tane, 23, released her debut album Kōwhai in March and spent the northern... [7550 chars]",
+        "url": "https://www.tasmansports.example/music/2026/12/06/kiwi-singer-songwriter-aroha-tane-nominated-at-music-awards",
+        "image": "https://images.tasmansports.example/2026/12/367049352604.jpg",
+        "publishedAt": "2026-12-06T02:32:41Z",
+        "lang": "en",
+        "source": {
+          "id": "9d56a585910923674274b1780216a387",
+          "name": "Tasman Sports Hub",
+          "url": "https://www.tasmansports.example",
+          "country": "nz"
+        }
+      }
+    ]
+  },
+  "tennis retirement": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 1517,
+    "articles": [
+      {
+        "id": "3bfe588187bfeedba7207963c20692db",
+        "title": "Elena Varga announces tennis retirement after 19 years on tour",
+        "description": "The four-time major champion will play her final match at the Australian Open in January, ending one of the great careers of her generation.",
+        "content": "Elena Varga, the four-time major champion, has announced her tennis retirement at the age of 35, saying she will play her final tournament at the Australian Open next month. In a statement posted on Thursday, the Hungarian said her body could 'no lon... [2686 chars]",
+        "url": "https://www.fieldsidesport.example/sport/2026/12/11/elena-varga-announces-tennis-retirement-after-19-years-on-tour",
+        "image": "https://images.fieldsidesport.example/2026/12/3bfe588187bf.jpg",
+        "publishedAt": "2026-12-11T19:04:57Z",
+        "lang": "en",
+        "source": {
+          "id": "ae0f346ddf57be336bc83e9941c6a1e7",
+          "name": "Fieldside Sport",
+          "url": "https://www.fieldsidesport.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "910984f4b2024b9a3407a6d34cbd8f4f",
+        "title": "Melbourne prepares a farewell for Varga ahead of tennis retirement",
+        "description": "Australian Open organizers say they will schedule Varga on center court and are planning a ceremony whenever her final match comes.",
+        "content": "Australian Open organizers say they are preparing a fitting farewell for Elena Varga after the four-time champion announced her tennis retirement would come at the tournament in January. Varga won two of her four majors in Melbourne, and the tourname... [6848 chars]",
+        "url": "https://www.pacificdailywire.example/sport/2026/12/10/melbourne-prepares-a-farewell-for-varga-ahead-of-tennis-retirement",
+        "image": "https://images.pacificdailywire.example/2026/12/910984f4b202.jpg",
+        "publishedAt": "2026-12-10T13:09:40Z",
+        "lang": "en",
+        "source": {
+          "id": "86e02fff4aab26533ec1a9a081c50169",
+          "name": "Pacific Daily Wire",
+          "url": "https://www.pacificdailywire.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "0ea631fa90aca9b254a180b639f1683d",
+        "title": "Varga's tennis retirement leaves the women's game without its last great rival",
+        "description": "With Varga gone, the women's tour loses the player who defined a decade of rivalries. Who steps up next is far from clear.",
+        "content": "Elena Varga's tennis retirement marks the end of an era in the women's game. For most of the past decade, the Hungarian was the player everyone else measured themselves against, and her rivalries defined the sport. Her departure leaves a tour full of... [4897 chars]",
+        "url": "https://www.metrocourier.example/sport/2026/12/10/varga-s-tennis-retirement-leaves-the-women-s-game-without-its-last-great-rival",
+        "image": "https://images.metrocourier.example/2026/12/0ea631fa90ac.jpg",
+        "publishedAt": "2026-12-10T04:36:42Z",
+        "lang": "en",
+        "source": {
+          "id": "aa7957f8fc7e5a1108cc2107f22e8350",
+          "name": "Metro Courier",
+          "url": "https://www.metrocourier.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "564548cd31f212817a6c227d4f664636",
+        "title": "Elena Varga's tennis retirement: her five greatest matches",
+        "description": "From her teenage breakthrough in Paris to an epic Wimbledon final, we look back at the matches that defined Varga's career.",
+        "content": "Elena Varga's tennis retirement gives us a chance to look back at a career full of extraordinary matches. Her best performances were never simply about winning. They were about the way she won, with a combination of power, patience and theatrical def... [6112 chars]",
+        "url": "https://www.lowlandtimes.example/sport/2026/12/09/elena-varga-s-tennis-retirement-her-five-greatest-matches",
+        "image": "https://images.lowlandtimes.example/2026/12/564548cd31f2.jpg",
+        "publishedAt": "2026-12-09T08:43:21Z",
+        "lang": "en",
+        "source": {
+          "id": "f5c9d8ecd52077f69716f85090f45083",
+          "name": "Lowland Times",
+          "url": "https://www.lowlandtimes.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "aa57e85a565024be63b70fd226e5e106",
+        "title": "Varga's tennis retirement statement focuses on mental health",
+        "description": "In a long post, the champion said she battled anxiety for years and hoped her honesty would help younger players ask for help sooner.",
+        "content": "Much of Elena Varga's tennis retirement statement was not about tennis at all. In a long and candid post, the four-time major champion said she had battled anxiety for most of her career and had kept it hidden from almost everyone around her. She sai... [6851 chars]",
+        "url": "https://www.deccansignal.example/sport/2026/12/08/varga-s-tennis-retirement-statement-focuses-on-mental-health",
+        "image": "https://images.deccansignal.example/2026/12/aa57e85a5650.jpg",
+        "publishedAt": "2026-12-08T18:51:33Z",
+        "lang": "en",
+        "source": {
+          "id": "825a92792da1f22f715ef98b42a2adaf",
+          "name": "Deccan Signal",
+          "url": "https://www.deccansignal.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "15dbb0f68d7f9995b374f9866977b9b2",
+        "title": "Tennis retirement wave: Varga joins three other stars stepping away",
+        "description": "Varga is the fourth former top-ten player to announce her retirement this year, as a generation of champions reaches its mid-thirties.",
+        "content": "Elena Varga's tennis retirement makes her the fourth former top-ten player to announce they are leaving the sport this year, as a golden generation of champions reaches its mid-thirties. Analysts say the wave of departures will reshape both the men's... [4394 chars]",
+        "url": "https://www.kiwimorningpost.example/sport/2026/12/07/tennis-retirement-wave-varga-joins-three-other-stars-stepping-away",
+        "image": "https://images.kiwimorningpost.example/2026/12/15dbb0f68d7f.jpg",
+        "publishedAt": "2026-12-07T16:09:57Z",
+        "lang": "en",
+        "source": {
+          "id": "01634e3fefddb3ffde97f1971f6a22ae",
+          "name": "Kiwi Morning Post",
+          "url": "https://www.kiwimorningpost.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "e9b25b06aab54229dce9853596583bce",
+        "title": "Tennis retirement announcement surprises Varga's rivals",
+        "description": "Several current players said they learned of the news on social media and paid tribute to the Hungarian's sportsmanship.",
+        "content": "Elena Varga's tennis retirement announcement came as a surprise to many of her rivals, several of whom said they had learned of the news on social media. World number one Sofia Marchetti called Varga 'the reason I believed I could play this game', wh... [6554 chars]",
+        "url": "https://www.eveninglantern.example/sport/2026/12/07/tennis-retirement-announcement-surprises-varga-s-rivals",
+        "image": "https://images.eveninglantern.example/2026/12/e9b25b06aab5.jpg",
+        "publishedAt": "2026-12-07T11:05:55Z",
+        "lang": "en",
+        "source": {
+          "id": "6f01e49ad49785ae4efea06512aeacb0",
+          "name": "The Evening Lantern",
+          "url": "https://www.eveninglantern.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "1bb11bb7623e9ad772f4ccc3223c198d",
+        "title": "Varga's coach says tennis retirement was 'the right call'",
+        "description": "Canadian coach Mark Delorme, who has worked with Varga since 2019, says she made the decision after a difficult practice in October.",
+        "content": "The coach who has worked with Elena Varga for the past seven years says her tennis retirement was the right decision and was made after a difficult practice session in October. Mark Delorme said Varga walked off the court in Budapest, sat down and to... [2945 chars]",
+        "url": "https://www.prairieobserver.example/sport/2026/12/06/varga-s-coach-says-tennis-retirement-was-the-right-call",
+        "image": "https://images.prairieobserver.example/2026/12/1bb11bb7623e.jpg",
+        "publishedAt": "2026-12-06T20:56:17Z",
+        "lang": "en",
+        "source": {
+          "id": "c8d0f746628354fcc35c846126abec83",
+          "name": "The Prairie Observer",
+          "url": "https://www.prairieobserver.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "89d0fccacaccd394561c588da0f4d4bf",
+        "title": "What tennis retirement looks like: Varga plans foundation for girls' sport",
+        "description": "The champion says she will set up a foundation to fund coaching and equipment for girls in Eastern Europe.",
+        "content": "Elena Varga has said her tennis retirement will not mean leaving the sport behind. The four-time champion plans to launch a foundation next year to fund coaching, equipment and travel for girls from low-income families in Hungary, Romania and Serbia.... [3698 chars]",
+        "url": "https://www.civicrecord.example/sport/2026/12/06/what-tennis-retirement-looks-like-varga-plans-foundation-for-girls-sport",
+        "image": "https://images.civicrecord.example/2026/12/89d0fccacacc.jpg",
+        "publishedAt": "2026-12-06T11:51:31Z",
+        "lang": "en",
+        "source": {
+          "id": "11f360baa685bb2bbf098893209e0e16",
+          "name": "The Civic Record",
+          "url": "https://www.civicrecord.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "a196ff4b53e8a2cd54b56f5f4c5f88dd",
+        "title": "Stats show how Varga's tennis retirement ends a remarkable record",
+        "description": "Varga won 71 percent of her matches against top-ten players in her peak years, a record bettered by only two women in the Open era.",
+        "content": "The numbers behind Elena Varga's career show just how dominant she was at her peak. Between 2018 and 2023, she won 71 percent of her matches against top-ten opponents, a record bettered by only two women in the Open era. As she prepares for her tenni... [1936 chars]",
+        "url": "https://www.tasmansports.example/sport/2026/12/06/stats-show-how-varga-s-tennis-retirement-ends-a-remarkable-record",
+        "image": "https://images.tasmansports.example/2026/12/a196ff4b53e8.jpg",
+        "publishedAt": "2026-12-06T05:16:04Z",
+        "lang": "en",
+        "source": {
+          "id": "9d56a585910923674274b1780216a387",
+          "name": "Tasman Sports Hub",
+          "url": "https://www.tasmansports.example",
+          "country": "nz"
+        }
+      }
+    ]
+  }
+}

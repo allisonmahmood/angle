@@ -1,0 +1,1702 @@
+{
+  "lunar rover": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 418,
+    "articles": [
+      {
+        "id": "44ace0539d81c2a32015f32a0f69d995",
+        "title": "Kestrel lunar rover confirms south pole water ice before radiator fault halts traverse",
+        "description": "The Selene-4 mission's autonomous Kestrel lunar rover drilled 45 centimeters into Shackleton Rim regolith, recording 6.4% water-ice by weight before engineers paused mobility to diagnose a stuck thermal louver.",
+        "content": "PASADENA — Mission controllers confirmed Saturday that the Kestrel lunar rover detected unexpectedly dense water-ice deposits near the rim of Shackleton Crater, validating orbital radar maps before a thermal radiator fault forced an early halt to its... [3120 chars]",
+        "url": "https://www.orbitalgazette.example/missions/moon/kestrel-lunar-rover-confirms-south-pole-ice-before-radiator-fault",
+        "image": "https://cdn.orbitalgazette.example/images/2026/12/kestrel-lunar-rover-confirms-south-pole-ice-before-radiator-fault.jpg",
+        "publishedAt": "2026-12-12T18:40:00Z",
+        "lang": "en",
+        "source": {
+          "id": "c4cde2dba84f6d2197e828fdc599f1ef",
+          "name": "Orbital Gazette",
+          "url": "https://www.orbitalgazette.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "96f6390895de6ef5187de70bf6d54c99",
+        "title": "Selene-4 lunar rover shortens first excursion by 40 percent after cooling glitch",
+        "description": "International mission directors said the Kestrel lunar rover returned full spectrometer telemetry from its first drill site, though a jammed radiator louver will limit daytime driving for at least four Earth days.",
+        "content": "HOUSTON (Meridian Wire) — Engineers operating the Selene-4 lunar rover said Saturday they cut its inaugural surface excursion by 40 percent after telemetry showed a secondary radiator louver failing to open fully under high lunar noon illumination ne... [2415 chars]",
+        "url": "https://www.meridianwire.example/science/space/selene-4-lunar-rover-shortens-first-excursion-after-cooling-glitch",
+        "image": "https://cdn.meridianwire.example/images/2026/12/selene-4-lunar-rover-shortens-first-excursion-after-cooling-glitch.jpg",
+        "publishedAt": "2026-12-12T15:12:44Z",
+        "lang": "en",
+        "source": {
+          "id": "cc281c16d7e16ec56a7ce2457c03bac4",
+          "name": "Meridian Wire",
+          "url": "https://www.meridianwire.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "b51d3362b0fb0f827b56119a8567a3c5",
+        "title": "Kestrel lunar rover's ice assay reshapes models of polar lunar volatiles",
+        "description": "Planetary geologists hailed the rover's neutron spectrometer and drill-core readings as the clearest direct evidence yet that shallow polar regolith could supply propellant and life-support water.",
+        "content": "Even with its traverse curtailed, the Kestrel lunar rover has delivered the most consequential planetary geology dataset in a decade.\nSamples heated inside its onboard mass spectrometer released water vapor alongside trace carbon monoxide and ammonia... [3890 chars]",
+        "url": "https://www.vanguardscience.example/planetary-science/kestrel-lunar-rover-ice-assay-reshapes-polar-volatiles-models",
+        "image": "https://cdn.vanguardscience.example/images/2026/12/kestrel-lunar-rover-ice-assay-reshapes-polar-volatiles-models.jpg",
+        "publishedAt": "2026-12-12T11:05:19Z",
+        "lang": "en",
+        "source": {
+          "id": "a4ec1a1eeafb883b807f996aee5778d1",
+          "name": "Vanguard Science",
+          "url": "https://www.vanguardscience.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "a139dfa03a5360693f318bd8840ae044",
+        "title": "Thermal failure on Kestrel lunar rover exposes rushed commercial contract testing",
+        "description": "Internal review notes obtained by Ironwood Review show contractors waived a full dusty-vacuum cycle test on the lunar rover's radiator actuator six months before launch to preserve the December flight window.",
+        "content": "The celebration surrounding Kestrel's ice readings masks an uncomfortable engineering failure that insiders warned about all summer.\nDocuments reviewed by Ironwood Review show the commercial subcontractor supplying the lunar rover's thermal louvers r... [4210 chars]",
+        "url": "https://www.ironwoodreview.example/investigations/space/thermal-failure-on-kestrel-lunar-rover-exposes-rushed-contract-testing",
+        "image": "https://cdn.ironwoodreview.example/images/2026/12/thermal-failure-on-kestrel-lunar-rover-exposes-rushed-contract-testing.jpg",
+        "publishedAt": "2026-12-11T21:30:05Z",
+        "lang": "en",
+        "source": {
+          "id": "c5f8f5a7978cd72db372e4012a164432",
+          "name": "Ironwood Review",
+          "url": "https://www.ironwoodreview.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "f7a0e5455339a6a9ef7bdd3097a3a866",
+        "title": "Aerospace suppliers slip after Kestrel lunar rover radiator setback rattles investors",
+        "description": "Shares of Astrolabe Dynamics fell 7.3 percent in afternoon trading after mission managers tied the lunar rover's reduced traverse to a thermal assembly built by the firm's Colorado division.",
+        "content": "NEW YORK — Investors trimmed exposure to commercial lunar infrastructure stocks Friday after the Selene-4 consortium disclosed a radiator fault on its flagship lunar rover.\nAstrolabe Dynamics, which supplied the rover's thermal management bay under a... [1985 chars]",
+        "url": "https://www.redwoodmarketwatch.example/markets/aerospace/aerospace-suppliers-slip-after-lunar-rover-thermal-setback",
+        "image": "https://cdn.redwoodmarketwatch.example/images/2026/12/aerospace-suppliers-slip-after-lunar-rover-thermal-setback.jpg",
+        "publishedAt": "2026-12-11T19:45:00Z",
+        "lang": "en",
+        "source": {
+          "id": "7883c0e6b884f7f2a352b20e773ff4f7",
+          "name": "Redwood Market Watch",
+          "url": "https://www.redwoodmarketwatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "87c7cfa92ce253c97da5a87bc18ba342",
+        "title": "Canadian-built drill arm exceeds targets during Selene-4 lunar rover landing",
+        "description": "Despite the thermal interruption, Montreal engineers celebrated the autonomous rotary drill aboard the lunar rover, which bored cleanly through frozen regolith without stalling.",
+        "content": "MONTREAL — For the engineering team behind Kestrel's sample-acquisition arm, Friday's data downlink offered welcome vindication.\nThe Canadian-built rotary percussion drill mounted on the lunar rover penetrated 45 centimeters of abrasive, cryogenic so... [2760 chars]",
+        "url": "https://www.northstarchronicle.example/world/science/canadian-drill-arm-shines-on-selene-4-lunar-rover-mission",
+        "image": "https://cdn.northstarchronicle.example/images/2026/12/canadian-drill-arm-shines-on-selene-4-lunar-rover-mission.jpg",
+        "publishedAt": "2026-12-11T16:22:10Z",
+        "lang": "en",
+        "source": {
+          "id": "217733ab8c27cb6e8efc1660d74f7650",
+          "name": "Northstar Chronicle",
+          "url": "https://www.northstarchronicle.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "275e5b47393526b947f596514a322af8",
+        "title": "Kestrel lunar rover soil readings boost planning for upcoming Asian lunar missions",
+        "description": "Space agencies in Bengaluru and Tokyo welcomed the open-data release from the Selene-4 lunar rover, noting that regolith cohesion metrics will inform their own south-pole lander designs.",
+        "content": "BENGALURU — Mission planners across Asia are closely studying the first geotechnical readings transmitted by the Kestrel lunar rover.\nUnder the Selene-4 science-sharing pact, raw wheel-slip and drill-torque logs were made available to partner institu... [2340 chars]",
+        "url": "https://www.deccanobserver.example/science/space/kestrel-lunar-rover-data-shared-with-asian-polar-mission-planners",
+        "image": "https://cdn.deccanobserver.example/images/2026/12/kestrel-lunar-rover-data-shared-with-asian-polar-mission-planners.jpg",
+        "publishedAt": "2026-12-11T13:18:33Z",
+        "lang": "en",
+        "source": {
+          "id": "4b2cde3fb632c24c2cc66a746c296f48",
+          "name": "Deccan Observer",
+          "url": "https://www.deccanobserver.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "f45ddd04a3665a2a19f2b207e3592ec6",
+        "title": "Kestrel lunar rover glitch reignites debate over fixed-price space procurement",
+        "description": "European space officials say the radiator fault highlights the thin margin for error when agencies shift verification duties onto commercial lunar rover vendors.",
+        "content": "LONDON — When the Selene-4 partners opted for milestone-based commercial contracts to build the Kestrel lunar rover, treasury officials praised the projected 35 percent cost savings.\nThis week's thermal louver fault has revived sharper questions abou... [3050 chars]",
+        "url": "https://www.thamesledger.example/policy/space/kestrel-lunar-rover-glitch-reignites-debate-over-fixed-price-space-deals",
+        "image": "https://cdn.thamesledger.example/images/2026/12/kestrel-lunar-rover-glitch-reignites-debate-over-fixed-price-space-deals.jpg",
+        "publishedAt": "2026-12-11T09:50:12Z",
+        "lang": "en",
+        "source": {
+          "id": "cd60ab483fe5e909e955d8379a980690",
+          "name": "Thames Ledger",
+          "url": "https://www.thamesledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "9a021119a1a00dfe183fce58700cce2d",
+        "title": "How flight controllers plan to nurse the Kestrel lunar rover through lunar noon",
+        "description": "By parking the rover at a slight angle to crater shadows and running science instruments in short bursts, controllers believe Kestrel can still complete most of its core ice survey.",
+        "content": "Inside the Selene-4 operations room, the mood shifted quickly from alarm to improvisation after the lunar rover's radiator temperatures climbed past yellow limits.\nRather than shutting down science entirely, flight directors drafted a shadow-hoppingd... [2890 chars]",
+        "url": "https://www.harborpost.example/science/how-engineers-plan-to-nurse-the-kestrel-lunar-rover-through-lunar-noon",
+        "image": "https://cdn.harborpost.example/images/2026/12/how-engineers-plan-to-nurse-the-kestrel-lunar-rover-through-lunar-noon.jpg",
+        "publishedAt": "2026-12-10T22:14:55Z",
+        "lang": "en",
+        "source": {
+          "id": "81c69d4253f19bce39402e69b823a907",
+          "name": "The Harbor Post",
+          "url": "https://www.harborpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "73b317f3a910ec0fda01b25028570739",
+        "title": "Australian tracking station relays emergency software patch to Kestrel lunar rover",
+        "description": "Operators outside Canberra beamed a revised thermal-throttling firmware update to the lunar rover late Thursday, buying engineers time to test louver-freeing commands.",
+        "content": "CANBERRA — A 70-meter antenna dish in the hills outside Canberra served as the lifeline for the Kestrel lunar rover late Thursday, relaying a 14-megabyte flight software patch across 384,000 kilometers.\nThe update automatically scales back wheel moto... [2150 chars]",
+        "url": "https://www.southerncrossdispatch.example/technology/space/canberra-deep-space-dish-tracks-kestrel-lunar-rover-emergency-patch",
+        "image": "https://cdn.southerncrossdispatch.example/images/2026/12/canberra-deep-space-dish-tracks-kestrel-lunar-rover-emergency-patch.jpg",
+        "publishedAt": "2026-12-10T17:04:28Z",
+        "lang": "en",
+        "source": {
+          "id": "274854011da78cb3a8c791603423138d",
+          "name": "Southern Cross Dispatch",
+          "url": "https://www.southerncrossdispatch.example",
+          "country": "au"
+        }
+      }
+    ]
+  },
+  "solid state battery": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 632,
+    "articles": [
+      {
+        "id": "fe8f1d40c7db63df5934fdb0be4059f9",
+        "title": "Voltaic Forge ships first pilot solid state battery packs with 12-minute fast charge",
+        "description": "The Michigan-Stuttgart manufacturer delivered 400 pre-production 480 Wh/kg solid state battery packs to two partner automakers, marking a milestone for high-density electric vehicles.",
+        "content": "DETROIT — Voltaic Forge cleared one of the electric vehicle industry's tallest hurdles Saturday, confirming delivery of its first pilot batch of 480-watt-hour-per-kilogram solid state battery packs.\nThe ceramic-electrolyte cells charge from 10 to 80p... [3240 chars]",
+        "url": "https://www.pacificcircuit.example/energy/evs/voltaic-forge-ships-first-pilot-solid-state-battery-packs-to-automakers",
+        "image": "https://cdn.pacificcircuit.example/images/2026/12/voltaic-forge-ships-first-pilot-solid-state-battery-packs-to-automakers.jpg",
+        "publishedAt": "2026-12-12T17:15:00Z",
+        "lang": "en",
+        "source": {
+          "id": "8b41e5aeec8346884250a2d5dbeb22a3",
+          "name": "Pacific Circuit",
+          "url": "https://www.pacificcircuit.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "329597ed47fd9da3e58119e086ebbee9",
+        "title": "German automakers begin winter fleet trials with Voltaic Forge solid state battery",
+        "description": "Engineers in Bavaria will run 60 prototype sedans equipped with the new solid state battery through sub-zero Alpine tests to verify cold-weather discharge performance.",
+        "content": "STUTTGART — Two major German automakers have begun winter validation of Voltaic Forge's pilot solid state battery packs across an Alpine test fleet.\nCold-weather range retention has long been a weak spot for early solid electrolytes, making this Dece... [2680 chars]",
+        "url": "https://www.rhinetechmonitor.example/industry/automotive/german-carmakers-test-voltaic-forge-solid-state-battery-in-winter-fleets",
+        "image": "https://cdn.rhinetechmonitor.example/images/2026/12/german-carmakers-test-voltaic-forge-solid-state-battery-in-winter-fleets.jpg",
+        "publishedAt": "2026-12-12T14:02:30Z",
+        "lang": "en",
+        "source": {
+          "id": "935db87765dbb3053dd773383d8e0cbf",
+          "name": "Rhine Tech Monitor",
+          "url": "https://www.rhinetechmonitor.example",
+          "country": "de"
+        }
+      },
+      {
+        "id": "ead8065184098332ed74fbc293be8578",
+        "title": "Wall Street warns Voltaic Forge solid state battery yields remain below 60 percent",
+        "description": "Despite the pilot shipment, equity analysts estimate Voltaic Forge's ceramic separator scrap rate keeps pack costs nearly triple conventional lithium-ion cells.",
+        "content": "NEW YORK — Voltaic Forge's pilot shipment drew loud applause from EV enthusiasts, yet institutional analysts remained guarded.\nSupply-chain checks cited in three brokerage notes Friday suggest factory yields on the company's solid state battery separ... [2910 chars]",
+        "url": "https://www.redwoodmarketwatch.example/markets/autos/analysts-warn-solid-state-battery-yields-still-lag-commercial-targets",
+        "image": "https://cdn.redwoodmarketwatch.example/images/2026/12/analysts-warn-solid-state-battery-yields-still-lag-commercial-targets.jpg",
+        "publishedAt": "2026-12-12T10:38:11Z",
+        "lang": "en",
+        "source": {
+          "id": "7883c0e6b884f7f2a352b20e773ff4f7",
+          "name": "Redwood Market Watch",
+          "url": "https://www.redwoodmarketwatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "b279688772baf750da887f877f86ff26",
+        "title": "Voltaic Forge begins pilot deliveries of 480 Wh/kg solid state battery packs",
+        "description": "Voltaic Forge said Friday it shipped 400 evaluation packs from its Michigan pilot line, with commercial high-volume production still targeted for late 2028.",
+        "content": "ANN ARBOR, Mich. (Meridian Wire) — Battery maker Voltaic Forge said Friday it has delivered its first 400 pilot-scale solid state battery packs to automotive partners for road certification.\nCompany executives said the packs passed nail-penetration s... [1870 chars]",
+        "url": "https://www.meridianwire.example/business/tech/voltaic-forge-announces-pilot-deliveries-of-solid-state-battery-packs",
+        "image": "https://cdn.meridianwire.example/images/2026/12/voltaic-forge-announces-pilot-deliveries-of-solid-state-battery-packs.jpg",
+        "publishedAt": "2026-12-11T20:10:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cc281c16d7e16ec56a7ce2457c03bac4",
+          "name": "Meridian Wire",
+          "url": "https://www.meridianwire.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "13e5280f49b92cf66f082b928c388772",
+        "title": "The solid state battery breakthrough that still cannot compete on price",
+        "description": "With conventional LFP battery packs falling below $68 per kilowatt-hour, critics argue ultra-expensive solid state cells risk being trapped in $120,000 luxury trims for a decade.",
+        "content": "Every two years the auto industry declares the solid state battery has finally arrived, only to push mass-market affordability further over the horizon.\nVoltaic Forge's pilot packs are impressive laboratory engineering, but at roughly $210 per kilowa... [3560 chars]",
+        "url": "https://www.ironwoodreview.example/tech/commentary/the-solid-state-battery-breakthrough-that-still-cannot-beat-lithium-iron-phosphate",
+        "image": "https://cdn.ironwoodreview.example/images/2026/12/the-solid-state-battery-breakthrough-that-still-cannot-beat-lithium-iron-phosphate.jpg",
+        "publishedAt": "2026-12-11T16:45:22Z",
+        "lang": "en",
+        "source": {
+          "id": "c5f8f5a7978cd72db372e4012a164432",
+          "name": "Ironwood Review",
+          "url": "https://www.ironwoodreview.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "ad72bcece833be43ca659e4e68fb8539",
+        "title": "Asian chemical suppliers race to scale sulfide precursors for solid state battery lines",
+        "description": "Specialty chemical firms in Singapore, South Korea and Japan are expanding high-purity lithium sulfide capacity after Voltaic Forge's pilot milestone accelerated automaker orders.",
+        "content": "SINGAPORE — Voltaic Forge's pilot delivery has triggered a fresh wave of capital spending across Asia's specialty chemical sector.\nProducers of ultra-dry sulfide and oxide precursors used in solid state battery electrolytes say customer inquiries dou... [2490 chars]",
+        "url": "https://www.straitlinedaily.example/business/supply-chain/asian-electrolyte-suppliers-race-to-scale-solid-state-battery-materials",
+        "image": "https://cdn.straitlinedaily.example/images/2026/12/asian-electrolyte-suppliers-race-to-scale-solid-state-battery-materials.jpg",
+        "publishedAt": "2026-12-11T11:20:49Z",
+        "lang": "en",
+        "source": {
+          "id": "aab39f3129ab7d4b3b17a32543c52ccf",
+          "name": "Straitline Daily",
+          "url": "https://www.straitlinedaily.example",
+          "country": "sg"
+        }
+      },
+      {
+        "id": "6291842a1a261e0a1294fd828b59e66b",
+        "title": "Firefighters welcome zero-thermal-runaway tests on new solid state battery packs",
+        "description": "Municipal fire departments say replacing flammable liquid electrolytes with ceramic separators could sharply reduce prolonged electric-vehicle battery fires.",
+        "content": "CHICAGO — Emergency responders are watching Voltaic Forge's safety filings closely after independent lab tests showed its solid state battery cells resisted ignition even when punctured at full charge.\nTraditional liquid-electrolyte EV fires can requ... [2310 chars]",
+        "url": "https://www.harborpost.example/autos/safety/fire-marshals-welcome-non-flammable-solid-state-battery-test-results",
+        "image": "https://cdn.harborpost.example/images/2026/12/fire-marshals-welcome-non-flammable-solid-state-battery-test-results.jpg",
+        "publishedAt": "2026-12-10T23:05:14Z",
+        "lang": "en",
+        "source": {
+          "id": "81c69d4253f19bce39402e69b823a907",
+          "name": "The Harbor Post",
+          "url": "https://www.harborpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "0631c762b11a705034642adbcc993b3c",
+        "title": "Why Voltaic Forge's solid state battery matters more for regional aviation than hatchbacks",
+        "description": "Energy analysts note that 480 Wh/kg gravimetric density crosses the threshold needed for short-haul electric commuter aircraft where weight savings justify high cell prices.",
+        "content": "LONDON — Automakers may have funded Voltaic Forge's pilot line, but aerospace engineers are arguably the biggest winners of its 480 Wh/kg solid state battery.\nAt that energy density, regional electric aircraft designers can finally plan 400-kilometer... [3180 chars]",
+        "url": "https://www.thamesledger.example/energy/markets/why-voltaic-forges-solid-state-battery-matters-more-for-aviation-than-hatchbacks",
+        "image": "https://cdn.thamesledger.example/images/2026/12/why-voltaic-forges-solid-state-battery-matters-more-for-aviation-than-hatchbacks.jpg",
+        "publishedAt": "2026-12-10T18:30:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cd60ab483fe5e909e955d8379a980690",
+          "name": "Thames Ledger",
+          "url": "https://www.thamesledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "779f6941920ee21644d8e03b211a7267",
+        "title": "Inside the micro-porous ceramic interface stabilizing Voltaic Forge's solid state battery",
+        "description": "Materials scientists say a thin silver-carbon interlayer enabled the company's lithium-metal anode to survive 1,100 fast-charge cycles without cracking.",
+        "content": "For a decade, lithium dendrites—microscopic metal needles that short-circuit cells—stymied every commercial solid state battery prototype.\nVoltaic Forge's technical disclosures reveal how a 4-micron silver-carbon buffer layer redistributes current de... [4120 chars]",
+        "url": "https://www.vanguardscience.example/materials-science/inside-the-ceramic-interface-stabilizing-voltaic-forges-solid-state-battery",
+        "image": "https://cdn.vanguardscience.example/images/2026/12/inside-the-ceramic-interface-stabilizing-voltaic-forges-solid-state-battery.jpg",
+        "publishedAt": "2026-12-10T13:15:40Z",
+        "lang": "en",
+        "source": {
+          "id": "a4ec1a1eeafb883b807f996aee5778d1",
+          "name": "Vanguard Science",
+          "url": "https://www.vanguardscience.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "512057f75af63ea9a93d281b82337a7a",
+        "title": "Canadian lithium refiners eye higher-purity demand from solid state battery plants",
+        "description": "Battery-grade lithium metal producers in northern Ontario say solid state architectures require stricter impurity limits, creating a premium niche for domestic refiners.",
+        "content": "TORONTO — As pilot solid state battery lines begin shipping across the border in Michigan, Canadian mineral processors are retooling for a tougher specification.\nUnlike conventional graphite-anode cells, lithium-metal solid state designs demand ultra... [2220 chars]",
+        "url": "https://www.northstarchronicle.example/business/energy/ontario-lithium-refiners-eye-demand-from-next-gen-solid-state-battery-plants",
+        "image": "https://cdn.northstarchronicle.example/images/2026/12/ontario-lithium-refiners-eye-demand-from-next-gen-solid-state-battery-plants.jpg",
+        "publishedAt": "2026-12-10T08:42:18Z",
+        "lang": "en",
+        "source": {
+          "id": "217733ab8c27cb6e8efc1660d74f7650",
+          "name": "Northstar Chronicle",
+          "url": "https://www.northstarchronicle.example",
+          "country": "ca"
+        }
+      }
+    ]
+  },
+  "quantum error correction": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 287,
+    "articles": [
+      {
+        "id": "0653c9db167e3694f03ad72d7e3a2772",
+        "title": "Zurich-Delft consortium achieves 10,000-cycle quantum error correction across 24 logical qubits",
+        "description": "In a peer-reviewed paper published Saturday, physicists demonstrated surface-code quantum error correction that suppressed logical failure rates to one-fifth of physical qubit errors.",
+        "content": "ZURICH — Physicists at the Zurich-Delft Quantum Consortium have crossed a long-sought fault-tolerance threshold, operating 24 logical qubits through 10,000 consecutive rounds of quantum error correction.\nCrucially, doubling the code distance cut logi... [4450 chars]",
+        "url": "https://www.vanguardscience.example/physics/quantum/zurich-delft-team-hits-10000-cycle-quantum-error-correction-milestone",
+        "image": "https://cdn.vanguardscience.example/images/2026/12/zurich-delft-team-hits-10000-cycle-quantum-error-correction-milestone.jpg",
+        "publishedAt": "2026-12-12T16:50:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a4ec1a1eeafb883b807f996aee5778d1",
+          "name": "Vanguard Science",
+          "url": "https://www.vanguardscience.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "9566560e141a7a900e4f47b2f753b6f8",
+        "title": "European researchers report 24-logical-qubit advance in quantum error correction",
+        "description": "The Zurich-Delft Quantum Consortium said its superconducting chip kept encoded quantum states coherent for 10,000 cycles using real-time FPGA syndrome decoding.",
+        "content": "DELFT, Netherlands (Meridian Wire) — A European research partnership reported Saturday that it sustained 24 error-corrected logical qubits for 10,000 cycles, a step scientists say is essential for reliable quantum computing.\nThe experiment relied on1... [2190 chars]",
+        "url": "https://www.meridianwire.example/science/computing/european-researchers-report-breakthrough-in-quantum-error-correction",
+        "image": "https://cdn.meridianwire.example/images/2026/12/european-researchers-report-breakthrough-in-quantum-error-correction.jpg",
+        "publishedAt": "2026-12-12T13:30:15Z",
+        "lang": "en",
+        "source": {
+          "id": "cc281c16d7e16ec56a7ce2457c03bac4",
+          "name": "Meridian Wire",
+          "url": "https://www.meridianwire.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "086c76f0d452817fcdbd634b5400e2e2",
+        "title": "Why 24 logical qubits accelerates the commercial quantum error correction roadmap",
+        "description": "Quantum software startups say real-time syndrome decoding below 400 nanoseconds proves scalable fault-tolerant machines are moving from physics experiments to engineering.",
+        "content": "SAN FRANCISCO — For years, skeptics dismissed quantum computing as a noisy curiosity unable to outrun its own hardware flaws.\nSaturday's quantum error correction demonstration from Zurich and Delft changes the conversation by pairing below-thresholdq... [3080 chars]",
+        "url": "https://www.pacificcircuit.example/computing/quantum/why-24-logical-qubits-changes-the-quantum-error-correction-roadmap",
+        "image": "https://cdn.pacificcircuit.example/images/2026/12/why-24-logical-qubits-changes-the-quantum-error-correction-roadmap.jpg",
+        "publishedAt": "2026-12-12T09:44:00Z",
+        "lang": "en",
+        "source": {
+          "id": "8b41e5aeec8346884250a2d5dbeb22a3",
+          "name": "Pacific Circuit",
+          "url": "https://www.pacificcircuit.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "4200667431126b41bd0fce7bc7a7e536",
+        "title": "The cryogenic reality check behind the latest quantum error correction headlines",
+        "description": "Running 24 logical qubits required 1,176 physical qubits and a two-story dilution refrigerator; skeptics note useful drug discovery still demands thousands of logical qubits.",
+        "content": "Before corporate IT departments rewrite their budgets around Saturday's quantum error correction paper, they should look at the overhead ratio.\nEncoding just 24 logical qubits consumed 1,176 physical superconducting elements, dozens of coaxial contro... [3720 chars]",
+        "url": "https://www.ironwoodreview.example/tech/analysis/cryogenic-reality-check-behind-the-quantum-error-correction-headlines",
+        "image": "https://cdn.ironwoodreview.example/images/2026/12/cryogenic-reality-check-behind-the-quantum-error-correction-headlines.jpg",
+        "publishedAt": "2026-12-11T22:15:40Z",
+        "lang": "en",
+        "source": {
+          "id": "c5f8f5a7978cd72db372e4012a164432",
+          "name": "Ironwood Review",
+          "url": "https://www.ironwoodreview.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "5cc188d3e0b1c09efd745a18112fbb14",
+        "title": "EU science officials hail Zurich-Delft quantum error correction result as sovereignty win",
+        "description": "Brussels funding chiefs pointed to the public-university consortium's result as proof Europe can lead foundational quantum hardware without relying on US cloud giants.",
+        "content": "MUNICH — European research ministers wasted little time celebrating the Zurich-Delft quantum error correction milestone.\nFunded through a €320 million public grant, the project kept its cryoelectronic control stack open to European universities and m... [2540 chars]",
+        "url": "https://www.rhinetechmonitor.example/science/policy/eu-quantum-flagship-hails-zurich-delft-quantum-error-correction-paper",
+        "image": "https://cdn.rhinetechmonitor.example/images/2026/12/eu-quantum-flagship-hails-zurich-delft-quantum-error-correction-paper.jpg",
+        "publishedAt": "2026-12-11T17:40:12Z",
+        "lang": "en",
+        "source": {
+          "id": "935db87765dbb3053dd773383d8e0cbf",
+          "name": "Rhine Tech Monitor",
+          "url": "https://www.rhinetechmonitor.example",
+          "country": "de"
+        }
+      },
+      {
+        "id": "dcce0f5b40ec66d6f343ff8d57ee5980",
+        "title": "Cryptographers urge steady post-quantum migration after quantum error correction leap",
+        "description": "Security agencies say 24 logical qubits pose zero immediate threat to RSA encryption, but the pace of error-suppression gains reinforces 2030 transition deadlines.",
+        "content": "LONDON — Banking security officers received a familiar reminder Friday: today's quantum machines cannot break modern encryption, yet the timeline keeps compressing.\nFollowing the Zurich-Delft quantum error correction result, UK cyber officials reiter... [2830 chars]",
+        "url": "https://www.thamesledger.example/technology/security/cryptographers-urge-steady-post-quantum-migration-after-error-correction-leap",
+        "image": "https://cdn.thamesledger.example/images/2026/12/cryptographers-urge-steady-post-quantum-migration-after-error-correction-leap.jpg",
+        "publishedAt": "2026-12-11T14:05:33Z",
+        "lang": "en",
+        "source": {
+          "id": "cd60ab483fe5e909e955d8379a980690",
+          "name": "Thames Ledger",
+          "url": "https://www.thamesledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "e3c359e3986059074ecf68a1ba306587",
+        "title": "Quantum computing equities rally after Zurich-Delft quantum error correction study",
+        "description": "Publicly traded cryogenic component makers and pure-play quantum firms climbed between 5 and 14 percent even though the consortium itself is non-commercial.",
+        "content": "NEW YORK — Shares across the niche quantum hardware sector jumped Friday morning as traders reacted to the Zurich-Delft quantum error correction publication.\nSuppliers of dilution refrigerators and low-noise microwave amplifiers posted the sharpest g... [1920 chars]",
+        "url": "https://www.redwoodmarketwatch.example/markets/tech/quantum-computing-stocks-rally-on-european-quantum-error-correction-news",
+        "image": "https://cdn.redwoodmarketwatch.example/images/2026/12/quantum-computing-stocks-rally-on-european-quantum-error-correction-news.jpg",
+        "publishedAt": "2026-12-11T11:55:00Z",
+        "lang": "en",
+        "source": {
+          "id": "7883c0e6b884f7f2a352b20e773ff4f7",
+          "name": "Redwood Market Watch",
+          "url": "https://www.redwoodmarketwatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "9069067a1a0b806fc330e517052c587b",
+        "title": "Cork chip designers helped break the decoder bottleneck in quantum error correction",
+        "description": "A small engineering group in Cork contributed the low-latency neural-assisted decoder that flagged qubit flips before errors could cascade across the lattice.",
+        "content": "CORK — Buried in the methods section of Saturday's landmark quantum error correction study is a vital hardware contribution from southern Ireland.\nEngineers at a Cork-based embedded systems lab designed the custom FPGA pipeline that interprets parity... [2470 chars]",
+        "url": "https://www.hiberniatribune.example/tech/research/irish-fpga-designers-helped-solve-quantum-error-correction-decoder-bottleneck",
+        "image": "https://cdn.hiberniatribune.example/images/2026/12/irish-fpga-designers-helped-solve-quantum-error-correction-decoder-bottleneck.jpg",
+        "publishedAt": "2026-12-10T20:18:27Z",
+        "lang": "en",
+        "source": {
+          "id": "7ed6b0ff8a4053dd4d0a2004610e54a7",
+          "name": "Hibernia Tribune",
+          "url": "https://www.hiberniatribune.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "3060336b2a937933e069304b4ad5ba87",
+        "title": "Singapore quantum hub to test Zurich-Delft quantum error correction decoder on neutral atoms",
+        "description": "Researchers in Singapore said the consortium's open-source decoding software could translate directly to neutral-atom arrays that require far less cryogenic infrastructure.",
+        "content": "SINGAPORE — While the Zurich-Delft experiment ran on superconducting circuits, researchers in Singapore see immediate value for rival hardware platforms.\nThe National Quantum Hub announced plans to port the team's open-source quantum error correction... [2610 chars]",
+        "url": "https://www.straitlinedaily.example/tech/science/singapore-quantum-hub-plans-joint-benchmarks-using-new-error-correction-code",
+        "image": "https://cdn.straitlinedaily.example/images/2026/12/singapore-quantum-hub-plans-joint-benchmarks-using-new-error-correction-code.jpg",
+        "publishedAt": "2026-12-10T15:09:50Z",
+        "lang": "en",
+        "source": {
+          "id": "aab39f3129ab7d4b3b17a32543c52ccf",
+          "name": "Straitline Daily",
+          "url": "https://www.straitlinedaily.example",
+          "country": "sg"
+        }
+      },
+      {
+        "id": "522585adbac7845d177bf2798b4e48b8",
+        "title": "Indian physics institutes welcome open noise datasets from quantum error correction trial",
+        "description": "The consortium released 12 terabytes of raw syndrome logs, allowing theorists worldwide to train faster decoding algorithms without owning a billion-dollar fridge.",
+        "content": "MUMBAI — University researchers in India praised the Zurich-Delft team's decision to publish 12 terabytes of raw readout traces alongside its quantum error correction paper.\nAccess to real hardware noise profiles has long been a barrier for independe... [2280 chars]",
+        "url": "https://www.deccanobserver.example/science/tech/indian-institutes-welcome-open-dataset-from-quantum-error-correction-trial",
+        "image": "https://cdn.deccanobserver.example/images/2026/12/indian-institutes-welcome-open-dataset-from-quantum-error-correction-trial.jpg",
+        "publishedAt": "2026-12-10T10:33:14Z",
+        "lang": "en",
+        "source": {
+          "id": "4b2cde3fb632c24c2cc66a746c296f48",
+          "name": "Deccan Observer",
+          "url": "https://www.deccanobserver.example",
+          "country": "in"
+        }
+      }
+    ]
+  },
+  "fusion reactor": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 519,
+    "articles": [
+      {
+        "id": "03581441931dd31b60c06d672ca536bc",
+        "title": "Helios-7 compact stellarator fusion reactor sustains Q=1.8 net-energy plasma for 42 seconds",
+        "description": "Oxfordshire physicists reported the longest net-energy plasma burn yet in a high-temperature superconducting stellarator, validating twisted magnetic coils over tokamaks.",
+        "content": "OXFORDSHIRE — The Helios-7 compact stellarator fusion reactor has sustained a net-energy deuterium-tritium plasma pulse for 42 seconds, achieving a plasma gain factor of 1.8.\nUnlike tokamaks, the twisted superconducting magnet geometry avoided disrup... [4010 chars]",
+        "url": "https://www.vanguardscience.example/energy/fusion/helios-7-stellarator-fusion-reactor-sustains-q-1-8-plasma-for-42-seconds",
+        "image": "https://cdn.vanguardscience.example/images/2026/12/helios-7-stellarator-fusion-reactor-sustains-q-1-8-plasma-for-42-seconds.jpg",
+        "publishedAt": "2026-12-12T18:05:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a4ec1a1eeafb883b807f996aee5778d1",
+          "name": "Vanguard Science",
+          "url": "https://www.vanguardscience.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "18390cd74852613f8df2c11fd713e6d8",
+        "title": "Helios-7 fusion reactor record sparks push for £1.5 billion UK demonstration plant",
+        "description": "Following the 42-second plasma burn, Helionova Energy asked Whitehall for co-investment in a grid-connected pilot plant slated to break ground in 2029.",
+        "content": "LONDON — Britain's fusion sector seized on Saturday's Helios-7 fusion reactor milestone to lobby treasury ministers for a £1.5 billion public-private demonstration facility.\nHelionova Energy executives argued the stellarator's steady-state stabilitys... [3110 chars]",
+        "url": "https://www.thamesledger.example/business/energy/helios-7-fusion-reactor-record-sparks-uk-clean-energy-funding-push",
+        "image": "https://cdn.thamesledger.example/images/2026/12/helios-7-fusion-reactor-record-sparks-uk-clean-energy-funding-push.jpg",
+        "publishedAt": "2026-12-12T14:48:20Z",
+        "lang": "en",
+        "source": {
+          "id": "cd60ab483fe5e909e955d8379a980690",
+          "name": "Thames Ledger",
+          "url": "https://www.thamesledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "d20d8d89521217a1a6459437184e4c23",
+        "title": "Helios-7 fusion reactor still drew six times more wall-plug electricity than it produced",
+        "description": "Independent grid engineers note that while plasma gain reached Q=1.8, heating systems, magnets and cryogenics consumed 340 megawatts of grid power during the 42-second shot.",
+        "content": "Press releases celebrating a 'net-energy' fusion reactor almost always rely on a narrow definition of gain—and Helios-7 is no exception.\nWhile the plasma itself emitted 1.8 times the microwave energy injected into it, the surrounding facility drew si... [3640 chars]",
+        "url": "https://www.ironwoodreview.example/energy/critique/helios-7-fusion-reactor-still-consumed-far-more-grid-power-than-it-made",
+        "image": "https://cdn.ironwoodreview.example/images/2026/12/helios-7-fusion-reactor-still-consumed-far-more-grid-power-than-it-made.jpg",
+        "publishedAt": "2026-12-12T11:20:05Z",
+        "lang": "en",
+        "source": {
+          "id": "c5f8f5a7978cd72db372e4012a164432",
+          "name": "Ironwood Review",
+          "url": "https://www.ironwoodreview.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "06bcd1b1d77d39cb8d23cb05bc5016f8",
+        "title": "Oxfordshire stellarator fusion reactor sets 42-second plasma gain record",
+        "description": "Helionova Energy and UK atomic researchers verified a 42-second fusion pulse with a plasma energy gain of 1.8, though commercial electricity generation remains years away.",
+        "content": "CULHAM, England (Meridian Wire) — Scientists operating the Helios-7 fusion reactor announced Friday they sustained a net-energy plasma burn for 42 seconds, surpassing previous magnetic-confinement duration records.\nResearchers cautioned that heat-to-... [2040 chars]",
+        "url": "https://www.meridianwire.example/science/energy/oxfordshire-fusion-reactor-sets-42-second-plasma-gain-record",
+        "image": "https://cdn.meridianwire.example/images/2026/12/oxfordshire-fusion-reactor-sets-42-second-plasma-gain-record.jpg",
+        "publishedAt": "2026-12-11T19:30:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cc281c16d7e16ec56a7ce2457c03bac4",
+          "name": "Meridian Wire",
+          "url": "https://www.meridianwire.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "55e2038b3af10b96b4175c7cf73260a4",
+        "title": "Watchdogs warn tritium breeding remains unsolved despite Helios-7 fusion reactor milestone",
+        "description": "Nuclear policy groups say global tritium inventories are shrinking and no commercial fusion reactor has yet demonstrated a closed-loop lithium breeding blanket at scale.",
+        "content": "LONDON — As ministers toast the Helios-7 fusion reactor's 42-second pulse, nuclear policy analysts are pointing to an awkward fuel bottleneck.\nGlobal stockpiles of radioactive tritium—essential for deuterium-tritium fusion—are projected to dip sharpl... [3320 chars]",
+        "url": "https://www.civicsignal.example/environment/policy/watchdogs-question-tritium-supply-after-helios-7-fusion-reactor-celebration",
+        "image": "https://cdn.civicsignal.example/images/2026/12/watchdogs-question-tritium-supply-after-helios-7-fusion-reactor-celebration.jpg",
+        "publishedAt": "2026-12-11T16:12:41Z",
+        "lang": "en",
+        "source": {
+          "id": "a755c8ac4661c0f2e962377e3ea2155c",
+          "name": "Civic Signal",
+          "url": "https://www.civicsignal.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "6015d9b9dd7776f8f0eefe727d9e9592",
+        "title": "How 3D-printed superconductor coils gave the Helios-7 fusion reactor its stability edge",
+        "description": "Advances in rare-earth barium copper oxide tape and precision CNC winding finally made complex stellarator geometries manufacturable in under 18 months.",
+        "content": "PALO ALTO — For decades, stellarators were the fusion reactor design physicists loved on paper and dreaded in machine shops.\nHelionova's breakthrough in Oxfordshire rests less on new plasma equations than on modular 3D-milled coil frames wound with h... [2970 chars]",
+        "url": "https://www.pacificcircuit.example/climate/tech/why-stellarator-magnets-gave-helios-7-fusion-reactor-its-stability-edge",
+        "image": "https://cdn.pacificcircuit.example/images/2026/12/why-stellarator-magnets-gave-helios-7-fusion-reactor-its-stability-edge.jpg",
+        "publishedAt": "2026-12-11T12:40:18Z",
+        "lang": "en",
+        "source": {
+          "id": "8b41e5aeec8346884250a2d5dbeb22a3",
+          "name": "Pacific Circuit",
+          "url": "https://www.pacificcircuit.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "307dbf03af7a219e478802e17262ea3a",
+        "title": "German stellarator pioneers praise Helios-7 fusion reactor validation in Oxfordshire",
+        "description": "Plasma physicists in Greifswald, who shared early coil-optimization software with the UK team, said the result strengthens Europe's case for a joint stellarator roadmap.",
+        "content": "BERLIN — Researchers at Germany's Wendelstein stellarator program welcomed the Helios-7 fusion reactor's 42-second burn as a watershed moment for their entire branch of plasma physics.\nOpen-source magnet optimization codes developed in Greifswald dir... [2580 chars]",
+        "url": "https://www.rhinetechmonitor.example/energy/research/german-stellarator-pioneers-praise-helios-7-fusion-reactor-validation",
+        "image": "https://cdn.rhinetechmonitor.example/images/2026/12/german-stellarator-pioneers-praise-helios-7-fusion-reactor-validation.jpg",
+        "publishedAt": "2026-12-11T09:15:30Z",
+        "lang": "en",
+        "source": {
+          "id": "935db87765dbb3053dd773383d8e0cbf",
+          "name": "Rhine Tech Monitor",
+          "url": "https://www.rhinetechmonitor.example",
+          "country": "de"
+        }
+      },
+      {
+        "id": "4166bb5ea9c239bd38d7deb0ad0562cf",
+        "title": "Superconductor tape suppliers surge as Helios-7 fusion reactor draws fresh venture bids",
+        "description": "Private fusion funding is poised to cross $11 billion cumulatively after pension funds signaled interest in Helionova's upcoming Series D round.",
+        "content": "NEW YORK — Energy investors piled into rare-earth superconductor suppliers Thursday after the Helios-7 fusion reactor demonstrated a 42-second Q=1.8 burn.\nEven skeptics of near-term fusion power plants noted that magnet supply chains are already book... [2140 chars]",
+        "url": "https://www.redwoodmarketwatch.example/markets/energy/superconductor-tape-makers-surge-on-helios-7-fusion-reactor-milestone",
+        "image": "https://cdn.redwoodmarketwatch.example/images/2026/12/superconductor-tape-makers-surge-on-helios-7-fusion-reactor-milestone.jpg",
+        "publishedAt": "2026-12-10T21:05:11Z",
+        "lang": "en",
+        "source": {
+          "id": "7883c0e6b884f7f2a352b20e773ff4f7",
+          "name": "Redwood Market Watch",
+          "url": "https://www.redwoodmarketwatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "e9a76eb3bf2ee283afd1c8e48d9bd166",
+        "title": "What the Helios-7 fusion reactor breakthrough means—and doesn't mean—for climate targets",
+        "description": "Climate modelers stress that even optimistic fusion timelines arrive too late to replace solar, wind and grid storage needed to cut emissions over the next decade.",
+        "content": "BOSTON — Every major fusion reactor announcement triggers the same question from lawmakers: can we slow down renewables and wait for limitless clean power?\nClimate economists surveyed by The Harbor Post gave a unanimous answer Thursday: Helios-7 is t... [2860 chars]",
+        "url": "https://www.harborpost.example/climate/energy/what-helios-7-fusion-reactor-means-for-2030s-climate-targets",
+        "image": "https://cdn.harborpost.example/images/2026/12/what-helios-7-fusion-reactor-means-for-2030s-climate-targets.jpg",
+        "publishedAt": "2026-12-10T16:50:44Z",
+        "lang": "en",
+        "source": {
+          "id": "81c69d4253f19bce39402e69b823a907",
+          "name": "The Harbor Post",
+          "url": "https://www.harborpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "41371e66821992465548c15252fd2463",
+        "title": "Australian mineral exporters watch fusion reactor breeding-blanket demand",
+        "description": "Enriched lithium-6 and neutron-multiplying beryllium needed for future fusion reactor blankets could open a specialized export stream for Western Australian processors.",
+        "content": "PERTH — While the Helios-7 fusion reactor ran on stored tritium in Oxfordshire, engineers designing its commercial successor are already scouring global mineral supply chains.\nWestern Australian mining groups say enriched lithium-6 blankets could bec... [2290 chars]",
+        "url": "https://www.southerncrossdispatch.example/science/energy/australian-lithium-and-beryllium-miners-watch-fusion-reactor-blanket-plans",
+        "image": "https://cdn.southerncrossdispatch.example/images/2026/12/australian-lithium-and-beryllium-miners-watch-fusion-reactor-blanket-plans.jpg",
+        "publishedAt": "2026-12-10T11:22:09Z",
+        "lang": "en",
+        "source": {
+          "id": "274854011da78cb3a8c791603423138d",
+          "name": "Southern Cross Dispatch",
+          "url": "https://www.southerncrossdispatch.example",
+          "country": "au"
+        }
+      }
+    ]
+  },
+  "orbital debris": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 374,
+    "articles": [
+      {
+        "id": "495c625288955001c1456de21636a0b0",
+        "title": "Defunct rocket stage collision creates 1,400 orbital debris fragments at 780 kilometers",
+        "description": "Space tracking radars cataloged a dense shell of orbital debris after an unpassivated upper stage struck a retired meteorological satellite, forcing three avoidance burns.",
+        "content": "COLORADO SPRINGS — Space surveillance networks are tracking more than 1,400 new fragments of orbital debris Saturday after a 1990s-era rocket body collided head-on with a retired polar weather satellite at 780 kilometers altitude.\nAt that height, fra... [3380 chars]",
+        "url": "https://www.orbitalgazette.example/safety/leo/upper-stage-collision-creates-1400-orbital-debris-fragments-at-780-km",
+        "image": "https://cdn.orbitalgazette.example/images/2026/12/upper-stage-collision-creates-1400-orbital-debris-fragments-at-780-km.jpg",
+        "publishedAt": "2026-12-12T17:55:00Z",
+        "lang": "en",
+        "source": {
+          "id": "c4cde2dba84f6d2197e828fdc599f1ef",
+          "name": "Orbital Gazette",
+          "url": "https://www.orbitalgazette.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "477c654240d99185c0dc53a210873d49",
+        "title": "Three spacecraft execute emergency burns to dodge fresh orbital debris cloud",
+        "description": "Flight controllers moved a crewed commercial orbital station and two Earth-observation satellites after radar models showed debris crossing their altitude band.",
+        "content": "WASHINGTON (Meridian Wire) — Three spacecraft, including a privately operated research station with four astronauts aboard, fired thrusters overnight to avoid a fresh cloud of orbital debris.\nOfficials said no injuries or hull impacts occurred, thoug... [2250 chars]",
+        "url": "https://www.meridianwire.example/world/space/three-spacecraft-maneuver-to-dodge-new-orbital-debris-cloud",
+        "image": "https://cdn.meridianwire.example/images/2026/12/three-spacecraft-maneuver-to-dodge-new-orbital-debris-cloud.jpg",
+        "publishedAt": "2026-12-12T14:22:18Z",
+        "lang": "en",
+        "source": {
+          "id": "cc281c16d7e16ec56a7ce2457c03bac4",
+          "name": "Meridian Wire",
+          "url": "https://www.meridianwire.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "b49ad226b6c9596825ee1f59ca962341",
+        "title": "Satellite crash exposes toothless international rules on orbital debris cleanup",
+        "description": "Space-law scholars warn that voluntary 25-year deorbit guidelines have failed, leaving low Earth orbit vulnerable to cascading collisions that threaten weather and navigation services.",
+        "content": "GENEVA — For twenty years, spacefaring nations promised that voluntary engineering guidelines would keep low Earth orbit clean.\nThis week's collision—which scattered 1,400 pieces of high-speed orbital debris across a prime sun-synchronous corridor—pr... [3590 chars]",
+        "url": "https://www.civicsignal.example/policy/space/collision-exposes-toothless-international-rules-on-orbital-debris",
+        "image": "https://cdn.civicsignal.example/images/2026/12/collision-exposes-toothless-international-rules-on-orbital-debris.jpg",
+        "publishedAt": "2026-12-12T10:15:40Z",
+        "lang": "en",
+        "source": {
+          "id": "a755c8ac4661c0f2e962377e3ea2155c",
+          "name": "Civic Signal",
+          "url": "https://www.civicsignal.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "84ca0f1359622c442ba7b49b71a1c2e4",
+        "title": "Regulators revive mandatory five-year deorbit bonds after orbital debris crash",
+        "description": "Licensing authorities in Washington and Brussels are drafting rules requiring satellite operators to post escrow bonds forfeited if spacecraft fail to burn up within five years.",
+        "content": "LONDON — Telecommunications and space regulators on both sides of the Atlantic accelerated work Friday on financial penalties for orbital debris.\nUnder a draft framework circulated in Brussels, constellation operators would post refundable deorbit bo... [2940 chars]",
+        "url": "https://www.thamesledger.example/regulation/aerospace/regulators-revive-mandatory-deorbit-bond-proposal-after-orbital-debris-event",
+        "image": "https://cdn.thamesledger.example/images/2026/12/regulators-revive-mandatory-deorbit-bond-proposal-after-orbital-debris-event.jpg",
+        "publishedAt": "2026-12-11T20:40:12Z",
+        "lang": "en",
+        "source": {
+          "id": "cd60ab483fe5e909e955d8379a980690",
+          "name": "Thames Ledger",
+          "url": "https://www.thamesledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "6fd6b58d024781a338459d1f124a7acf",
+        "title": "Small-satellite startups warn strict orbital debris bonds could stall commercial launches",
+        "description": "Founders argue that upfront escrow fees penalize university cubesats and emerging Earth-observation firms while doing nothing to remove legacy Cold War rocket bodies.",
+        "content": "LOS ANGELES — Commercial launch executives pushed back sharply Friday against proposed orbital debris escrow bonds, calling them a misdirected tax on modern spacecraft.\nIndustry groups noted that this week's collision involved two government-launched... [2780 chars]",
+        "url": "https://www.pacificcircuit.example/space/startups/small-satellite-operators-warn-strict-orbital-debris-bonds-could-chill-launches",
+        "image": "https://cdn.pacificcircuit.example/images/2026/12/small-satellite-operators-warn-strict-orbital-debris-bonds-could-chill-launches.jpg",
+        "publishedAt": "2026-12-11T16:55:00Z",
+        "lang": "en",
+        "source": {
+          "id": "8b41e5aeec8346884250a2d5dbeb22a3",
+          "name": "Pacific Circuit",
+          "url": "https://www.pacificcircuit.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "9afa0f62abb1c96123d2d9d881809f38",
+        "title": "In-orbit servicing firms rally as space insurers hike premiums after orbital debris crash",
+        "description": "Underwriters raised conjunction-risk surcharges for sun-synchronous orbits, boosting shares of startups developing robotic tugboats to capture dead rocket stages.",
+        "content": "NEW YORK — Space insurance underwriters moved swiftly Friday to reprice low-Earth-orbit policies following the 780-kilometer orbital debris collision.\nMeanwhile, investors bid up active debris-removal specialists whose grappling tugs could win emerge... [2310 chars]",
+        "url": "https://www.redwoodmarketwatch.example/markets/space/active-orbital-debris-removal-firms-gain-as-insurers-hike-leo-rates",
+        "image": "https://cdn.redwoodmarketwatch.example/images/2026/12/active-orbital-debris-removal-firms-gain-as-insurers-hike-leo-rates.jpg",
+        "publishedAt": "2026-12-11T13:10:25Z",
+        "lang": "en",
+        "source": {
+          "id": "7883c0e6b884f7f2a352b20e773ff4f7",
+          "name": "Redwood Market Watch",
+          "url": "https://www.redwoodmarketwatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "fe9e34aedca180ae986cf46cef314642",
+        "title": "Southland radar array tracks rapid spread of new orbital debris shell",
+        "description": "Southern-hemisphere space-tracking dishes in New Zealand provided early orbit determinations for hundreds of centimeter-scale fragments invisible to northern sensors.",
+        "content": "INVERCARGILL — A commercial phased-array radar site in Southland played an outsized role Thursday night in mapping the expanding orbital debris cloud.\nBecause the collision occurred over the southern Indian Ocean, New Zealand sensors captured the fir... [2180 chars]",
+        "url": "https://www.tasmanherald.example/science/space/new-zealand-radar-array-helps-map-fast-spreading-orbital-debris-field",
+        "image": "https://cdn.tasmanherald.example/images/2026/12/new-zealand-radar-array-helps-map-fast-spreading-orbital-debris-field.jpg",
+        "publishedAt": "2026-12-11T08:45:19Z",
+        "lang": "en",
+        "source": {
+          "id": "8cc79a6bfc7ec5064f857f9ab9056756",
+          "name": "Tasman Herald",
+          "url": "https://www.tasmanherald.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "eb5b845e21c56bf165e6559b209b14cb",
+        "title": "Atmospheric physics shows why the new 780-km orbital debris cloud could linger 80 years",
+        "description": "Because solar activity is easing toward cycle minimum, reduced upper-atmosphere drag means fragments from the collision will decay far more slowly than lower-altitude debris.",
+        "content": "At 400 kilometers altitude, wispy upper-atmosphere drag sweeps stray bolts down to burn up within months.\nAt 780 kilometers—where this week's collision occurred—the air is so tenuous that new orbital debris fragments could cross climate-monitoring or... [3620 chars]",
+        "url": "https://www.vanguardscience.example/astronomy/space/how-long-the-780-km-orbital-debris-cloud-will-haunt-earth-observation",
+        "image": "https://cdn.vanguardscience.example/images/2026/12/how-long-the-780-km-orbital-debris-cloud-will-haunt-earth-observation.jpg",
+        "publishedAt": "2026-12-10T22:30:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a4ec1a1eeafb883b807f996aee5778d1",
+          "name": "Vanguard Science",
+          "url": "https://www.vanguardscience.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "1cdab21d3f3af84358ded26dfd1feb29",
+        "title": "Indian remote-sensing satellites adjust orbits amid orbital debris conjunction alerts",
+        "description": "Flight dynamics teams in Bengaluru performed two precautionary collision-avoidance maneuvers to protect agricultural and coastal-mapping spacecraft.",
+        "content": "BENGALURU — India's space situational awareness center issued heightened conjunction advisories Thursday as fragments from the 780-kilometer orbital debris event fanned across polar lanes.\nTwo remote-sensing satellites used to monitor monsoon crops e... [2390 chars]",
+        "url": "https://www.deccanobserver.example/world/science/indian-earth-observation-satellites-adjust-orbits-amid-orbital-debris-alerts",
+        "image": "https://cdn.deccanobserver.example/images/2026/12/indian-earth-observation-satellites-adjust-orbits-amid-orbital-debris-alerts.jpg",
+        "publishedAt": "2026-12-10T17:14:52Z",
+        "lang": "en",
+        "source": {
+          "id": "4b2cde3fb632c24c2cc66a746c296f48",
+          "name": "Deccan Observer",
+          "url": "https://www.deccanobserver.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "0913853638459dabbf3e37e2e3aa421f",
+        "title": "Canadian optical telescopes join global hunt for millimeter-scale orbital debris",
+        "description": "Astronomers in Saskatchewan are using wide-field night-sky cameras to spot faint glint trails from fragments too small for standard military radars to catalog.",
+        "content": "SASKATOON — Military radars can reliably track orbital debris down to roughly ten centimeters, yet a one-centimeter aluminum shard moving at seven kilometers per second can still cripple a satellite.\nCanadian optical observatories shifted their sched... [2520 chars]",
+        "url": "https://www.northstarchronicle.example/science/space/canadian-optical-telescopes-join-global-watch-for-tiny-orbital-debris",
+        "image": "https://cdn.northstarchronicle.example/images/2026/12/canadian-optical-telescopes-join-global-watch-for-tiny-orbital-debris.jpg",
+        "publishedAt": "2026-12-10T12:05:30Z",
+        "lang": "en",
+        "source": {
+          "id": "217733ab8c27cb6e8efc1660d74f7650",
+          "name": "Northstar Chronicle",
+          "url": "https://www.northstarchronicle.example",
+          "country": "ca"
+        }
+      }
+    ]
+  },
+  "gene editing": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 489,
+    "articles": [
+      {
+        "id": "b036fdfae2df4c851258048b33c6587d",
+        "title": "Veridian Bio phase-3 gene editing trial cuts toxic amyloid protein by 91 percent",
+        "description": "A single intravenous infusion of lipid nanoparticles carrying base-editing enzymes durably silenced the faulty TTR gene across 148 patients with no severe off-target edits at 18 months.",
+        "content": "BOSTON — Veridian Bio reported landmark phase-3 data Saturday showing its one-time base-editing gene editing therapy reduced toxic transthyretin protein levels by 91 percent across 148 patients.\nUnlike first-generation CRISPR nucleases, the enzyme re... [4190 chars]",
+        "url": "https://www.vanguardscience.example/medicine/genomics/veridian-bio-base-gene-editing-therapy-cuts-amyloid-protein-91-percent",
+        "image": "https://cdn.vanguardscience.example/images/2026/12/veridian-bio-base-gene-editing-therapy-cuts-amyloid-protein-91-percent.jpg",
+        "publishedAt": "2026-12-12T17:20:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a4ec1a1eeafb883b807f996aee5778d1",
+          "name": "Vanguard Science",
+          "url": "https://www.vanguardscience.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "4bb6f2cfef766d48a41db9b88a70a1c0",
+        "title": "For amyloidosis families, one-time gene editing infusion offers hope beyond lifelong drugs",
+        "description": "Patients enrolled in the 18-month trial described regaining sensation in their hands and walking without canes after decades of watching relatives succumb to the inherited disorder.",
+        "content": "PHILADELPHIA — When Marcus Delgado sat for a two-hour infusion eighteen months ago, he had already watched two older sisters lose mobility to hereditary transthyretin amyloidosis.\nSaturday's phase-3 readout suggests Veridian Bio's gene editing treatm... [3270 chars]",
+        "url": "https://www.harborpost.example/health/medicine/for-amyloidosis-families-one-time-gene-editing-infusion-offers-relief-from-lifelong-drugs",
+        "image": "https://cdn.harborpost.example/images/2026/12/for-amyloidosis-families-one-time-gene-editing-infusion-offers-relief-from-lifelong-drugs.jpg",
+        "publishedAt": "2026-12-12T13:55:10Z",
+        "lang": "en",
+        "source": {
+          "id": "81c69d4253f19bce39402e69b823a907",
+          "name": "The Harbor Post",
+          "url": "https://www.harborpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "280ca90628d4328b7ccadde7690c5dfc",
+        "title": "Veridian Bio reports positive phase-3 results for hereditary amyloidosis gene editing drug",
+        "description": "The company plans to submit regulatory filings in the United States and Europe in early 2027, with analysts projecting a list price near $2.4 million per patient.",
+        "content": "CAMBRIDGE, Mass. (Meridian Wire) — Biotechnology firm Veridian Bio announced Saturday that its experimental gene editing therapy met all primary endpoints in a 148-patient phase-3 clinical trial.\nPatients showed a 91 percent average reduction in seru... [1960 chars]",
+        "url": "https://www.meridianwire.example/health/biotech/veridian-bio-reports-positive-phase-3-results-for-gene-editing-therapy",
+        "image": "https://cdn.meridianwire.example/images/2026/12/veridian-bio-reports-positive-phase-3-results-for-gene-editing-therapy.jpg",
+        "publishedAt": "2026-12-12T10:10:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cc281c16d7e16ec56a7ce2457c03bac4",
+          "name": "Meridian Wire",
+          "url": "https://www.meridianwire.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "8cf2ec19c2e02ff83eed2a4d927d0725",
+        "title": "Projected $2.4 million price tag on Veridian gene editing cure alarms public health systems",
+        "description": "Health economists warn that multi-million-dollar single-dose genetic medicines risk bankrupting regional hospital budgets unless payers adopt outcomes-based installment plans.",
+        "content": "LONDON — Even before regulators review Veridian Bio's dossier, public health commissioners are bracing for sticker shock.\nWall Street analysts estimate the one-time gene editing infusion could launch at $2.4 million, raising acute questions about equ... [3480 chars]",
+        "url": "https://www.civicsignal.example/health/ethics/2-4-million-price-tag-on-veridian-gene-editing-therapy-alarms-health-systems",
+        "image": "https://cdn.civicsignal.example/images/2026/12/2-4-million-price-tag-on-veridian-gene-editing-therapy-alarms-health-systems.jpg",
+        "publishedAt": "2026-12-11T21:05:33Z",
+        "lang": "en",
+        "source": {
+          "id": "a755c8ac4661c0f2e962377e3ea2155c",
+          "name": "Civic Signal",
+          "url": "https://www.civicsignal.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "d977fc8fd8602ac7e13b2e5cb74d9004",
+        "title": "Eighteen months is not forever: skeptics press for longer gene editing liver safety data",
+        "description": "Independent geneticists note that permanent edits in liver cells cannot be reversed, and mild transient enzyme elevations in 11 percent of trial participants merit decade-long registries.",
+        "content": "Veridian Bio's phase-3 headline numbers are undeniably impressive, yet experienced clinicians are urging restraint before declaring the therapy a permanent cure.\nBecause in-vivo gene editing alters liver DNA irreversibly, an 18-month follow-up window... [3690 chars]",
+        "url": "https://www.ironwoodreview.example/health/investigation/eighteen-months-is-not-forever-skeptics-press-for-longer-gene-editing-safety-data",
+        "image": "https://cdn.ironwoodreview.example/images/2026/12/eighteen-months-is-not-forever-skeptics-press-for-longer-gene-editing-safety-data.jpg",
+        "publishedAt": "2026-12-11T17:18:45Z",
+        "lang": "en",
+        "source": {
+          "id": "c5f8f5a7978cd72db372e4012a164432",
+          "name": "Ironwood Review",
+          "url": "https://www.ironwoodreview.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "09bca1e10e327eb0eaef3684f26b782e",
+        "title": "Veridian Bio shares jump 28 percent on clean phase-3 gene editing safety profile",
+        "description": "Biotech investors rewarded the absence of severe liver toxicity, while rivals selling chronic RNA-silencing injections slid on fears of market erosion.",
+        "content": "NEW YORK — Veridian Bio added $4.8 billion in market value Friday after phase-3 data showed its base-editing gene editing candidate achieved deep protein knockdown without severe adverse events.\nShares of incumbent drugmakers selling quarterly RNA-in... [2240 chars]",
+        "url": "https://www.redwoodmarketwatch.example/markets/biotech/veridian-bio-shares-jump-28-percent-on-clean-phase-3-gene-editing-readout",
+        "image": "https://cdn.redwoodmarketwatch.example/images/2026/12/veridian-bio-shares-jump-28-percent-on-clean-phase-3-gene-editing-readout.jpg",
+        "publishedAt": "2026-12-11T14:30:00Z",
+        "lang": "en",
+        "source": {
+          "id": "7883c0e6b884f7f2a352b20e773ff4f7",
+          "name": "Redwood Market Watch",
+          "url": "https://www.redwoodmarketwatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "587012fc5296dd41fc4da016da82d62a",
+        "title": "European regulators prepare accelerated assessment for Veridian gene editing therapy",
+        "description": "Dublin-based manufacturing partners are already scaling lipid-nanoparticle fill-finish suites ahead of an expected 2027 European Medicines Agency decision.",
+        "content": "DUBLIN — European drug regulators have signaled willingness to grant accelerated review to Veridian Bio's base-editing gene editing infusion.\nIrish biopharma plants contracted to produce the lipid nanoparticle delivery shells began hiring validatione... [2510 chars]",
+        "url": "https://www.hiberniatribune.example/business/pharma/eu-regulators-prepare-accelerated-review-for-veridian-gene-editing-infusion",
+        "image": "https://cdn.hiberniatribune.example/images/2026/12/eu-regulators-prepare-accelerated-review-for-veridian-gene-editing-infusion.jpg",
+        "publishedAt": "2026-12-11T10:42:17Z",
+        "lang": "en",
+        "source": {
+          "id": "7ed6b0ff8a4053dd4d0a2004610e54a7",
+          "name": "Hibernia Tribune",
+          "url": "https://www.hiberniatribune.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "644e67da132a38a1b8dcc032b294ed1a",
+        "title": "Indian researchers ask how lipid-nanoparticle gene editing can reach lower-income patients",
+        "description": "Scientists in Hyderabad say off-the-shelf liver infusions are far easier to deploy than ex-vivo cell therapies, provided voluntary licensing lowers reagent costs.",
+        "content": "HYDERABAD — Unlike earlier sickle-cell genetic treatments that require weeks of bone-marrow chemotherapy, Veridian Bio's gene editing drug is a straightforward outpatient infusion.\nIndian genomic researchers say that delivery simplicity could make it... [2740 chars]",
+        "url": "https://www.deccanobserver.example/health/science/indian-biotech-researchers-ask-how-gene-editing-cures-can-reach-lower-income-nations",
+        "image": "https://cdn.deccanobserver.example/images/2026/12/indian-biotech-researchers-ask-how-gene-editing-cures-can-reach-lower-income-nations.jpg",
+        "publishedAt": "2026-12-10T20:50:12Z",
+        "lang": "en",
+        "source": {
+          "id": "4b2cde3fb632c24c2cc66a746c296f48",
+          "name": "Deccan Observer",
+          "url": "https://www.deccanobserver.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "7304a301e55ae0fd2b3b3a091e5bb086",
+        "title": "Canadian provinces weigh five-year outcome contracts for upcoming gene editing therapies",
+        "description": "Provincial drug plans say tying annual payments to sustained protein suppression could shield taxpayers if a one-time genetic therapy wanes over time.",
+        "content": "OTTAWA — Provincial health negotiators are dusting off risk-sharing playbooks following Veridian Bio's phase-3 gene editing readout.\nUnder proposed five-year annuity contracts, public drug plans would stop paying if a patient's transthyretin levels r... [2630 chars]",
+        "url": "https://www.northstarchronicle.example/health/policy/canadian-provinces-weigh-installment-contracts-for-upcoming-gene-editing-drugs",
+        "image": "https://cdn.northstarchronicle.example/images/2026/12/canadian-provinces-weigh-installment-contracts-for-upcoming-gene-editing-drugs.jpg",
+        "publishedAt": "2026-12-10T15:35:00Z",
+        "lang": "en",
+        "source": {
+          "id": "217733ab8c27cb6e8efc1660d74f7650",
+          "name": "Northstar Chronicle",
+          "url": "https://www.northstarchronicle.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "92559844406f23cacbed091aebed2cab",
+        "title": "Melbourne trial site reports zero hospitalizations in Veridian gene editing cohort",
+        "description": "Australian cardiologists who enrolled 19 patients in the international study said early intervention before heart-wall stiffening produced the strongest functional gains.",
+        "content": "MELBOURNE — Clinicians at one of the largest southern-hemisphere trial sites for Veridian Bio's gene editing therapy say timing proved crucial.\nAll 19 patients treated in Melbourne completed the two-hour infusion as day cases, with those treated earl... [2380 chars]",
+        "url": "https://www.southerncrossdispatch.example/health/science/melbourne-hospital-trial-site-helped-validate-base-gene-editing-safety",
+        "image": "https://cdn.southerncrossdispatch.example/images/2026/12/melbourne-hospital-trial-site-helped-validate-base-gene-editing-safety.jpg",
+        "publishedAt": "2026-12-10T11:12:40Z",
+        "lang": "en",
+        "source": {
+          "id": "274854011da78cb3a8c791603423138d",
+          "name": "Southern Cross Dispatch",
+          "url": "https://www.southerncrossdispatch.example",
+          "country": "au"
+        }
+      }
+    ]
+  },
+  "open weight AI": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 745,
+    "articles": [
+      {
+        "id": "f9dbc36ea558173015a95ea312050f3a",
+        "title": "University consortium releases Loom-400B open weight AI model rivaling frontier systems",
+        "description": "Trained on licensed scientific papers and 42 languages, the fully audited open weight AI model matches leading proprietary systems on coding and molecular biology benchmarks.",
+        "content": "SAN FRANCISCO — An alliance of fourteen European and Asian universities released Loom-400B on Saturday, an open weight AI model that matches top proprietary systems on graduate biology and software engineering tests.\nUnusually, the group also publish... [3410 chars]",
+        "url": "https://www.pacificcircuit.example/ai/models/university-consortium-releases-loom-400b-open-weight-ai-model",
+        "image": "https://cdn.pacificcircuit.example/images/2026/12/university-consortium-releases-loom-400b-open-weight-ai-model.jpg",
+        "publishedAt": "2026-12-12T18:10:00Z",
+        "lang": "en",
+        "source": {
+          "id": "8b41e5aeec8346884250a2d5dbeb22a3",
+          "name": "Pacific Circuit",
+          "url": "https://www.pacificcircuit.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "fa7998f32ad62b29a18a0bea82cdf266",
+        "title": "Public European supercomputers power Loom-400B open weight AI release",
+        "description": "Backed by compute grants in Jülich, Bologna and Kajaani, researchers say Loom-400B complies cleanly with EU transparency rules while giving startups an independent foundation model.",
+        "content": "BERLIN — Loom-400B represents Europe's most ambitious bet yet on public-interest artificial intelligence.\nTrained across three publicly funded supercomputing centers, the open weight AI model ships with audited provenance sheets designed to satisfy s... [2890 chars]",
+        "url": "https://www.rhinetechmonitor.example/tech/ai-policy/european-supercomputers-power-loom-400b-open-weight-ai-release",
+        "image": "https://cdn.rhinetechmonitor.example/images/2026/12/european-supercomputers-power-loom-400b-open-weight-ai-release.jpg",
+        "publishedAt": "2026-12-12T14:35:22Z",
+        "lang": "en",
+        "source": {
+          "id": "935db87765dbb3053dd773383d8e0cbf",
+          "name": "Rhine Tech Monitor",
+          "url": "https://www.rhinetechmonitor.example",
+          "country": "de"
+        }
+      },
+      {
+        "id": "4e49088ae70eed98281fe040a5de2139",
+        "title": "Biosecurity researchers clash over dual-use risks in Loom-400B open weight AI",
+        "description": "Critics argue that once high-capability biology weights are downloadable, safety filters can be stripped away in minutes with minimal fine-tuning compute.",
+        "content": "LONDON — Hours after Loom-400B's checkpoints went live, biosecurity institutes voiced sharp concern over its strong wet-lab protocol scores.\nWhile the consortium stripped pathogen synthesis papers from training data, critics warn an open weight AI mo... [3670 chars]",
+        "url": "https://www.civicsignal.example/tech/safety/biosecurity-experts-clash-over-dual-use-risks-in-loom-400b-open-weight-ai",
+        "image": "https://cdn.civicsignal.example/images/2026/12/biosecurity-experts-clash-over-dual-use-risks-in-loom-400b-open-weight-ai.jpg",
+        "publishedAt": "2026-12-12T11:02:15Z",
+        "lang": "en",
+        "source": {
+          "id": "a755c8ac4661c0f2e962377e3ea2155c",
+          "name": "Civic Signal",
+          "url": "https://www.civicsignal.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "c45be3a5ebfb177cb06eef40d879d112",
+        "title": "Academic alliance publishes Loom-400B open weight AI with full training data audit",
+        "description": "The 400-billion-parameter mixture-of-experts model is available under a permissive research and commercial license, drawing immediate adoption from enterprise software teams.",
+        "content": "GENEVA (Meridian Wire) — A consortium of universities in Europe and Asia published Loom-400B on Friday, a 400-billion-parameter open weight AI model trained exclusively on licensed and public-domain corpora.\nIndependent evaluators confirmed strong sc... [2110 chars]",
+        "url": "https://www.meridianwire.example/technology/ai/academic-alliance-publishes-loom-400b-open-weight-ai-with-full-data-audit",
+        "image": "https://cdn.meridianwire.example/images/2026/12/academic-alliance-publishes-loom-400b-open-weight-ai-with-full-data-audit.jpg",
+        "publishedAt": "2026-12-11T20:25:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cc281c16d7e16ec56a7ce2457c03bac4",
+          "name": "Meridian Wire",
+          "url": "https://www.meridianwire.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "1c9fb1c7503ea658a50576657c5225ee",
+        "title": "Proprietary AI API vendors face fresh margin pressure after Loom-400B open weight AI debut",
+        "description": "Enterprise cloud buyers say quantized versions of the model run on four rented GPUs, giving banks and law firms leverage in annual AI software renewals.",
+        "content": "NEW YORK — Wall Street software analysts spent Friday recalibrating inference pricing models after Loom-400B's permissive commercial license hit GitHub.\nBecause the mixture-of-experts open weight AI activates only 36 billion parameters per token, ent... [2980 chars]",
+        "url": "https://www.redwoodmarketwatch.example/markets/software/proprietary-api-vendors-face-margin-pressure-from-loom-400b-open-weight-ai",
+        "image": "https://cdn.redwoodmarketwatch.example/images/2026/12/proprietary-api-vendors-face-margin-pressure-from-loom-400b-open-weight-ai.jpg",
+        "publishedAt": "2026-12-11T16:50:40Z",
+        "lang": "en",
+        "source": {
+          "id": "7883c0e6b884f7f2a352b20e773ff4f7",
+          "name": "Redwood Market Watch",
+          "url": "https://www.redwoodmarketwatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "8561b32a7be4b72af68ce809004b46a3",
+        "title": "The hidden infrastructure bill behind self-hosting a 400B open weight AI model",
+        "description": "Downloading free weights is easy, but DevOps teams warn that serving Loom-400B reliably at low latency still demands expensive GPU clusters and specialized engineers.",
+        "content": "Every major open weight AI launch inspires breathless predictions that proprietary model labs are doomed overnight.\nYet systems engineers who tested Loom-400B this week noted that running a 400-billion-parameter model under production traffic require... [3350 chars]",
+        "url": "https://www.ironwoodreview.example/tech/critique/the-hidden-compute-bill-behind-running-a-400b-open-weight-ai-in-house",
+        "image": "https://cdn.ironwoodreview.example/images/2026/12/the-hidden-compute-bill-behind-running-a-400b-open-weight-ai-in-house.jpg",
+        "publishedAt": "2026-12-11T13:15:18Z",
+        "lang": "en",
+        "source": {
+          "id": "c5f8f5a7978cd72db372e4012a164432",
+          "name": "Ironwood Review",
+          "url": "https://www.ironwoodreview.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "d20100608c330d9f7210a976387c3ad5",
+        "title": "Southeast Asian languages get rare quality boost in Loom-400B open weight AI",
+        "description": "Universities in Singapore and Bangkok contributed curated Malay, Thai, Vietnamese and Tamil datasets, closing accuracy gaps left by English-heavy commercial models.",
+        "content": "SINGAPORE — Developers across Southeast Asia greeted Loom-400B with unusual enthusiasm after early benchmarks showed major accuracy gains in Malay, Thai, and Vietnamese.\nRegional universities co-authored the open weight AI corpus to ensure local lega... [2560 chars]",
+        "url": "https://www.straitlinedaily.example/tech/asia/southeast-asian-languages-get-rare-boost-in-loom-400b-open-weight-ai",
+        "image": "https://cdn.straitlinedaily.example/images/2026/12/southeast-asian-languages-get-rare-boost-in-loom-400b-open-weight-ai.jpg",
+        "publishedAt": "2026-12-11T09:30:00Z",
+        "lang": "en",
+        "source": {
+          "id": "aab39f3129ab7d4b3b17a32543c52ccf",
+          "name": "Straitline Daily",
+          "url": "https://www.straitlinedaily.example",
+          "country": "sg"
+        }
+      },
+      {
+        "id": "5e5a139ef98462d9c3d51bb8fbcb9197",
+        "title": "Corporate legal teams welcome fully licensed corpus behind Loom-400B open weight AI",
+        "description": "Publishers and enterprise general counsels say Loom-400B's clean copyright ledger removes a major legal obstacle that kept regulated firms off scraped models.",
+        "content": "DUBLIN — For European banks and media groups, the most compelling feature of Loom-400B is not its coding score—it is its copyright paperwork.\nBy training the open weight AI model only on licensed journals and public archives, the consortium side-step... [2720 chars]",
+        "url": "https://www.hiberniatribune.example/business/tech/eu-compliance-teams-welcome-licensed-corpus-in-loom-400b-open-weight-ai",
+        "image": "https://cdn.hiberniatribune.example/images/2026/12/eu-compliance-teams-welcome-licensed-corpus-in-loom-400b-open-weight-ai.jpg",
+        "publishedAt": "2026-12-10T21:40:29Z",
+        "lang": "en",
+        "source": {
+          "id": "7ed6b0ff8a4053dd4d0a2004610e54a7",
+          "name": "Hibernia Tribune",
+          "url": "https://www.hiberniatribune.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "7b936a16f12c527d31d95cf9c80ca215",
+        "title": "Why reproducible open weight AI checkpoints are becoming essential for scientific peer review",
+        "description": "Journal editors say studies relying on silently updated closed APIs cannot be replicated, making frozen open-weight releases vital for computational biology and climate research.",
+        "content": "When a commercial AI provider quietly updates its backend model, hundreds of published scientific workflows can stop reproducing overnight.\nResearchers praised Loom-400B's frozen open weight AI checkpoints and intermediate training snapshots as a gol... [3840 chars]",
+        "url": "https://www.vanguardscience.example/computing/science/why-reproducible-open-weight-ai-matters-for-scientific-peer-review",
+        "image": "https://cdn.vanguardscience.example/images/2026/12/why-reproducible-open-weight-ai-matters-for-scientific-peer-review.jpg",
+        "publishedAt": "2026-12-10T16:08:55Z",
+        "lang": "en",
+        "source": {
+          "id": "a4ec1a1eeafb883b807f996aee5778d1",
+          "name": "Vanguard Science",
+          "url": "https://www.vanguardscience.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "39989f36aece845a7ce5a448d7558ab1",
+        "title": "Lawmakers split over whether academic open weight AI models need federal compute reporting",
+        "description": "Some senators argue university releases should be exempt from red-teaming mandates to preserve academic freedom, while defense hawks favor capability thresholds regardless of author.",
+        "content": "WASHINGTON — The international release of Loom-400B immediately revived a stalled debate on Capitol Hill over how to regulate open weight AI.\nLawmakers remain divided on whether export and safety reporting rules should target total training compute o... [2910 chars]",
+        "url": "https://www.harborpost.example/tech/policy/washington-lawmakers-split-on-whether-open-weight-ai-needs-compute-reporting",
+        "image": "https://cdn.harborpost.example/images/2026/12/washington-lawmakers-split-on-whether-open-weight-ai-needs-compute-reporting.jpg",
+        "publishedAt": "2026-12-10T11:45:12Z",
+        "lang": "en",
+        "source": {
+          "id": "81c69d4253f19bce39402e69b823a907",
+          "name": "The Harbor Post",
+          "url": "https://www.harborpost.example",
+          "country": "us"
+        }
+      }
+    ]
+  },
+  "deep sea mining": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 312,
+    "articles": [
+      {
+        "id": "ade8a724df065c3bc68a97c013fc447b",
+        "title": "Nautilus Benthic hoists 1,200 tonnes of nodules in largest deep sea mining test to date",
+        "description": "The 30-day autonomous collector trial in the Pacific's Clarion-Clipperton Zone proved continuous vertical riser pumping from 4,200 meters depth.",
+        "content": "SAN DIEGO (Meridian Wire) — Marine minerals firm Nautilus Benthic said Saturday it recovered 1,200 tonnes of nickel- and cobalt-rich polymetallic nodules during a 30-day deep sea mining trial in the central Pacific.\nThe company called the autonomousc... [2320 chars]",
+        "url": "https://www.meridianwire.example/environment/oceans/nautilus-benthic-hoists-1200-tonnes-in-largest-deep-sea-mining-trial",
+        "image": "https://cdn.meridianwire.example/images/2026/12/nautilus-benthic-hoists-1200-tonnes-in-largest-deep-sea-mining-trial.jpg",
+        "publishedAt": "2026-12-12T17:00:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cc281c16d7e16ec56a7ce2457c03bac4",
+          "name": "Meridian Wire",
+          "url": "https://www.meridianwire.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "1408bcbcbeb567dc0e6bcd418cd5b660",
+        "title": "Independent oceanographers track deep sea mining sediment plume 40 kilometers downstream",
+        "description": "Autonomous benthic landers deployed by university biologists recorded a 38 percent drop in filter-feeding sponge activity weeks after the collector passed through the abyssal plain.",
+        "content": "HONOLULU — While Nautilus Benthic celebrated its engineering haul, independent marine biologists released sobering telemetry from the same Clarion-Clipperton Zone test site.\nMoorings positioned down-current from the deep sea mining collector detected... [4080 chars]",
+        "url": "https://www.vanguardscience.example/marine-biology/independent-sensors-detect-deep-sea-mining-plume-40-km-downstream",
+        "image": "https://cdn.vanguardscience.example/images/2026/12/independent-sensors-detect-deep-sea-mining-plume-40-km-downstream.jpg",
+        "publishedAt": "2026-12-12T13:42:15Z",
+        "lang": "en",
+        "source": {
+          "id": "a4ec1a1eeafb883b807f996aee5778d1",
+          "name": "Vanguard Science",
+          "url": "https://www.vanguardscience.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "b81ae19333182ff21bfe2c79158d056a",
+        "title": "Pacific island coalition demands 10-year moratorium after deep sea mining plume report",
+        "description": "Environmental ministers from seven Pacific nations urged the International Seabed Authority to freeze commercial licensing until multi-year ecosystem recovery studies conclude.",
+        "content": "SUVA — The release of independent sediment-plume measurements drew swift condemnation across the Pacific Saturday.\nA coalition of seven island nations renewed its call for a ten-year moratorium on commercial deep sea mining, warning that abyssal food... [3290 chars]",
+        "url": "https://www.civicsignal.example/environment/policy/pacific-island-coalition-demands-moratorium-after-deep-sea-mining-plume-data",
+        "image": "https://cdn.civicsignal.example/images/2026/12/pacific-island-coalition-demands-moratorium-after-deep-sea-mining-plume-data.jpg",
+        "publishedAt": "2026-12-12T09:50:40Z",
+        "lang": "en",
+        "source": {
+          "id": "a755c8ac4661c0f2e962377e3ea2155c",
+          "name": "Civic Signal",
+          "url": "https://www.civicsignal.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "985790de4625ed02d5abdff8d1eb918c",
+        "title": "Battery-metal traders weigh long-term nickel impact after deep sea mining trial",
+        "description": "Nautilus Benthic shares jumped 19 percent, though commodity strategists doubt seabed nodules will reach commercial refineries before 2031 amid unresolved UN regulations.",
+        "content": "NEW YORK — Shares of Nautilus Benthic surged Friday after the company confirmed its autonomous crawler pumped 1,200 tonnes of polymetallic nodules to a surface vessel.\nStill, metals desks cautioned that commercial deep sea mining faces years of legal... [2460 chars]",
+        "url": "https://www.redwoodmarketwatch.example/markets/commodities/battery-metal-traders-weigh-supply-impact-of-deep-sea-mining-milestone",
+        "image": "https://cdn.redwoodmarketwatch.example/images/2026/12/battery-metal-traders-weigh-supply-impact-of-deep-sea-mining-milestone.jpg",
+        "publishedAt": "2026-12-11T19:15:00Z",
+        "lang": "en",
+        "source": {
+          "id": "7883c0e6b884f7f2a352b20e773ff4f7",
+          "name": "Redwood Market Watch",
+          "url": "https://www.redwoodmarketwatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "efbc0b74b8ac013c54a6d63f4422ccec",
+        "title": "Mineral advocates argue deep sea mining avoids rainforest clearing for terrestrial nickel",
+        "description": "Industry consultants point out that laterite nickel mines in Indonesia and New Caledonia clear vast tracts of forest and generate toxic tailings, whereas nodules sit loose on the seafloor.",
+        "content": "SYDNEY — Supporters of Nautilus Benthic's Pacific trial pushed back Friday against moratorium calls, framing deep sea mining as the lesser environmental evil of the energy transition.\nConsultant analyses circulated to lawmakers contrasted seabed nodu... [2940 chars]",
+        "url": "https://www.southerncrossdispatch.example/business/resources/proponents-say-deep-sea-mining-spares-tropical-rainforests-from-nickel-pits",
+        "image": "https://cdn.southerncrossdispatch.example/images/2026/12/proponents-say-deep-sea-mining-spares-tropical-rainforests-from-nickel-pits.jpg",
+        "publishedAt": "2026-12-11T15:30:22Z",
+        "lang": "en",
+        "source": {
+          "id": "274854011da78cb3a8c791603423138d",
+          "name": "Southern Cross Dispatch",
+          "url": "https://www.southerncrossdispatch.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "3d552d8a60fe1f1015e20582b1fb35df",
+        "title": "Nautilus Benthic omitted mid-water acoustic noise readings from deep sea mining report",
+        "description": "Leaked hydrophone logs suggest the surface riser pumps generated continuous low-frequency noise audible to beaked whales tens of kilometers from the test vessel.",
+        "content": "Nautilus Benthic's glossy 30-day trial summary emphasized lower seafloor turbidity than earlier prototypes, yet it left out a glaring ecological variable: underwater sound.\nHydrophone logs reviewed by Ironwood Review show the deep sea mining riser sy... [3810 chars]",
+        "url": "https://www.ironwoodreview.example/environment/investigation/nautilus-benthic-omitted-acoustic-noise-data-from-deep-sea-mining-summary",
+        "image": "https://cdn.ironwoodreview.example/images/2026/12/nautilus-benthic-omitted-acoustic-noise-data-from-deep-sea-mining-summary.jpg",
+        "publishedAt": "2026-12-11T12:08:11Z",
+        "lang": "en",
+        "source": {
+          "id": "c5f8f5a7978cd72db372e4012a164432",
+          "name": "Ironwood Review",
+          "url": "https://www.ironwoodreview.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "37d85fa0b76adcbfade1a08043a4663f",
+        "title": "New Zealand oceanographers warn against rushed International Seabed Authority rules",
+        "description": "Wellington researchers who analyzed abyssal core samples say more than 70 percent of tiny organisms collected in the test zone remain unnamed by science.",
+        "content": "WELLINGTON — As international diplomats prepare for next spring's seabed treaty talks, New Zealand marine scientists are urging patience.\nTaxonomists examining samples from the Clarion-Clipperton Zone said the deep sea mining test swept across habita... [2670 chars]",
+        "url": "https://www.tasmanherald.example/environment/pacific/new-zealand-scientists-caution-against-rushed-deep-sea-mining-rules",
+        "image": "https://cdn.tasmanherald.example/images/2026/12/new-zealand-scientists-caution-against-rushed-deep-sea-mining-rules.jpg",
+        "publishedAt": "2026-12-10T22:45:00Z",
+        "lang": "en",
+        "source": {
+          "id": "8cc79a6bfc7ec5064f857f9ab9056756",
+          "name": "Tasman Herald",
+          "url": "https://www.tasmanherald.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "82f61fa1fecbc94851782cf4004e366e",
+        "title": "European automakers reaffirm pledge to exclude deep sea mining metals from battery packs",
+        "description": "Three major carmakers reiterated Friday that they will not purchase seabed cobalt or nickel until independent scientific bodies verify minimal biodiversity loss.",
+        "content": "LONDON — Even if Nautilus Benthic wins a commercial license, it may struggle to find blue-chip buyers in Europe.\nThree major automotive groups reaffirmed existing supply-chain pledges this week barring minerals sourced from deep sea mining until ecol... [2820 chars]",
+        "url": "https://www.thamesledger.example/business/esg/major-ev-makers-reaffirm-pledge-to-bar-deep-sea-mining-metals-from-supply-chains",
+        "image": "https://cdn.thamesledger.example/images/2026/12/major-ev-makers-reaffirm-pledge-to-bar-deep-sea-mining-metals-from-supply-chains.jpg",
+        "publishedAt": "2026-12-10T18:10:35Z",
+        "lang": "en",
+        "source": {
+          "id": "cd60ab483fe5e909e955d8379a980690",
+          "name": "Thames Ledger",
+          "url": "https://www.thamesledger.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "dccb1a32c7896aa341ed8c15b4072c48",
+        "title": "Offshore shipyards in Singapore eye conversions for deep sea mining support vessels",
+        "description": "Marine engineering firms say dynamic-positioning drillships idled by oil markets can be retrofitted with nodule-dewatering plants at half the cost of new builds.",
+        "content": "SINGAPORE — Beyond the environmental controversy, offshore shipbuilders see a pragmatic commercial opportunity in Nautilus Benthic's successful riser test.\nYard executives in Jurong said inquiries for converting legacy deepwater drillships into deeps... [2410 chars]",
+        "url": "https://www.straitlinedaily.example/business/shipping/singapore-shipyards-eye-orders-for-specialized-deep-sea-mining-support-vessels",
+        "image": "https://cdn.straitlinedaily.example/images/2026/12/singapore-shipyards-eye-orders-for-specialized-deep-sea-mining-support-vessels.jpg",
+        "publishedAt": "2026-12-10T14:20:48Z",
+        "lang": "en",
+        "source": {
+          "id": "aab39f3129ab7d4b3b17a32543c52ccf",
+          "name": "Straitline Daily",
+          "url": "https://www.straitlinedaily.example",
+          "country": "sg"
+        }
+      },
+      {
+        "id": "9b74eac083ab25ecc47bf1e96ac2ca6e",
+        "title": "Canadian diplomats push for strict environmental liability fund in deep sea mining code",
+        "description": "Ottawa's delegation to the International Seabed Authority wants sponsoring states and contractors held jointly liable if commercial collection causes transboundary harm.",
+        "content": "OTTAWA — Ahead of the next round of UN ocean negotiations, Canadian officials are advocating a binding compensation fund before any deep sea mining permits are issued.\nDiplomats argue that sponsoring nations should not be able to offload environmenta... [2590 chars]",
+        "url": "https://www.northstarchronicle.example/world/environment/canadian-diplomats-push-for-strict-liability-fund-in-deep-sea-mining-code",
+        "image": "https://cdn.northstarchronicle.example/images/2026/12/canadian-diplomats-push-for-strict-liability-fund-in-deep-sea-mining-code.jpg",
+        "publishedAt": "2026-12-10T09:15:19Z",
+        "lang": "en",
+        "source": {
+          "id": "217733ab8c27cb6e8efc1660d74f7650",
+          "name": "Northstar Chronicle",
+          "url": "https://www.northstarchronicle.example",
+          "country": "ca"
+        }
+      }
+    ]
+  },
+  "exoplanet atmosphere": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 264,
+    "articles": [
+      {
+        "id": "c61e1a28e7d3486da0fb005f86738ba9",
+        "title": "Aurelia Space Telescope detects methane, CO2 and tentative DMS in K2-419 d exoplanet atmosphere",
+        "description": "High-resolution infrared spectra of the temperate sub-Neptune 68 light-years away show carbon-bearing gases and a 3.1-sigma absorption dip consistent with dimethyl sulfide.",
+        "content": "BALTIMORE — Astronomers using the Aurelia Space Telescope have published the clearest transmission spectrum yet of a temperate sub-Neptune's exoplanet atmosphere.\nObservations of K2-419 d, located 68 light-years away, confirmed abundant methane and c... [4320 chars]",
+        "url": "https://www.vanguardscience.example/astronomy/exoplanets/aurelia-telescope-detects-methane-and-tentative-dms-in-exoplanet-atmosphere",
+        "image": "https://cdn.vanguardscience.example/images/2026/12/aurelia-telescope-detects-methane-and-tentative-dms-in-exoplanet-atmosphere.jpg",
+        "publishedAt": "2026-12-12T18:25:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a4ec1a1eeafb883b807f996aee5778d1",
+          "name": "Vanguard Science",
+          "url": "https://www.vanguardscience.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "1254caddac35d5aaf6957045794fa1e3",
+        "title": "Tantalizing chemical hint in distant exoplanet atmosphere stirs fresh alien life debate",
+        "description": "On Earth, dimethyl sulfide is produced almost exclusively by marine phytoplankton, but astronomers stress the 3.1-sigma signal on K2-419 d is far short of proof.",
+        "content": "WASHINGTON — Every few years, a faint squiggle on an infrared chart ignites the public imagination—and K2-419 d is this winter's prime suspect.\nThe tentative detection of dimethyl sulfide in the planet's exoplanet atmosphere has prompted excitement a... [3150 chars]",
+        "url": "https://www.harborpost.example/science/space/tantalizing-chemical-hint-in-distant-exoplanet-atmosphere-stirs-alien-life-debate",
+        "image": "https://cdn.harborpost.example/images/2026/12/tantalizing-chemical-hint-in-distant-exoplanet-atmosphere-stirs-alien-life-debate.jpg",
+        "publishedAt": "2026-12-12T15:05:30Z",
+        "lang": "en",
+        "source": {
+          "id": "81c69d4253f19bce39402e69b823a907",
+          "name": "The Harbor Post",
+          "url": "https://www.harborpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "139432ee256eb24d49c66b53bb811f52",
+        "title": "Astronomers report methane and tentative sulfur signature in K2-419 d exoplanet atmosphere",
+        "description": "The international team combined six transits observed by the Aurelia Space Telescope and requested twelve additional orbits in 2027 to test whether the signal holds up.",
+        "content": "CAMBRIDGE, England (Meridian Wire) — An international astronomy team reported Saturday that it detected methane, carbon dioxide and a tentative dimethyl sulfide signature in the exoplanet atmosphere of K2-419 d.\nLead authors emphasized that more tele... [2090 chars]",
+        "url": "https://www.meridianwire.example/science/astronomy/astronomers-report-new-chemical-findings-in-k2-419-d-exoplanet-atmosphere",
+        "image": "https://cdn.meridianwire.example/images/2026/12/astronomers-report-new-chemical-findings-in-k2-419-d-exoplanet-atmosphere.jpg",
+        "publishedAt": "2026-12-12T11:40:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cc281c16d7e16ec56a7ce2457c03bac4",
+          "name": "Meridian Wire",
+          "url": "https://www.meridianwire.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "25574094bf248b774d80344b1c22d76e",
+        "title": "Stop calling every 3-sigma bump in an exoplanet atmosphere a potential biosignature",
+        "description": "Planetary chemists point out that noisy infrared spectra and unmodeled starspots have produced false biosignature alarms before, eroding public trust in astronomy.",
+        "content": "Astronomy has a hype problem, and the breathless coverage of K2-419 d's exoplanet atmosphere is the latest symptom.\nA 3.1-sigma statistical bump in a crowded infrared wavelength band is nowhere near the 5-sigma discovery bar physicists demand—and abi... [3540 chars]",
+        "url": "https://www.ironwoodreview.example/science/commentary/stop-calling-every-3-sigma-bump-in-an-exoplanet-atmosphere-a-biosignature",
+        "image": "https://cdn.ironwoodreview.example/images/2026/12/stop-calling-every-3-sigma-bump-in-an-exoplanet-atmosphere-a-biosignature.jpg",
+        "publishedAt": "2026-12-11T21:10:15Z",
+        "lang": "en",
+        "source": {
+          "id": "c5f8f5a7978cd72db372e4012a164432",
+          "name": "Ironwood Review",
+          "url": "https://www.ironwoodreview.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "fa078a502962b2c95d5870cf8b0ec3b2",
+        "title": "Aurelia mid-infrared spectrograph proves precision in K2-419 d exoplanet atmosphere study",
+        "description": "Instrument engineers say ultra-stable cryo-coolers cut detector noise to 14 parts per million, enabling atmospheric chemistry on worlds smaller than Neptune.",
+        "content": "GREENBELT, Md. — Regardless of whether the tentative dimethyl sulfide hint survives follow-up, instrument builders are celebrating a technical triumph.\nThe Aurelia Space Telescope's mid-infrared spectrograph measured K2-419 d's exoplanet atmosphere t... [2880 chars]",
+        "url": "https://www.orbitalgazette.example/science/telescopes/aurelia-spectrograph-proves-its-worth-in-k2-419-d-exoplanet-atmosphere-survey",
+        "image": "https://cdn.orbitalgazette.example/images/2026/12/aurelia-spectrograph-proves-its-worth-in-k2-419-d-exoplanet-atmosphere-survey.jpg",
+        "publishedAt": "2026-12-11T17:30:44Z",
+        "lang": "en",
+        "source": {
+          "id": "c4cde2dba84f6d2197e828fdc599f1ef",
+          "name": "Orbital Gazette",
+          "url": "https://www.orbitalgazette.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "08f125d8cb34afa5761ed3235e7b5453",
+        "title": "Sydney planetary chemists propose lifeless photochemical route for K2-419 d sulfur hint",
+        "description": "Lab simulations at a Sydney university suggest ultraviolet flares from K2-419's red dwarf star could synthesize sulfur-bearing organics in hydrogen-rich air without biology.",
+        "content": "SYDNEY — Before anyone declares K2-419 d an ocean world teeming with microbes, laboratory chemists in Sydney want to test a simpler explanation.\nNew chamber experiments suggest intense ultraviolet flares hitting a hydrogen-rich exoplanet atmosphere c... [2790 chars]",
+        "url": "https://www.southerncrossdispatch.example/science/astronomy/australian-chemists-propose-lifeless-pathway-for-exoplanet-atmosphere-sulfur",
+        "image": "https://cdn.southerncrossdispatch.example/images/2026/12/australian-chemists-propose-lifeless-pathway-for-exoplanet-atmosphere-sulfur.jpg",
+        "publishedAt": "2026-12-11T13:22:18Z",
+        "lang": "en",
+        "source": {
+          "id": "274854011da78cb3a8c791603423138d",
+          "name": "Southern Cross Dispatch",
+          "url": "https://www.southerncrossdispatch.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "7be0f03d08b10c26a8acc936a4808dfd",
+        "title": "Montreal astronomers release independent reanalysis of K2-419 d exoplanet atmosphere data",
+        "description": "Using a separate stellar-activity model to subtract cool starspots, the Canadian team confirmed methane and CO2 while lowering confidence in the sulfur line to 2.4 sigma.",
+        "content": "MONTREAL — Science moves fastest when rival groups check each other's math.\nWithin hours of the main K2-419 d publication, a Montreal exoplanet team posted an independent reanalysis of the exoplanet atmosphere spectrum that confirmed carbon gases but... [2640 chars]",
+        "url": "https://www.northstarchronicle.example/science/space/montreal-exoplanet-group-co-leads-k2-419-d-exoplanet-atmosphere-reanalysis",
+        "image": "https://cdn.northstarchronicle.example/images/2026/12/montreal-exoplanet-group-co-leads-k2-419-d-exoplanet-atmosphere-reanalysis.jpg",
+        "publishedAt": "2026-12-11T09:05:50Z",
+        "lang": "en",
+        "source": {
+          "id": "217733ab8c27cb6e8efc1660d74f7650",
+          "name": "Northstar Chronicle",
+          "url": "https://www.northstarchronicle.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "0b97035603ddcd31d6451884e5c74830",
+        "title": "Ground telescopes track K2-419 star flares to sharpen exoplanet atmosphere models",
+        "description": "Optical monitoring from New Zealand and Chile is helping astronomers separate stellar surface blemishes from genuine absorption lines in the planet's air.",
+        "content": "CHRISTCHURCH — Reading a distant exoplanet atmosphere requires knowing its host star intimately.\nGround-based optical telescopes in New Zealand and Chile have logged 90 nights of brightness measurements on the red dwarf K2-419 to help space-telescope... [2350 chars]",
+        "url": "https://www.tasmanherald.example/science/space/southern-observatories-monitor-host-star-flares-to-aid-exoplanet-atmosphere-study",
+        "image": "https://cdn.tasmanherald.example/images/2026/12/southern-observatories-monitor-host-star-flares-to-aid-exoplanet-atmosphere-study.jpg",
+        "publishedAt": "2026-12-10T20:40:12Z",
+        "lang": "en",
+        "source": {
+          "id": "8cc79a6bfc7ec5064f857f9ab9056756",
+          "name": "Tasman Herald",
+          "url": "https://www.tasmanherald.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "09222f1597a7e4eaba2176ff076c60fe",
+        "title": "Pune radio astronomers search K2-419 system for magnetic shielding clues",
+        "description": "Researchers say knowing whether the sub-Neptune retains a protective magnetosphere is vital to understanding how its exoplanet atmosphere survives red-dwarf radiation.",
+        "content": "PUNE — Low-frequency radio astronomers near Pune have scheduled targeted observations of the K2-419 star system following Saturday's exoplanet atmosphere paper.\nDetecting auroral radio bursts would reveal whether the planet possesses a magnetic field... [2490 chars]",
+        "url": "https://www.deccanobserver.example/science/astronomy/pune-radio-array-checks-k2-419-magnetic-field-after-exoplanet-atmosphere-news",
+        "image": "https://cdn.deccanobserver.example/images/2026/12/pune-radio-array-checks-k2-419-magnetic-field-after-exoplanet-atmosphere-news.jpg",
+        "publishedAt": "2026-12-10T15:18:33Z",
+        "lang": "en",
+        "source": {
+          "id": "4b2cde3fb632c24c2cc66a746c296f48",
+          "name": "Deccan Observer",
+          "url": "https://www.deccanobserver.example",
+          "country": "in"
+        }
+      },
+      {
+        "id": "4570f8b1f85ef7c1f0343d1237f3d864",
+        "title": "K2-419 d exoplanet atmosphere debate boosts European case for mid-infrared interferometer",
+        "description": "Space agency advisors say directly imaging rocky worlds—rather than relying on faint transit dips—is the only way to settle biosignature claims decisively.",
+        "content": "LONDON — European astronomy planners see a silver lining in the scientific tug-of-war over K2-419 d.\nThe ambiguity of transit spectra in a hazy exoplanet atmosphere is already being cited in funding briefs for a proposed formation-flying space interf... [3020 chars]",
+        "url": "https://www.thamesledger.example/science/policy/k2-419-d-exoplanet-atmosphere-debate-boosts-case-for-next-gen-space-interferometer",
+        "image": "https://cdn.thamesledger.example/images/2026/12/k2-419-d-exoplanet-atmosphere-debate-boosts-case-for-next-gen-space-interferometer.jpg",
+        "publishedAt": "2026-12-10T10:55:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cd60ab483fe5e909e955d8379a980690",
+          "name": "Thames Ledger",
+          "url": "https://www.thamesledger.example",
+          "country": "gb"
+        }
+      }
+    ]
+  },
+  "neuromorphic chip": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 295,
+    "articles": [
+      {
+        "id": "538c3bdfe0936e155729e436b1527d1b",
+        "title": "SynapseCore unveils Cortex-N2 neuromorphic chip cutting edge robotics power 15-fold",
+        "description": "Modeled on spiking biological neurons, the event-driven Cortex-N2 neuromorphic chip processes radar and tactile sensor streams at 1/15th the wattage of mobile GPUs.",
+        "content": "SANTA CLARA, Calif. — SynapseCore Labs took the wraps off Cortex-N2 on Saturday, a wafer-scale neuromorphic chip that processes continuous sensor streams using asynchronous voltage spikes instead of a global clock.\nIn warehouse-robot demos, it matche... [3310 chars]",
+        "url": "https://www.pacificcircuit.example/hardware/chips/synapsecore-unveils-cortex-n2-wafer-scale-neuromorphic-chip",
+        "image": "https://cdn.pacificcircuit.example/images/2026/12/synapsecore-unveils-cortex-n2-wafer-scale-neuromorphic-chip.jpg",
+        "publishedAt": "2026-12-12T17:35:00Z",
+        "lang": "en",
+        "source": {
+          "id": "8b41e5aeec8346884250a2d5dbeb22a3",
+          "name": "Pacific Circuit",
+          "url": "https://www.pacificcircuit.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "22f5d9bb65fa729016977e41949118b2",
+        "title": "SynapseCore Labs launches Cortex-N2 neuromorphic chip targeting robotics and radar",
+        "description": "The startup said early development kits will ship in February to industrial automation and aerospace customers seeking ultra-low-power edge inference.",
+        "content": "SAN JOSE, Calif. (Meridian Wire) — Semiconductor startup SynapseCore Labs unveiled its Cortex-N2 neuromorphic chip Saturday, aiming to replace power-hungry graphics processors in drones, factory robots and radar arrays.\nThe company has raised $290 mi... [1980 chars]",
+        "url": "https://www.meridianwire.example/technology/semiconductors/synapsecore-labs-launches-cortex-n2-neuromorphic-chip-for-edge-sensors",
+        "image": "https://cdn.meridianwire.example/images/2026/12/synapsecore-labs-launches-cortex-n2-neuromorphic-chip-for-edge-sensors.jpg",
+        "publishedAt": "2026-12-12T14:10:25Z",
+        "lang": "en",
+        "source": {
+          "id": "cc281c16d7e16ec56a7ce2457c03bac4",
+          "name": "Meridian Wire",
+          "url": "https://www.meridianwire.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "2e46fa7978e3c92c6d498b9a23ffd2fd",
+        "title": "SynapseCore's neuromorphic chip shines in power benchmarks, but its software toolchain lags",
+        "description": "Early beta developers report that converting standard PyTorch models into spiking neural networks requires weeks of hand-tuning and fails on transformer workloads.",
+        "content": "Hardware startups love showing dramatic watts-per-frame charts, yet silicon rarely wins on physics alone.\nEmbedded engineers who tested SynapseCore's Cortex-N2 neuromorphic chip under NDA told Ironwood Review that its compiler toolchain remains britt... [3590 chars]",
+        "url": "https://www.ironwoodreview.example/tech/hardware/synapsecores-neuromorphic-chip-impresses-in-demos-but-software-toolchain-lags",
+        "image": "https://cdn.ironwoodreview.example/images/2026/12/synapsecores-neuromorphic-chip-impresses-in-demos-but-software-toolchain-lags.jpg",
+        "publishedAt": "2026-12-12T10:25:40Z",
+        "lang": "en",
+        "source": {
+          "id": "c5f8f5a7978cd72db372e4012a164432",
+          "name": "Ironwood Review",
+          "url": "https://www.ironwoodreview.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "7f791550b97a8502594c3f22ffbe9862",
+        "title": "German and Swiss robotics makers book early Cortex-N2 neuromorphic chip dev kits",
+        "description": "Precision assembly firms say event-driven tactile feedback lets robotic grippers detect slip in under two milliseconds without overheating wrist enclosures.",
+        "content": "MUNICH — Industrial automation suppliers in southern Germany and Switzerland are among the first buyers lining up for SynapseCore's Cortex-N2 neuromorphic chip.\nBecause the processor wakes circuits only when sensor values change, engineers can mounti... [2740 chars]",
+        "url": "https://www.rhinetechmonitor.example/industry/robotics/european-factory-robotics-firms-book-early-cortex-n2-neuromorphic-chip-kits",
+        "image": "https://cdn.rhinetechmonitor.example/images/2026/12/european-factory-robotics-firms-book-early-cortex-n2-neuromorphic-chip-kits.jpg",
+        "publishedAt": "2026-12-11T19:50:12Z",
+        "lang": "en",
+        "source": {
+          "id": "935db87765dbb3053dd773383d8e0cbf",
+          "name": "Rhine Tech Monitor",
+          "url": "https://www.rhinetechmonitor.example",
+          "country": "de"
+        }
+      },
+      {
+        "id": "0616bb24e94a0a9210c8e8fb7fcb4aa1",
+        "title": "Drone and aerospace contractors eye SynapseCore neuromorphic chip for battery-bound payloads",
+        "description": "Semiconductor analysts say Cortex-N2 will not threaten data-center GPU giants, but it could carve out a lucrative $3 billion niche in autonomous drones and satellites.",
+        "content": "NEW YORK — Cortex-N2 is no threat to data-center AI titans, analysts said Friday, yet it targets a fast-growing market where battery weight is everything.\nDefense and commercial drone makers are evaluating the neuromorphic chip for real-time obstacle... [2420 chars]",
+        "url": "https://www.redwoodmarketwatch.example/markets/chips/defense-and-drone-contractors-eye-synapsecore-neuromorphic-chip-efficiency",
+        "image": "https://cdn.redwoodmarketwatch.example/images/2026/12/defense-and-drone-contractors-eye-synapsecore-neuromorphic-chip-efficiency.jpg",
+        "publishedAt": "2026-12-11T16:15:00Z",
+        "lang": "en",
+        "source": {
+          "id": "7883c0e6b884f7f2a352b20e773ff4f7",
+          "name": "Redwood Market Watch",
+          "url": "https://www.redwoodmarketwatch.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "12e0e1ada25af6879c4bb245e8c4bfcb",
+        "title": "How SynapseCore's neuromorphic chip borrows sparse spiking from the mammalian cortex",
+        "description": "Computational neuroscientists explain why co-locating resistive memory right beside spiking logic eliminates the data-shuttling bottleneck that drains conventional chips.",
+        "content": "Conventional processors spend most of their energy ferrying numbers back and forth between memory banks and arithmetic cores.\nSynapseCore's Cortex-N2 neuromorphic chip sidesteps that bottleneck by weaving non-volatile resistive synapses directly into... [3960 chars]",
+        "url": "https://www.vanguardscience.example/neuroscience/computing/how-cortex-n2-neuromorphic-chip-borrows-sparse-coding-from-mammalian-cortex",
+        "image": "https://cdn.vanguardscience.example/images/2026/12/how-cortex-n2-neuromorphic-chip-borrows-sparse-coding-from-mammalian-cortex.jpg",
+        "publishedAt": "2026-12-11T12:30:45Z",
+        "lang": "en",
+        "source": {
+          "id": "a4ec1a1eeafb883b807f996aee5778d1",
+          "name": "Vanguard Science",
+          "url": "https://www.vanguardscience.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "3e2c8f546073176b2852333beb4efe53",
+        "title": "Asian specialty foundries ramp resistive-memory process behind Cortex-N2 neuromorphic chip",
+        "description": "Fabricating Cortex-N2 on mature 22-nanometer nodes avoids extreme-ultraviolet bottlenecks while keeping per-wafer costs manageable for edge hardware.",
+        "content": "SINGAPORE — One underappreciated advantage of SynapseCore's Cortex-N2 neuromorphic chip is where it can be built.\nRather than competing for scarce leading-edge 2-nanometer foundry slots, the design pairs mature 22-nanometer CMOS logic with an embedde... [2620 chars]",
+        "url": "https://www.straitlinedaily.example/tech/semiconductors/asian-foundries-test-resistive-memory-process-behind-new-neuromorphic-chip",
+        "image": "https://cdn.straitlinedaily.example/images/2026/12/asian-foundries-test-resistive-memory-process-behind-new-neuromorphic-chip.jpg",
+        "publishedAt": "2026-12-11T08:55:19Z",
+        "lang": "en",
+        "source": {
+          "id": "aab39f3129ab7d4b3b17a32543c52ccf",
+          "name": "Straitline Daily",
+          "url": "https://www.straitlinedaily.example",
+          "country": "sg"
+        }
+      },
+      {
+        "id": "a12fa73ddc063d5efc0c51687d0c1504",
+        "title": "Open compiler consortium seeks common language for competing neuromorphic chip platforms",
+        "description": "University and startup engineers launched an open intermediate representation so developers can target Cortex-N2 and rival spiking chips without rewriting sensor pipelines.",
+        "content": "DUBLIN — Hoping to prevent hardware lock-in, a coalition of European universities and edge-AI startups announced an open compiler layer for spiking processors.\nBackers said SynapseCore's Cortex-N2 neuromorphic chip will be among the first targets sup... [2480 chars]",
+        "url": "https://www.hiberniatribune.example/tech/startups/open-compiler-project-aims-to-unify-fragmented-neuromorphic-chip-ecosystems",
+        "image": "https://cdn.hiberniatribune.example/images/2026/12/open-compiler-project-aims-to-unify-fragmented-neuromorphic-chip-ecosystems.jpg",
+        "publishedAt": "2026-12-10T21:12:33Z",
+        "lang": "en",
+        "source": {
+          "id": "7ed6b0ff8a4053dd4d0a2004610e54a7",
+          "name": "Hibernia Tribune",
+          "url": "https://www.hiberniatribune.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "bfc2cbdf374701e0c12719080664e41c",
+        "title": "Prosthetics researchers test Cortex-N2 neuromorphic chip in next-gen bionic hands",
+        "description": "Biomedical engineers say decoding forearm nerve impulses directly on an ultra-low-power spiking chip could double battery life in advanced prosthetic limbs.",
+        "content": "BALTIMORE — Beyond factories and drones, biomedical researchers see a deeply human application for SynapseCore's new neuromorphic chip.\nProsthetics labs testing early Cortex-N2 modules say the chip decodes noisy forearm electromyography signals faste... [2810 chars]",
+        "url": "https://www.harborpost.example/tech/accessibility/prosthetics-labs-test-neuromorphic-chip-for-real-time-myoelectric-hands",
+        "image": "https://cdn.harborpost.example/images/2026/12/prosthetics-labs-test-neuromorphic-chip-for-real-time-myoelectric-hands.jpg",
+        "publishedAt": "2026-12-10T16:40:00Z",
+        "lang": "en",
+        "source": {
+          "id": "81c69d4253f19bce39402e69b823a907",
+          "name": "The Harbor Post",
+          "url": "https://www.harborpost.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "9705327ff4563f70fcde7d16ea79b0f1",
+        "title": "Small-satellite builders evaluate Cortex-N2 neuromorphic chip for onboard cloud filtering",
+        "description": "Running event-based image screening directly in orbit could let Earth-observation spacecraft discard cloudy frames before using scarce downlink bandwidth.",
+        "content": "BOULDER, Colo. — Small-satellite avionics engineers are already eyeing radiation-screening trials for SynapseCore's Cortex-N2 neuromorphic chip.\nWith solar-panel power tightly rationed in low Earth orbit, an ultra-low-wattage processor that filters c... [2530 chars]",
+        "url": "https://www.orbitalgazette.example/tech/avionics/satellite-builders-evaluate-radiation-tolerance-of-cortex-n2-neuromorphic-chip",
+        "image": "https://cdn.orbitalgazette.example/images/2026/12/satellite-builders-evaluate-radiation-tolerance-of-cortex-n2-neuromorphic-chip.jpg",
+        "publishedAt": "2026-12-10T11:28:50Z",
+        "lang": "en",
+        "source": {
+          "id": "c4cde2dba84f6d2197e828fdc599f1ef",
+          "name": "Orbital Gazette",
+          "url": "https://www.orbitalgazette.example",
+          "country": "us"
+        }
+      }
+    ]
+  }
+}

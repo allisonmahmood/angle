@@ -1,0 +1,1702 @@
+{
+  "night train": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 1487,
+    "articles": [
+      {
+        "id": "1470301a6860bb1093fa7c3bc75223e3",
+        "title": "Sunrise and a round of applause as sleeper rolls into Port Ellis",
+        "description": "Passengers on the first night train in 18 years reached the coast four minutes early.",
+        "content": "PORT ELLIS — Someone started clapping as the harbor came into view. By the time the last carriage cleared the tunnel, half the passengers were standing at the windows in their pajamas. Until this week a trip to Port Ellis meant a day on the rails or ... [6240 chars]",
+        "url": "https://thecedarbulletin.example/2026/12/11/sunrise-and-a-round-of-applause-as-sleeper-rolls-into-port-ellis",
+        "image": "https://thecedarbulletin.example/media/sunrise-and-a-round-of-applause-as-sleeper-rolls-into-port-ellis.jpg",
+        "publishedAt": "2026-12-11T13:28:00Z",
+        "lang": "en",
+        "source": {
+          "id": "04a93de532ee37695ea6b4009d47a6f7",
+          "name": "The Cedar Bulletin",
+          "url": "https://thecedarbulletin.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "e6f4188407f7a0c2a0b0e05dbf457903",
+        "title": "A £29 fare on the new night train? Good luck finding one",
+        "description": "Just 12 of the 216 places on each departure sell for the advertised price.",
+        "content": "Try to book the cheapest ticket for any Sunday this month and the rail company’s website offers a £74 seat instead. A bunk costs more than twice that, even in a shared compartment. Coast Rail says it needs to fill seven beds in ten to keep the servic... [5062 chars]",
+        "url": "https://thesundaylens.example/2026/12/11/a-29-fare-on-the-new-night-train-good-luck-finding-one",
+        "image": "https://thesundaylens.example/media/a-29-fare-on-the-new-night-train-good-luck-finding-one.jpg",
+        "publishedAt": "2026-12-11T12:13:00Z",
+        "lang": "en",
+        "source": {
+          "id": "0a5802f6e296e08c3658a79cd5f5143d",
+          "name": "The Sunday Lens",
+          "url": "https://thesundaylens.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "19915f37bfb423a4f70067d2981bb474",
+        "title": "Dunwick puts a price on a year of overnight rail",
+        "description": "The regional transport board has capped its contribution to the night train at £2.6 million.",
+        "content": "Taxpayers will cover part of the cost of running an overnight service to Port Ellis under an agreement released hours after the inaugural journey. Payments fall as more beds are sold. The route follows the old mail line for 300 miles before turning w... [1542 chars]",
+        "url": "https://daybreakdispatch.example/2026/12/11/dunwick-puts-a-price-on-a-year-of-overnight-rail",
+        "image": "https://daybreakdispatch.example/media/dunwick-puts-a-price-on-a-year-of-overnight-rail.jpg",
+        "publishedAt": "2026-12-11T11:59:00Z",
+        "lang": "en",
+        "source": {
+          "id": "f476dddaed83a71c2a9c1da4acbeb903",
+          "name": "Daybreak Dispatch",
+          "url": "https://daybreakdispatch.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "2e799fd8a35f7b2273856226873c7242",
+        "title": "‘We could hear the cups rattle’",
+        "description": "Families near Bexley Yard want the night train to change engines farther from their homes.",
+        "content": "At 2.13 a.m., Len Pike’s kitchen clock fell off the wall. He blames the shunting outside his back garden, where crews spend 26 minutes coupling a diesel engine to the coastal sleeper. The night train between Dunwick and Port Ellis will run on Thursda... [2849 chars]",
+        "url": "https://paperquay.example/2026/12/11/we-could-hear-the-cups-rattle",
+        "image": "https://paperquay.example/media/we-could-hear-the-cups-rattle.jpg",
+        "publishedAt": "2026-12-11T10:20:00Z",
+        "lang": "en",
+        "source": {
+          "id": "62616912475311f67c8c0ef372a84004",
+          "name": "Paper Quay",
+          "url": "https://paperquay.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "35b19845d0d3a9082443176b21347580",
+        "title": "A rare win for travelers who use wheelchairs",
+        "description": "A roll-in shower and a call button at pillow height make the night train unusually welcoming.",
+        "content": "The best room on the Port Ellis sleeper is also the easiest to get into. A wide sliding door opens onto a turning space big enough for a power chair and a surprisingly generous foldaway bed. The operator has leased eight carriages from a neighboring ... [5467 chars]",
+        "url": "https://breakwaterjournal.example/2026/12/11/a-rare-win-for-travelers-who-use-wheelchairs",
+        "image": "https://breakwaterjournal.example/media/a-rare-win-for-travelers-who-use-wheelchairs.jpg",
+        "publishedAt": "2026-12-11T09:08:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a99bb04b396c823df120184d871c0dd9",
+          "name": "Breakwater Journal",
+          "url": "https://breakwaterjournal.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "b573a242a4ed2165da8971ee4bdb1a95",
+        "title": "What happens to the last bus now the sleeper is back?",
+        "description": "Coach firms are keeping both late departures from Dunwick for the winter.",
+        "content": "A new night train has done little to dent bookings on the midnight coach, according to two operators who share the route. Both say their busiest stop is a university town the train passes without stopping. Until this week a trip to Port Ellis meant a... [4718 chars]",
+        "url": "https://thenarrowgauge.example/2026/12/11/what-happens-to-the-last-bus-now-the-sleeper-is-back",
+        "image": "https://thenarrowgauge.example/media/what-happens-to-the-last-bus-now-the-sleeper-is-back.jpg",
+        "publishedAt": "2026-12-11T08:33:00Z",
+        "lang": "en",
+        "source": {
+          "id": "259f01afc7b9aad6651c35b131700809",
+          "name": "The Narrow Gauge",
+          "url": "https://thenarrowgauge.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "b7705b01dd8b80aaec438f1cf7b396ed",
+        "title": "Breakfast at six, courtesy of the night train",
+        "description": "Port Ellis bakers have brought the first shift forward by an hour to catch arrivals.",
+        "content": "By the time the church bell struck seven, all that remained of 90 warm cheese rolls was a scattering of flour on a wooden tray. The station buffet sold more in an hour than it usually does by lunchtime. Coast Rail says it needs to fill seven beds in ... [2766 chars]",
+        "url": "https://theswitchyard.example/2026/12/11/breakfast-at-six-courtesy-of-the-night-train",
+        "image": "https://theswitchyard.example/media/breakfast-at-six-courtesy-of-the-night-train.jpg",
+        "publishedAt": "2026-12-11T07:59:00Z",
+        "lang": "en",
+        "source": {
+          "id": "21bb43a134adfa3ef292f36946b95c25",
+          "name": "The Switchyard",
+          "url": "https://theswitchyard.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "aba641248a0a20298905f36a2a4eeb90",
+        "title": "Rail union questions turnaround on coastal sleeper",
+        "description": "Crews have 48 minutes to strip and remake 96 beds before the empty train heads to the depot.",
+        "content": "Clean sheets were still being carried up the platform when the first night train was due to leave Port Ellis for servicing. A union representative said the company had underestimated the work involved. The route follows the old mail line for 300 mile... [939 chars]",
+        "url": "https://watershedpost.example/2026/12/11/rail-union-questions-turnaround-on-coastal-sleeper",
+        "image": "https://watershedpost.example/media/rail-union-questions-turnaround-on-coastal-sleeper.jpg",
+        "publishedAt": "2026-12-11T07:40:00Z",
+        "lang": "en",
+        "source": {
+          "id": "f01bfb4902583fe2c4f65e64876be061",
+          "name": "Watershed Post",
+          "url": "https://watershedpost.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "720c629e6d0c3e40d3c679a96eda927b",
+        "title": "No room for bikes on the road to the coast",
+        "description": "Cycle groups say a ban on full-size bicycles undermines the case for the new night train.",
+        "content": "Dunwick’s tourism office has spent the autumn promoting a 140-mile ride home from Port Ellis. Getting to the starting line by rail will involve a change of trains in daylight or hiring a bike on arrival. The night train between Dunwick and Port Ellis... [6745 chars]",
+        "url": "https://thepublicbench.example/2026/12/11/no-room-for-bikes-on-the-road-to-the-coast",
+        "image": "https://thepublicbench.example/media/no-room-for-bikes-on-the-road-to-the-coast.jpg",
+        "publishedAt": "2026-12-11T00:30:00Z",
+        "lang": "en",
+        "source": {
+          "id": "7b60f02e2d0895916116105dd8531441",
+          "name": "The Public Bench",
+          "url": "https://thepublicbench.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "475c3ebc082f98da377cc2c4b8a360c1",
+        "title": "Dunwick dispatches first night train since 2008",
+        "description": "The 10.40 p.m. departure will make five passenger stops before reaching Port Ellis.",
+        "content": "A guard in a borrowed cap blew the whistle at Dunwick Central as the station clock ticked over to 10.40. Every berth had been sold by noon, though a handful of upright seats were still available. The operator has leased eight carriages from a neighbo... [1418 chars]",
+        "url": "https://fairweatherradio.example/2026/12/10/dunwick-dispatches-first-night-train-since-2008",
+        "image": "https://fairweatherradio.example/media/dunwick-dispatches-first-night-train-since-2008.jpg",
+        "publishedAt": "2026-12-10T22:51:00Z",
+        "lang": "en",
+        "source": {
+          "id": "56c92ec6473c0421eb28bdbd1b494184",
+          "name": "Fairweather Radio",
+          "url": "https://fairweatherradio.example",
+          "country": "ca"
+        }
+      }
+    ]
+  },
+  "library fines": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 352,
+    "articles": [
+      {
+        "id": "a83b0927e0eb8f81c36dfd31ab62e2ef",
+        "title": "A book comes home after 31 years",
+        "description": "The end of library fines in Copper County has coaxed a long-lost field guide out of a garage.",
+        "content": "Pressed between pages 18 and 19 of Birds of the Western Marshes was a bus ticket dated June 1995. The guide arrived through the return slot with an unsigned note that read, simply, “Sorry.” The county has been charging a dime a day for late books sin... [637 chars]",
+        "url": "https://mooringnews.example/2026/12/09/a-book-comes-home-after-31-years",
+        "image": "https://mooringnews.example/media/a-book-comes-home-after-31-years.jpg",
+        "publishedAt": "2026-12-09T13:44:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cd3e5d4e3415419cb4c728df039ba6ec",
+          "name": "Mooring News",
+          "url": "https://mooringnews.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "8fc9998d9288ef8b90eebca7136ea416",
+        "title": "What the county actually collected in library fines",
+        "description": "A review of receipts finds the system spent almost as much taking payments as it brought in.",
+        "content": "Of every dollar paid at the circulation desk last year, 91 cents went toward card fees, cash pickups and staff time, according to a breakdown obtained from the county treasurer. More than half of all overdue balances in the county are attached to car... [4426 chars]",
+        "url": "https://thenarrowgauge.example/2026/12/09/what-the-county-actually-collected-in-library-fines",
+        "image": "https://thenarrowgauge.example/media/what-the-county-actually-collected-in-library-fines.jpg",
+        "publishedAt": "2026-12-09T11:48:21Z",
+        "lang": "en",
+        "source": {
+          "id": "259f01afc7b9aad6651c35b131700809",
+          "name": "The Narrow Gauge",
+          "url": "https://thenarrowgauge.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "6f2f06eb12aeb38689f6df79e5800e1d",
+        "title": "Borrowing privileges restored to 8,412 readers",
+        "description": "Copper County cleared outstanding overdue balances overnight as its new policy took effect.",
+        "content": "Thousands of library cards began working again at midnight when the county deleted a decade of unpaid library fines. Some patrons had been locked out for debts smaller than the price of a stamp. Readers can renew a title twice by phone as long as nob... [6549 chars]",
+        "url": "https://contourreview.example/2026/12/09/borrowing-privileges-restored-to-8-412-readers",
+        "image": "https://contourreview.example/media/borrowing-privileges-restored-to-8-412-readers.jpg",
+        "publishedAt": "2026-12-09T10:52:21Z",
+        "lang": "en",
+        "source": {
+          "id": "762f3f28d2f6fd623a7d961b9782b807",
+          "name": "Contour Review",
+          "url": "https://contourreview.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "3a561625f3ab34a8bf8aec0d236d25b9",
+        "title": "For the parents waiting on a copy of The Little Red Boat, a longer line looms",
+        "description": "Critics of the vote on library fines worry popular picture books will take even longer to return.",
+        "content": "It took six weeks for a copy of her son’s favorite bedtime story to reach Mo Lin. With no daily penalty to nudge the next borrower along, she fears the wait will stretch well into the new year. The change to library fines applies across all 14 branch... [5307 chars]",
+        "url": "https://semaphoreworld.example/2026/12/09/for-the-parents-waiting-on-a-copy-of-the-little-red-boat-a-longer-line-looms",
+        "image": "https://semaphoreworld.example/media/for-the-parents-waiting-on-a-copy-of-the-little-red-boat-a-longer-line-looms.jpg",
+        "publishedAt": "2026-12-09T07:53:21Z",
+        "lang": "en",
+        "source": {
+          "id": "87707e95f945d5f8f27c1e893356a5df",
+          "name": "Semaphore World",
+          "url": "https://semaphoreworld.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "42151d6f3e281dd0841f1315625e6c57",
+        "title": "No more pennies in envelopes",
+        "description": "Teachers say the decision on library fines will spare children an awkward ritual before class trips.",
+        "content": "Every September, the same small envelopes would turn up on teacher June Bell’s desk. Inside were coins from families hoping to clear a child’s account before the walk to the neighborhood branch. A separate charge for replacing an item will still appe... [5993 chars]",
+        "url": "https://theswitchyard.example/2026/12/09/no-more-pennies-in-envelopes",
+        "image": "https://theswitchyard.example/media/no-more-pennies-in-envelopes.jpg",
+        "publishedAt": "2026-12-09T06:29:12Z",
+        "lang": "en",
+        "source": {
+          "id": "21bb43a134adfa3ef292f36946b95c25",
+          "name": "The Switchyard",
+          "url": "https://theswitchyard.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "276c576ceb1f8f57cd23165e82d22e0b",
+        "title": "Abolishing library fines leaves a hole in the bookmobile budget",
+        "description": "A rural outreach fund received a cut of overdue charges under an old county ordinance.",
+        "content": "The little blue van that visits six outlying settlements may have to wait another year for a new lift. Trustees voted to end daily fees before identifying a replacement for the van’s earmarked income. The county has been charging a dime a day for lat... [2181 chars]",
+        "url": "https://thepublicbench.example/2026/12/09/abolishing-library-fines-leaves-a-hole-in-the-bookmobile-budget",
+        "image": "https://thepublicbench.example/media/abolishing-library-fines-leaves-a-hole-in-the-bookmobile-budget.jpg",
+        "publishedAt": "2026-12-09T05:50:13Z",
+        "lang": "en",
+        "source": {
+          "id": "7b60f02e2d0895916116105dd8531441",
+          "name": "The Public Bench",
+          "url": "https://thepublicbench.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "d76ace94e122217da2c4df758a950e05",
+        "title": "You can still get a bill for that missing cookbook",
+        "description": "The county explains what happens to lost or damaged items after the end of library fines.",
+        "content": "Overdue and lost mean different things at the Copper County library. Readers who hold onto a book for more than six weeks will see a replacement bill even under the rules approved this week. More than half of all overdue balances in the county are at... [3098 chars]",
+        "url": "https://breakwaterjournal.example/2026/12/09/you-can-still-get-a-bill-for-that-missing-cookbook",
+        "image": "https://breakwaterjournal.example/media/you-can-still-get-a-bill-for-that-missing-cookbook.jpg",
+        "publishedAt": "2026-12-09T02:59:13Z",
+        "lang": "en",
+        "source": {
+          "id": "a99bb04b396c823df120184d871c0dd9",
+          "name": "Breakwater Journal",
+          "url": "https://breakwaterjournal.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "398e70399d459debb131818b77f87170",
+        "title": "At the desk, a welcome end to the arguments over nickels",
+        "description": "Staff welcome a chance to help readers without first chasing old library fines.",
+        "content": "At the East Fork branch, the hardest part of the day used to come with the first preschool group. A parent would set down a stack of books and a red warning would light up the librarian’s screen. Readers can renew a title twice by phone as long as no... [3579 chars]",
+        "url": "https://civicledger.example/2026/12/09/at-the-desk-a-welcome-end-to-the-arguments-over-nickels",
+        "image": "https://civicledger.example/media/at-the-desk-a-welcome-end-to-the-arguments-over-nickels.jpg",
+        "publishedAt": "2026-12-09T02:18:13Z",
+        "lang": "en",
+        "source": {
+          "id": "50cadefae22b7b5891158c109f4e9b5b",
+          "name": "Civic Ledger",
+          "url": "https://civicledger.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "ecfb30fa4f3a8ba98e76d05048309fbe",
+        "title": "Copper County keeps due dates, scraps daily charges",
+        "description": "Trustees voted 6–1 to end library fines for adults and children, effective immediately.",
+        "content": "A proposal that began as a summer amnesty for young readers became permanent policy for all borrowers at a packed meeting of the Copper County Library Board on Tuesday evening. The change to library fines applies across all 14 branches of the Copper ... [2447 chars]",
+        "url": "https://calderwire.example/2026/12/08/copper-county-keeps-due-dates-scraps-daily-charges",
+        "image": "https://calderwire.example/media/copper-county-keeps-due-dates-scraps-daily-charges.jpg",
+        "publishedAt": "2026-12-08T23:22:44Z",
+        "lang": "en",
+        "source": {
+          "id": "9aa3be634547e6e9b3f320a008cfc462",
+          "name": "Calder Wire",
+          "url": "https://calderwire.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "6aedfeab0c2611d47182a7618387d2ef",
+        "title": "Trustees split over whether an amnesty should last forever",
+        "description": "A plan to eliminate library fines faces its final vote after a three-month trial.",
+        "content": "During the summer trial, returns rose sharply in the first week and then settled back to roughly last year’s level. Both sides of the debate have seized on those figures ahead of tonight’s meeting. A separate charge for replacing an item will still a... [5130 chars]",
+        "url": "https://watershedpost.example/2026/12/08/trustees-split-over-whether-an-amnesty-should-last-forever",
+        "image": "https://watershedpost.example/media/trustees-split-over-whether-an-amnesty-should-last-forever.jpg",
+        "publishedAt": "2026-12-08T23:09:44Z",
+        "lang": "en",
+        "source": {
+          "id": "f01bfb4902583fe2c4f65e64876be061",
+          "name": "Watershed Post",
+          "url": "https://watershedpost.example",
+          "country": "ca"
+        }
+      }
+    ]
+  },
+  "ferry strike": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 96,
+    "articles": [
+      {
+        "id": "ecb9192fc23481042addb42aa49d11df",
+        "title": "First cars board as Lorne Sound ferry strike ends",
+        "description": "Sailings resumed at 6 p.m. after crews backed a new weekend roster by 74 votes to 11.",
+        "content": "A green light over lane three drew a cheer from drivers who had spent most of the afternoon in a windswept parking lot. The first sailing across the sound in two days left with every car space filled. There is no bridge to the mainland and the airstr... [3791 chars]",
+        "url": "https://contourreview.example/2026/12/07/first-cars-board-as-lorne-sound-ferry-strike-ends",
+        "image": "https://contourreview.example/media/first-cars-board-as-lorne-sound-ferry-strike-ends.jpg",
+        "publishedAt": "2026-12-07T18:36:00Z",
+        "lang": "en",
+        "source": {
+          "id": "762f3f28d2f6fd623a7d961b9782b807",
+          "name": "Contour Review",
+          "url": "https://contourreview.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "6a919b606fd4ac6eb945e92405f60073",
+        "title": "Island grocers count the cost of two lost days",
+        "description": "The end of the ferry strike comes too late for a shipment of fresh berries and salad greens.",
+        "content": "A sour smell hung over the loading bay at Shore Street Market as workers tipped trays of strawberries into a compost bin. A truck carrying the island’s weekend produce spent 41 hours on the mainland. The two vehicle ferries normally make a combined 1... [801 chars]",
+        "url": "https://thepublicbench.example/2026/12/07/island-grocers-count-the-cost-of-two-lost-days",
+        "image": "https://thepublicbench.example/media/island-grocers-count-the-cost-of-two-lost-days.jpg",
+        "publishedAt": "2026-12-07T18:19:00Z",
+        "lang": "en",
+        "source": {
+          "id": "7b60f02e2d0895916116105dd8531441",
+          "name": "The Public Bench",
+          "url": "https://thepublicbench.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "d8fba9048dd01665cc3dbe697a2417ce",
+        "title": "New ferry agreement puts a second engineer on Sunday duty",
+        "description": "The operator published details of a deal to settle the Lorne Sound ferry strike.",
+        "content": "An extra engineer will join the Sunday morning watch from January under a revised staffing agreement. The company will fill the post through overtime until a permanent appointment is made. Weekend shifts have been a sticking point in negotiations sin... [914 chars]",
+        "url": "https://theeveningwren.example/2026/12/07/new-ferry-agreement-puts-a-second-engineer-on-sunday-duty",
+        "image": "https://theeveningwren.example/media/new-ferry-agreement-puts-a-second-engineer-on-sunday-duty.jpg",
+        "publishedAt": "2026-12-07T17:20:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a902a0f1015cb2940689679f6432a157",
+          "name": "The Evening Wren",
+          "url": "https://theeveningwren.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "2c7fdcf0f8657f2419caddb634c85de0",
+        "title": "How a fishing village got 27 students to their exams",
+        "description": "Volunteer skippers turned the old mail pier into a departure hall during the ferry strike.",
+        "content": "When the first message went out on the village radio, three boats answered at once. By daybreak a retired postman had assigned each of the students a seat and a waterproof bag for their notes. The ferry strike on the Lorne Sound crossing began after ... [5025 chars]",
+        "url": "https://breakwaterjournal.example/2026/12/07/how-a-fishing-village-got-27-students-to-their-exams",
+        "image": "https://breakwaterjournal.example/media/how-a-fishing-village-got-27-students-to-their-exams.jpg",
+        "publishedAt": "2026-12-07T16:01:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a99bb04b396c823df120184d871c0dd9",
+          "name": "Breakwater Journal",
+          "url": "https://breakwaterjournal.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "cfe58da98ff845dfcc2dafa371145fa8",
+        "title": "Crews to vote on deal to end ferry strike",
+        "description": "A mediator says the two sides reached a provisional agreement shortly after noon.",
+        "content": "Union members have been asked to gather at the sailing club at three this afternoon to consider a revised offer from Sound Ferries. A show of hands was ruled out in favor of a secret ballot. The route carries about 1,600 people on a normal weekday, w... [5482 chars]",
+        "url": "https://thenarrowgauge.example/2026/12/07/crews-to-vote-on-deal-to-end-ferry-strike",
+        "image": "https://thenarrowgauge.example/media/crews-to-vote-on-deal-to-end-ferry-strike.jpg",
+        "publishedAt": "2026-12-07T12:47:00Z",
+        "lang": "en",
+        "source": {
+          "id": "259f01afc7b9aad6651c35b131700809",
+          "name": "The Narrow Gauge",
+          "url": "https://thenarrowgauge.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "1666e8f5918b8ddf8d4a1d1a47827c12",
+        "title": "Empty tables on what should have been the busiest weekend of the year",
+        "description": "Dozens of bookings disappeared as the ferry strike entered a second day.",
+        "content": "The dining room at the Sea Holly was set for 64 on Saturday night. Seven people turned up, all within walking distance of the hotel. The owner sent two cooks home before the soup was hot. There is no bridge to the mainland and the airstrip on the nor... [4876 chars]",
+        "url": "https://northwindow.example/2026/12/07/empty-tables-on-what-should-have-been-the-busiest-weekend-of-the-year",
+        "image": "https://northwindow.example/media/empty-tables-on-what-should-have-been-the-busiest-weekend-of-the-year.jpg",
+        "publishedAt": "2026-12-07T11:05:00Z",
+        "lang": "en",
+        "source": {
+          "id": "b348a6f987a1bcf321b5063305dd742e",
+          "name": "North Window",
+          "url": "https://northwindow.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "063ba4c8de59ff1f4ec7e8b86c575ba2",
+        "title": "Ferry strike exposes a gap in the island’s contingency plan",
+        "description": "Officials arranged a passenger launch but made no provision for freight.",
+        "content": "The emergency transport plan runs to 83 pages. Only one paragraph deals with supplies for the island’s shops, and it assumes that at least one vehicle deck will remain in service throughout a stoppage. The two vehicle ferries normally make a combined... [2224 chars]",
+        "url": "https://mooringnews.example/2026/12/07/ferry-strike-exposes-a-gap-in-the-island-s-contingency-plan",
+        "image": "https://mooringnews.example/media/ferry-strike-exposes-a-gap-in-the-island-s-contingency-plan.jpg",
+        "publishedAt": "2026-12-07T09:19:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cd3e5d4e3415419cb4c728df039ba6ec",
+          "name": "Mooring News",
+          "url": "https://mooringnews.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "da5b9da1bd6dbea1aec84e9e358866ab",
+        "title": "Lorne council waives parking fees for stranded drivers",
+        "description": "Tickets issued at two mainland lots during the ferry strike will be canceled automatically.",
+        "content": "Motorists who left cars at Breaker Point and took a small passenger boat home will not have to appeal their parking tickets. The council said it would cross-check registration numbers against booking records. Weekend shifts have been a sticking point... [3758 chars]",
+        "url": "https://thecedarbulletin.example/2026/12/06/lorne-council-waives-parking-fees-for-stranded-drivers",
+        "image": "https://thecedarbulletin.example/media/lorne-council-waives-parking-fees-for-stranded-drivers.jpg",
+        "publishedAt": "2026-12-06T08:56:00Z",
+        "lang": "en",
+        "source": {
+          "id": "04a93de532ee37695ea6b4009d47a6f7",
+          "name": "The Cedar Bulletin",
+          "url": "https://thecedarbulletin.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "86327e66800f87d92635338279e6f122",
+        "title": "Night talks fail to avert ferry strike",
+        "description": "Union leaders say a proposed roster would leave too little time between shifts.",
+        "content": "Negotiators emerged from a dockside office just before midnight without a deal on rest periods. Both sides agreed to return in the morning with a mediator from the regional transport panel. The ferry strike on the Lorne Sound crossing began after tal... [1059 chars]",
+        "url": "https://paperquay.example/2026/12/05/night-talks-fail-to-avert-ferry-strike",
+        "image": "https://paperquay.example/media/night-talks-fail-to-avert-ferry-strike.jpg",
+        "publishedAt": "2026-12-05T00:12:00Z",
+        "lang": "en",
+        "source": {
+          "id": "62616912475311f67c8c0ef372a84004",
+          "name": "Paper Quay",
+          "url": "https://paperquay.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "c598ab13f78311fc6ed8077a29b6d6cd",
+        "title": "Islanders queue for last sailing ahead of ferry strike",
+        "description": "The operator added a late crossing after the usual evening departure sold out.",
+        "content": "The line of cars stretched past the old ice house by late afternoon as residents raced to get home before a planned stoppage. A relief crew agreed to make one more round trip at 10 p.m. The route carries about 1,600 people on a normal weekday, with t... [4975 chars]",
+        "url": "https://watershedpost.example/2026/12/04/islanders-queue-for-last-sailing-ahead-of-ferry-strike",
+        "image": "https://watershedpost.example/media/islanders-queue-for-last-sailing-ahead-of-ferry-strike.jpg",
+        "publishedAt": "2026-12-04T17:01:00Z",
+        "lang": "en",
+        "source": {
+          "id": "f01bfb4902583fe2c4f65e64876be061",
+          "name": "Watershed Post",
+          "url": "https://watershedpost.example",
+          "country": "ca"
+        }
+      }
+    ]
+  },
+  "heat pumps": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 3262,
+    "articles": [
+      {
+        "id": "f75feb1de1a6e577184d73fe9aac8a66",
+        "title": "Ashwick tenants cut heating bills by £184 on average",
+        "description": "A two-year study of heat pumps found the biggest savings in homes with upgraded radiators.",
+        "content": "The first winter in her flat, Pat Owusu worked from the library to keep warm. This year she has kept the living room at 20 degrees and still has credit on her energy account in December. The housing office has been studying the estate as it draws up ... [3277 chars]",
+        "url": "https://thenarrowgauge.example/2026/12/04/ashwick-tenants-cut-heating-bills-by-184-on-average",
+        "image": "https://thenarrowgauge.example/media/ashwick-tenants-cut-heating-bills-by-184-on-average.jpg",
+        "publishedAt": "2026-12-04T18:39:36Z",
+        "lang": "en",
+        "source": {
+          "id": "259f01afc7b9aad6651c35b131700809",
+          "name": "The Narrow Gauge",
+          "url": "https://thenarrowgauge.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "8cbe2856254d7ae9928ff2416f2205d0",
+        "title": "Behind the average, 11 families paid more",
+        "description": "Higher bills in a row of exposed end terraces temper a promising report on heat pumps.",
+        "content": "Eleven households on the western edge of the Ashwick estate spent more to stay warm after the council replaced their boilers. All but two of the properties still have the original single glazing. Residents received monthly statements comparing the co... [1611 chars]",
+        "url": "https://semaphoreworld.example/2026/12/04/behind-the-average-11-families-paid-more",
+        "image": "https://semaphoreworld.example/media/behind-the-average-11-families-paid-more.jpg",
+        "publishedAt": "2026-12-04T17:19:36Z",
+        "lang": "en",
+        "source": {
+          "id": "87707e95f945d5f8f27c1e893356a5df",
+          "name": "Semaphore World",
+          "url": "https://semaphoreworld.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "5b4caf978f57991c77139b9b646c8661",
+        "title": "A costly lesson in where to put the thermostat",
+        "description": "Moving a sensor away from a sunny window solved months of complaints about heat pumps in Ashwick.",
+        "content": "Every bright afternoon the heating switched off in six flats on Pine Walk, leaving bedrooms cold until dusk. An engineer finally traced the problem to a narrow strip of sunlight on the hall wall. The council borrowed the meters from a university lab ... [6539 chars]",
+        "url": "https://thesundaylens.example/2026/12/04/a-costly-lesson-in-where-to-put-the-thermostat",
+        "image": "https://thesundaylens.example/media/a-costly-lesson-in-where-to-put-the-thermostat.jpg",
+        "publishedAt": "2026-12-04T16:55:36Z",
+        "lang": "en",
+        "source": {
+          "id": "0a5802f6e296e08c3658a79cd5f5143d",
+          "name": "The Sunday Lens",
+          "url": "https://thesundaylens.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "aee990adbdbb475c85f9cfadcdc8ead7",
+        "title": "Council orders 240 more heat pumps after winter trial",
+        "description": "Three housing estates will receive new heating systems over the next 18 months.",
+        "content": "Ashwick’s housing committee has approved a £2.1 million contract covering equipment, insulation and installation. Work starts on the oldest row of houses at Chapel Field in February. The trial of heat pumps in Ashwick covered 60 council homes over tw... [2335 chars]",
+        "url": "https://theswitchyard.example/2026/12/04/council-orders-240-more-heat-pumps-after-winter-trial",
+        "image": "https://theswitchyard.example/media/council-orders-240-more-heat-pumps-after-winter-trial.jpg",
+        "publishedAt": "2026-12-04T16:31:36Z",
+        "lang": "en",
+        "source": {
+          "id": "21bb43a134adfa3ef292f36946b95c25",
+          "name": "The Switchyard",
+          "url": "https://theswitchyard.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "e74360df423fd0b936a2a2b160683d22",
+        "title": "Can a small college train enough installers for Ashwick?",
+        "description": "The council’s push for heat pumps has filled every place on a new evening course.",
+        "content": "A row of outdoor units hums in a former carpentry workshop as 16 plumbers learn to read flow gauges. The instructor has already turned down 40 applications for the January intake. Researchers compared meter readings with those from a neighboring esta... [6557 chars]",
+        "url": "https://theeveningwren.example/2026/12/04/can-a-small-college-train-enough-installers-for-ashwick",
+        "image": "https://theeveningwren.example/media/can-a-small-college-train-enough-installers-for-ashwick.jpg",
+        "publishedAt": "2026-12-04T13:44:36Z",
+        "lang": "en",
+        "source": {
+          "id": "a902a0f1015cb2940689679f6432a157",
+          "name": "The Evening Wren",
+          "url": "https://theeveningwren.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "875948e175b3611d6754e8adc260020c",
+        "title": "What a warm winter can hide",
+        "description": "The authors of a closely watched report on heat pumps urge caution over its headline savings.",
+        "content": "Only four nights in the study period fell below minus five degrees. Engineers say they need readings from a sustained cold spell to see how often the backup heaters will draw power. The housing office has been studying the estate as it draws up plans... [2514 chars]",
+        "url": "https://breakwaterjournal.example/2026/12/04/what-a-warm-winter-can-hide",
+        "image": "https://breakwaterjournal.example/media/what-a-warm-winter-can-hide.jpg",
+        "publishedAt": "2026-12-04T13:28:54Z",
+        "lang": "en",
+        "source": {
+          "id": "a99bb04b396c823df120184d871c0dd9",
+          "name": "Breakwater Journal",
+          "url": "https://breakwaterjournal.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "f3e4d903c3faf013070b91617343f187",
+        "title": "Tenants ask for a say over humming units outside bedroom windows",
+        "description": "A residents’ group wants a night noise limit for the next round of heat pumps.",
+        "content": "The low note is barely audible from the pavement. Put your ear to a pillow in one of the ground-floor bedrooms at Pine Walk, residents say, and the vibration becomes much harder to ignore. Residents received monthly statements comparing the cost of h... [881 chars]",
+        "url": "https://northwindow.example/2026/12/04/tenants-ask-for-a-say-over-humming-units-outside-bedroom-windows",
+        "image": "https://northwindow.example/media/tenants-ask-for-a-say-over-humming-units-outside-bedroom-windows.jpg",
+        "publishedAt": "2026-12-04T11:35:54Z",
+        "lang": "en",
+        "source": {
+          "id": "b348a6f987a1bcf321b5063305dd742e",
+          "name": "North Window",
+          "url": "https://northwindow.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "cdfc42c1057a51b04eb7b1a8502087a4",
+        "title": "How much of the saving came from insulation?",
+        "description": "Ashwick fitted loft insulation in 38 homes at the same time as the heat pumps.",
+        "content": "Two improvements appear on the invoices for most of the properties in a much-quoted council study. The published figures do not separate the effect of replacing a boiler from that of adding insulation. The council borrowed the meters from a universit... [2874 chars]",
+        "url": "https://thecedarbulletin.example/2026/12/04/how-much-of-the-saving-came-from-insulation",
+        "image": "https://thecedarbulletin.example/media/how-much-of-the-saving-came-from-insulation.jpg",
+        "publishedAt": "2026-12-04T08:35:47Z",
+        "lang": "en",
+        "source": {
+          "id": "04a93de532ee37695ea6b4009d47a6f7",
+          "name": "The Cedar Bulletin",
+          "url": "https://thecedarbulletin.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "3bbcb5dafe972ca3613c75889b1fcaa6",
+        "title": "Ashwick shares two winters of heating data",
+        "description": "Anonymized records include half-hourly electricity use and indoor temperatures for homes with heat pumps.",
+        "content": "Researchers have released a set of household energy records that will let other councils test their own electricity tariffs against the Ashwick results. Addresses have been removed from the files. The trial of heat pumps in Ashwick covered 60 council... [6089 chars]",
+        "url": "https://fairweatherradio.example/2026/12/04/ashwick-shares-two-winters-of-heating-data",
+        "image": "https://fairweatherradio.example/media/ashwick-shares-two-winters-of-heating-data.jpg",
+        "publishedAt": "2026-12-04T06:48:47Z",
+        "lang": "en",
+        "source": {
+          "id": "56c92ec6473c0421eb28bdbd1b494184",
+          "name": "Fairweather Radio",
+          "url": "https://fairweatherradio.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "25dea3a9044bba9edd0115ff0c8448be",
+        "title": "A warmer room for the sewing club",
+        "description": "The community hall became an unlikely showroom for heat pumps during a council trial.",
+        "content": "For years the Tuesday sewing group met in coats and fingerless gloves. Now the first person through the door at Ashwick Hall puts the kettle on and opens a window to let out a little heat. Researchers compared meter readings with those from a neighbo... [6304 chars]",
+        "url": "https://civicledger.example/2026/12/04/a-warmer-room-for-the-sewing-club",
+        "image": "https://civicledger.example/media/a-warmer-room-for-the-sewing-club.jpg",
+        "publishedAt": "2026-12-04T04:06:47Z",
+        "lang": "en",
+        "source": {
+          "id": "50cadefae22b7b5891158c109f4e9b5b",
+          "name": "Civic Ledger",
+          "url": "https://civicledger.example",
+          "country": "au"
+        }
+      }
+    ]
+  },
+  "school meals": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 787,
+    "articles": [
+      {
+        "id": "fc449accc0446504744ac7718890460c",
+        "title": "Lunch lines shrink after Westmere adds a second serving station",
+        "description": "An extra counter has eased the rush for free school meals at the district’s largest campus.",
+        "content": "At 12:08 the last child in line at Westmere Central sat down with a bowl of noodles. A week earlier, the lunch bell had sounded with 30 children still waiting to collect their trays. Before the change about a third of children in Westmere qualified f... [4339 chars]",
+        "url": "https://daybreakdispatch.example/2026/11/30/lunch-lines-shrink-after-westmere-adds-a-second-serving-station",
+        "image": "https://daybreakdispatch.example/media/lunch-lines-shrink-after-westmere-adds-a-second-serving-station.jpg",
+        "publishedAt": "2026-11-30T17:33:00Z",
+        "lang": "en",
+        "source": {
+          "id": "f476dddaed83a71c2a9c1da4acbeb903",
+          "name": "Daybreak Dispatch",
+          "url": "https://daybreakdispatch.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "eaf63b86c60cbb97d6b63c723c46c003",
+        "title": "One menu, three kitchens and 600 pounds of carrots",
+        "description": "A look inside the first week of universal school meals in Westmere.",
+        "content": "The first delivery reaches the back door at 4:45 a.m. By six, the carrots have been washed, chopped and divided between three kettles wide enough for a child to hide in. Lunch is served in three sittings at the largest schools, beginning as early as ... [6054 chars]",
+        "url": "https://breakwaterjournal.example/2026/11/30/one-menu-three-kitchens-and-600-pounds-of-carrots",
+        "image": "https://breakwaterjournal.example/media/one-menu-three-kitchens-and-600-pounds-of-carrots.jpg",
+        "publishedAt": "2026-11-30T15:12:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a99bb04b396c823df120184d871c0dd9",
+          "name": "Breakwater Journal",
+          "url": "https://breakwaterjournal.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "8b8756cdad606470c0b69475ee1ce4c6",
+        "title": "Free lunch has given our mornings back",
+        "description": "A single father describes the small luxury of leaving the lunch boxes in the cupboard.",
+        "content": "My youngest used to announce a new aversion to sandwich fillings at precisely the moment the bus rounded the corner. Free school meals have taken one small battle out of our day. An unexpected surplus in the district transport budget gave the board r... [2128 chars]",
+        "url": "https://theswitchyard.example/2026/11/29/free-lunch-has-given-our-mornings-back",
+        "image": "https://theswitchyard.example/media/free-lunch-has-given-our-mornings-back.jpg",
+        "publishedAt": "2026-11-29T12:16:00Z",
+        "lang": "en",
+        "source": {
+          "id": "21bb43a134adfa3ef292f36946b95c25",
+          "name": "The Switchyard",
+          "url": "https://theswitchyard.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "8cd3a41a9389a6af42da926f256fb63c",
+        "title": "Uneaten fruit piles up as district rolls out school meals",
+        "description": "A student audit found nearly half the whole apples on trays ended up in the bin.",
+        "content": "Armed with tongs and a bathroom scale, fifth graders sorted a day’s lunch waste into buckets. They have a simple request for the kitchen staff after seeing the results. Please slice the apples. The school meals program in Westmere serves 4,800 primar... [5483 chars]",
+        "url": "https://watershedpost.example/2026/11/28/uneaten-fruit-piles-up-as-district-rolls-out-school-meals",
+        "image": "https://watershedpost.example/media/uneaten-fruit-piles-up-as-district-rolls-out-school-meals.jpg",
+        "publishedAt": "2026-11-28T09:53:00Z",
+        "lang": "en",
+        "source": {
+          "id": "f01bfb4902583fe2c4f65e64876be061",
+          "name": "Watershed Post",
+          "url": "https://watershedpost.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "f38dfa8dce01b2d9f4469cadec062b47",
+        "title": "Westmere turns to nearby growers for winter vegetables",
+        "description": "Six farms have signed contracts to supply the expanded school meals program.",
+        "content": "A crop of squash that would usually travel 300 miles to a wholesale market will make a much shorter journey this week. The district agreed to buy smaller vegetables that supermarkets tend to reject. The district has set aside enough money for two ter... [789 chars]",
+        "url": "https://contourreview.example/2026/11/27/westmere-turns-to-nearby-growers-for-winter-vegetables",
+        "image": "https://contourreview.example/media/westmere-turns-to-nearby-growers-for-winter-vegetables.jpg",
+        "publishedAt": "2026-11-27T18:20:00Z",
+        "lang": "en",
+        "source": {
+          "id": "762f3f28d2f6fd623a7d961b9782b807",
+          "name": "Contour Review",
+          "url": "https://contourreview.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "e21f06509e8af1358545cdf329dc9523",
+        "title": "Allergy families say lunch rollout left them behind",
+        "description": "Parents say ingredient lists for school meals arrived after the first trays were served.",
+        "content": "A dozen children brought food from home on opening day because their parents could not check the new sauces for allergens. The district has promised to publish complete labels a week in advance. Before the change about a third of children in Westmere... [4062 chars]",
+        "url": "https://mooringnews.example/2026/11/26/allergy-families-say-lunch-rollout-left-them-behind",
+        "image": "https://mooringnews.example/media/allergy-families-say-lunch-rollout-left-them-behind.jpg",
+        "publishedAt": "2026-11-26T15:02:00Z",
+        "lang": "en",
+        "source": {
+          "id": "cd3e5d4e3415419cb4c728df039ba6ec",
+          "name": "Mooring News",
+          "url": "https://mooringnews.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "c51252fd888ca627f24c458ba6df1317",
+        "title": "No more separate line for subsidized lunches",
+        "description": "Students welcome a quieter change to the way Westmere handles school meals.",
+        "content": "The blue tickets disappeared on Monday. So did the awkward pause at the till while a cashier checked which children qualified for a discount and which needed to bring money the next day. Lunch is served in three sittings at the largest schools, begin... [4847 chars]",
+        "url": "https://thepublicbench.example/2026/11/23/no-more-separate-line-for-subsidized-lunches",
+        "image": "https://thepublicbench.example/media/no-more-separate-line-for-subsidized-lunches.jpg",
+        "publishedAt": "2026-11-23T13:10:00Z",
+        "lang": "en",
+        "source": {
+          "id": "7b60f02e2d0895916116105dd8531441",
+          "name": "The Public Bench",
+          "url": "https://thepublicbench.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "cd0358ad875b5d5327bee760478d9a9c",
+        "title": "District estimates $3.42 a plate for school meals",
+        "description": "The figure includes delivery and labor but leaves out the cost of new ovens.",
+        "content": "Westmere’s finance director expects the district to serve just over half a million lunches under its two-term agreement. Four replacement ovens will be paid for from a separate building fund. An unexpected surplus in the district transport budget gav... [6361 chars]",
+        "url": "https://thecedarbulletin.example/2026/11/21/district-estimates-3-42-a-plate-for-school-meals",
+        "image": "https://thecedarbulletin.example/media/district-estimates-3-42-a-plate-for-school-meals.jpg",
+        "publishedAt": "2026-11-21T19:49:00Z",
+        "lang": "en",
+        "source": {
+          "id": "04a93de532ee37695ea6b4009d47a6f7",
+          "name": "The Cedar Bulletin",
+          "url": "https://thecedarbulletin.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "6234e8831b5ba1fe7846c588043d1561",
+        "title": "Who will wash the trays?",
+        "description": "Kitchen assistants warn that free school meals have doubled the workload on the late shift.",
+        "content": "More than 900 reusable trays were still stacked beside the sinks when the afternoon crew clocked off on Monday. The union is asking the school board for an extra paid hour at each site. The school meals program in Westmere serves 4,800 primary pupils... [1012 chars]",
+        "url": "https://thesundaylens.example/2026/11/20/who-will-wash-the-trays",
+        "image": "https://thesundaylens.example/media/who-will-wash-the-trays.jpg",
+        "publishedAt": "2026-11-20T17:06:00Z",
+        "lang": "en",
+        "source": {
+          "id": "0a5802f6e296e08c3658a79cd5f5143d",
+          "name": "The Sunday Lens",
+          "url": "https://thesundaylens.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "b360728ba4b722dd5854a1a8315593a7",
+        "title": "Westmere opens free school meals to every primary pupil",
+        "description": "Families no longer need to submit income records to qualify for lunch.",
+        "content": "From Monday, children at all 17 district primary schools can take a hot lunch at no charge. The school board voted in August to replace a means-tested subsidy with a universal offer. The district has set aside enough money for two terms and will vote... [4292 chars]",
+        "url": "https://calderwire.example/2026/11/16/westmere-opens-free-school-meals-to-every-primary-pupil",
+        "image": "https://calderwire.example/media/westmere-opens-free-school-meals-to-every-primary-pupil.jpg",
+        "publishedAt": "2026-11-16T06:45:00Z",
+        "lang": "en",
+        "source": {
+          "id": "9aa3be634547e6e9b3f320a008cfc462",
+          "name": "Calder Wire",
+          "url": "https://calderwire.example",
+          "country": "gb"
+        }
+      }
+    ]
+  },
+  "dark skies": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 281,
+    "articles": [
+      {
+        "id": "a47868041a05cb7132ad3875a93d14db",
+        "title": "A valley sees the Milky Way again",
+        "description": "At a rehearsal for new dark skies rules, a crowd fell silent when the floodlights went out.",
+        "content": "A thin white band appeared over the ridge a few minutes after the last shop sign went dark. A child on the cricket ground asked whether the streak was smoke, then borrowed a pair of binoculars. The issue first came before the council when the observa... [3524 chars]",
+        "url": "https://paperquay.example/2026/11/22/a-valley-sees-the-milky-way-again",
+        "image": "https://paperquay.example/media/a-valley-sees-the-milky-way-again.jpg",
+        "publishedAt": "2026-11-22T18:28:00Z",
+        "lang": "en",
+        "source": {
+          "id": "62616912475311f67c8c0ef372a84004",
+          "name": "Paper Quay",
+          "url": "https://paperquay.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "9e9d30602d82f0325c4f345b92b9085b",
+        "title": "Rook Valley votes to dim the lights",
+        "description": "Councilors adopted a dark skies ordinance by a margin of two votes after a four-hour meeting.",
+        "content": "Outdoor lighting in six villages will have to point down and meet new limits on brightness under a measure adopted last night. Temporary lights for emergency repairs are exempt. A lighting survey last winter identified more than 300 lamps that cast m... [2850 chars]",
+        "url": "https://contourreview.example/2026/11/22/rook-valley-votes-to-dim-the-lights",
+        "image": "https://contourreview.example/media/rook-valley-votes-to-dim-the-lights.jpg",
+        "publishedAt": "2026-11-22T15:17:00Z",
+        "lang": "en",
+        "source": {
+          "id": "762f3f28d2f6fd623a7d961b9782b807",
+          "name": "Contour Review",
+          "url": "https://contourreview.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "29e225b113b4d038dc496fe098571b7f",
+        "title": "The expensive business of a darker night",
+        "description": "The owners of a roadside inn put the cost of meeting new dark skies rules at €14,000.",
+        "content": "Replacing the brass lanterns around the courtyard will cost more than the inn took in last February. The council says inexpensive metal hoods could bring most of the old fittings into compliance. Rook Valley sits between two long ridges that screen i... [2907 chars]",
+        "url": "https://thenarrowgauge.example/2026/11/22/the-expensive-business-of-a-darker-night",
+        "image": "https://thenarrowgauge.example/media/the-expensive-business-of-a-darker-night.jpg",
+        "publishedAt": "2026-11-22T13:22:00Z",
+        "lang": "en",
+        "source": {
+          "id": "259f01afc7b9aad6651c35b131700809",
+          "name": "The Narrow Gauge",
+          "url": "https://thenarrowgauge.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "ba9266d71ac4f4a8d5e83f85e4d8312b",
+        "title": "A little less light could bring moths back to the orchard",
+        "description": "Naturalists will track insects on both sides of the dark skies boundary for three summers.",
+        "content": "Each week volunteers will hang a white sheet beside the same six pear trees and count the moths that settle there. A second orchard beyond the ridge will give the team a point of comparison. The dark skies ordinance takes effect in March across the s... [6339 chars]",
+        "url": "https://daybreakdispatch.example/2026/11/22/a-little-less-light-could-bring-moths-back-to-the-orchard",
+        "image": "https://daybreakdispatch.example/media/a-little-less-light-could-bring-moths-back-to-the-orchard.jpg",
+        "publishedAt": "2026-11-22T11:17:15Z",
+        "lang": "en",
+        "source": {
+          "id": "f476dddaed83a71c2a9c1da4acbeb903",
+          "name": "Daybreak Dispatch",
+          "url": "https://daybreakdispatch.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "f75f38740313eb1a25c2695d59f766b9",
+        "title": "Football gets a late reprieve in dark skies vote",
+        "description": "An amendment lets clubs finish league fixtures under lights until 10 p.m.",
+        "content": "The last bus from the valley leaves at a quarter past ten. For a while on Thursday it looked as though the local side would have to end its evening games a full hour before that. It covers new outdoor fixtures immediately and gives owners of existing... [6740 chars]",
+        "url": "https://thesundaylens.example/2026/11/22/football-gets-a-late-reprieve-in-dark-skies-vote",
+        "image": "https://thesundaylens.example/media/football-gets-a-late-reprieve-in-dark-skies-vote.jpg",
+        "publishedAt": "2026-11-22T08:24:15Z",
+        "lang": "en",
+        "source": {
+          "id": "0a5802f6e296e08c3658a79cd5f5143d",
+          "name": "The Sunday Lens",
+          "url": "https://thesundaylens.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "8653284b8f4cf30dd6e274c0b1458679",
+        "title": "What the new lighting rules mean for your porch",
+        "description": "Household bulbs have a wider exemption than many speakers at the dark skies hearing expected.",
+        "content": "Keep the lamp by the front door. The final version of the valley’s lighting code leaves existing domestic fixtures alone unless an owner replaces them or undertakes a major renovation. The issue first came before the council when the observatory post... [597 chars]",
+        "url": "https://civicledger.example/2026/11/22/what-the-new-lighting-rules-mean-for-your-porch",
+        "image": "https://civicledger.example/media/what-the-new-lighting-rules-mean-for-your-porch.jpg",
+        "publishedAt": "2026-11-22T05:59:31Z",
+        "lang": "en",
+        "source": {
+          "id": "50cadefae22b7b5891158c109f4e9b5b",
+          "name": "Civic Ledger",
+          "url": "https://civicledger.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "ec358ab8bccee485730da562b006da72",
+        "title": "Tour guides bet on winter stargazing",
+        "description": "Three farms have opened their fields for dark skies weekends after the autumn walking season.",
+        "content": "A pair of deck chairs, a wool blanket and a flask of tea are waiting at each gate. The valley’s first organized night walks have sold out for the next two new moons, clouds permitting. A lighting survey last winter identified more than 300 lamps that... [2731 chars]",
+        "url": "https://semaphoreworld.example/2026/11/22/tour-guides-bet-on-winter-stargazing",
+        "image": "https://semaphoreworld.example/media/tour-guides-bet-on-winter-stargazing.jpg",
+        "publishedAt": "2026-11-22T04:21:31Z",
+        "lang": "en",
+        "source": {
+          "id": "87707e95f945d5f8f27c1e893356a5df",
+          "name": "Semaphore World",
+          "url": "https://semaphoreworld.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "2a6c64f427e440f480adb03afb2e75ce",
+        "title": "Residents push for a brighter path to the bus stop",
+        "description": "A group of night workers wants the dark skies plan to include a pedestrian lighting survey.",
+        "content": "From the last house on Mill Road to the shelter is a walk of 600 meters beside a ditch. Workers heading home after the late shift say the council should try it on a wet night before signing off on the plan. Rook Valley sits between two long ridges th... [1392 chars]",
+        "url": "https://fairweatherradio.example/2026/11/22/residents-push-for-a-brighter-path-to-the-bus-stop",
+        "image": "https://fairweatherradio.example/media/residents-push-for-a-brighter-path-to-the-bus-stop.jpg",
+        "publishedAt": "2026-11-22T02:27:31Z",
+        "lang": "en",
+        "source": {
+          "id": "56c92ec6473c0421eb28bdbd1b494184",
+          "name": "Fairweather Radio",
+          "url": "https://fairweatherradio.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "5ea5a52ae67175b20e96fe23bdb1765e",
+        "title": "Smaller electricity bill could pay for village lamps in five years",
+        "description": "Engineers estimate a 38% drop in power use under the dark skies proposal.",
+        "content": "Timers on municipal buildings account for more than half the savings in a new lighting study. The rest would come from replacing old street lamps with lower wattage units aimed at the pavement. The dark skies ordinance takes effect in March across th... [2455 chars]",
+        "url": "https://breakwaterjournal.example/2026/11/22/smaller-electricity-bill-could-pay-for-village-lamps-in-five-years",
+        "image": "https://breakwaterjournal.example/media/smaller-electricity-bill-could-pay-for-village-lamps-in-five-years.jpg",
+        "publishedAt": "2026-11-22T00:34:10Z",
+        "lang": "en",
+        "source": {
+          "id": "a99bb04b396c823df120184d871c0dd9",
+          "name": "Breakwater Journal",
+          "url": "https://breakwaterjournal.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "9d434914daa62205171d79175f0db167",
+        "title": "Astronomers release map of valley light pollution ahead of vote",
+        "description": "The brightest spot in the proposed dark skies zone is a largely empty car park.",
+        "content": "From the observatory above Rook Pass, a supermarket car park seven kilometers away throws a pale dome over the eastern horizon. Its 42 lamps stay on until dawn even though the shop closes at eight. It covers new outdoor fixtures immediately and gives... [698 chars]",
+        "url": "https://calderwire.example/2026/11/21/astronomers-release-map-of-valley-light-pollution-ahead-of-vote",
+        "image": "https://calderwire.example/media/astronomers-release-map-of-valley-light-pollution-ahead-of-vote.jpg",
+        "publishedAt": "2026-11-21T22:51:10Z",
+        "lang": "en",
+        "source": {
+          "id": "9aa3be634547e6e9b3f320a008cfc462",
+          "name": "Calder Wire",
+          "url": "https://calderwire.example",
+          "country": "gb"
+        }
+      }
+    ]
+  },
+  "flood gates": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 423,
+    "articles": [
+      {
+        "id": "2ae32e2ae35a3d82aae2a0c9e7fd5b0a",
+        "title": "First high tide passes without a drop on Bridge Street",
+        "description": "Merchants credit the new flood gates with keeping the lower town dry through an overnight surge.",
+        "content": "It was still dark when shopkeepers in rubber boots arrived to lift the sandbags from their doorways. For the first time in three autumns, the high water mark was on the other side of the harbor wall. At high water the harbor is separated from the mai... [2193 chars]",
+        "url": "https://mooringnews.example/2026/11/18/first-high-tide-passes-without-a-drop-on-bridge-street",
+        "image": "https://mooringnews.example/media/first-high-tide-passes-without-a-drop-on-bridge-street.jpg",
+        "publishedAt": "2026-11-18T12:26:51Z",
+        "lang": "en",
+        "source": {
+          "id": "cd3e5d4e3415419cb4c728df039ba6ec",
+          "name": "Mooring News",
+          "url": "https://mooringnews.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "966dd9beece02575796192e815304812",
+        "title": "A close call at the east channel",
+        "description": "A faulty signal delayed the closing of one of Harrow’s flood gates by 19 minutes.",
+        "content": "The control room display showed a fishing boat in the channel long after its skipper had tied up at the quay. Port staff checked the entrance from a launch before completing the closure by hand. A storm three years ago left the streets around the fis... [4958 chars]",
+        "url": "https://daybreakdispatch.example/2026/11/18/a-close-call-at-the-east-channel",
+        "image": "https://daybreakdispatch.example/media/a-close-call-at-the-east-channel.jpg",
+        "publishedAt": "2026-11-18T10:01:51Z",
+        "lang": "en",
+        "source": {
+          "id": "f476dddaed83a71c2a9c1da4acbeb903",
+          "name": "Daybreak Dispatch",
+          "url": "https://daybreakdispatch.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "4b905bd6e05eaa9761186b83b22772cd",
+        "title": "Port publishes first readings from flood gates",
+        "description": "Water levels on either side of the barrier differed by 83 centimeters at the peak of the tide.",
+        "content": "At 3:12 a.m. the outer gauge recorded a tide of 4.93 meters above chart datum. Inside the basin, water stopped rising just below the line painted on the ferry office after the last major storm. The barrier can remain closed for up to six hours before... [2910 chars]",
+        "url": "https://thenarrowgauge.example/2026/11/18/port-publishes-first-readings-from-flood-gates",
+        "image": "https://thenarrowgauge.example/media/port-publishes-first-readings-from-flood-gates.jpg",
+        "publishedAt": "2026-11-18T07:44:14Z",
+        "lang": "en",
+        "source": {
+          "id": "259f01afc7b9aad6651c35b131700809",
+          "name": "The Narrow Gauge",
+          "url": "https://thenarrowgauge.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "0fafb6377e027a74e54b956a7f06a326",
+        "title": "Fishing crews lose a morning at sea",
+        "description": "Skippers want earlier notice when the port plans to close the flood gates.",
+        "content": "The crew of the Silver Knot had packed ice and bait and started the engine when the call came over the radio. By the time the channel reopened the tide had turned and the shoals had moved offshore. The flood gates at Harrow Inlet span the two channel... [4355 chars]",
+        "url": "https://contourreview.example/2026/11/18/fishing-crews-lose-a-morning-at-sea",
+        "image": "https://contourreview.example/media/fishing-crews-lose-a-morning-at-sea.jpg",
+        "publishedAt": "2026-11-18T05:54:11Z",
+        "lang": "en",
+        "source": {
+          "id": "762f3f28d2f6fd623a7d961b9782b807",
+          "name": "Contour Review",
+          "url": "https://contourreview.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "9cc539042051c9ab0e662d0a17620ead",
+        "title": "Barrier holds, but rainwater fills basements upriver",
+        "description": "Residents of Old Mill Lane say the flood gates offer little comfort when drains back up.",
+        "content": "A portable pump rattled outside each of seven houses along the lane at breakfast time. The river stayed within its banks overnight, but heavy rain had nowhere to drain while the sea barrier was shut. The port authority took over operation in Septembe... [2360 chars]",
+        "url": "https://thecedarbulletin.example/2026/11/18/barrier-holds-but-rainwater-fills-basements-upriver",
+        "image": "https://thecedarbulletin.example/media/barrier-holds-but-rainwater-fills-basements-upriver.jpg",
+        "publishedAt": "2026-11-18T05:04:11Z",
+        "lang": "en",
+        "source": {
+          "id": "04a93de532ee37695ea6b4009d47a6f7",
+          "name": "The Cedar Bulletin",
+          "url": "https://thecedarbulletin.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "4b8b0f2b15f225bb03515d05e5b98f8f",
+        "title": "Where do the eels go when the flood gates close?",
+        "description": "Tagged fish have given researchers a rare view of migration during a storm surge.",
+        "content": "Twenty-seven small transmitters gathered in the deeper water just inside Harrow Inlet overnight. By midmorning all but two had passed a receiver a mile offshore, a relief to the estuary research team. At high water the harbor is separated from the ma... [1801 chars]",
+        "url": "https://thethirdbell.example/2026/11/18/where-do-the-eels-go-when-the-flood-gates-close",
+        "image": "https://thethirdbell.example/media/where-do-the-eels-go-when-the-flood-gates-close.jpg",
+        "publishedAt": "2026-11-18T03:32:57Z",
+        "lang": "en",
+        "source": {
+          "id": "c4033de89dad2a2bc7c03148c920fd68",
+          "name": "The Third Bell",
+          "url": "https://thethirdbell.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "be866f56494a27ea87711e71da1b5495",
+        "title": "Harrow counts the cost of a dry night",
+        "description": "Running the flood gates for one tide cost the port an estimated $18,600.",
+        "content": "Overtime for two tug crews made up the biggest share of the bill for the barrier’s first working closure. The port expects future operations to cost less once a permanent lookout station opens. A storm three years ago left the streets around the fish... [4424 chars]",
+        "url": "https://fairweatherradio.example/2026/11/18/harrow-counts-the-cost-of-a-dry-night",
+        "image": "https://fairweatherradio.example/media/harrow-counts-the-cost-of-a-dry-night.jpg",
+        "publishedAt": "2026-11-18T02:47:06Z",
+        "lang": "en",
+        "source": {
+          "id": "56c92ec6473c0421eb28bdbd1b494184",
+          "name": "Fairweather Radio",
+          "url": "https://fairweatherradio.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "4bfe6adc248973540acb9b88e6d82b6c",
+        "title": "A night in the tower with the gatekeepers",
+        "description": "Two apprentices worked the first live shift at Harrow’s flood gates.",
+        "content": "For months, every alarm in the control room had been followed by the word “exercise.” Just before midnight the speaker crackled, the shift supervisor lifted his pencil and the practice runs were over. The barrier can remain closed for up to six hours... [2680 chars]",
+        "url": "https://breakwaterjournal.example/2026/11/18/a-night-in-the-tower-with-the-gatekeepers",
+        "image": "https://breakwaterjournal.example/media/a-night-in-the-tower-with-the-gatekeepers.jpg",
+        "publishedAt": "2026-11-18T02:12:06Z",
+        "lang": "en",
+        "source": {
+          "id": "a99bb04b396c823df120184d871c0dd9",
+          "name": "Breakwater Journal",
+          "url": "https://breakwaterjournal.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "fc40e827130c4da4883978a9bd4fcc07",
+        "title": "Last freighter slips through ahead of harbor closure",
+        "description": "The coast service asked smaller craft to stay clear of the flood gates until morning.",
+        "content": "A grain carrier cleared the western channel with 11 minutes to spare as a line of squalls approached Harrow Inlet. The port has suspended all further vessel movements until the water recedes. The flood gates at Harrow Inlet span the two channels that... [6108 chars]",
+        "url": "https://paperquay.example/2026/11/17/last-freighter-slips-through-ahead-of-harbor-closure",
+        "image": "https://paperquay.example/media/last-freighter-slips-through-ahead-of-harbor-closure.jpg",
+        "publishedAt": "2026-11-17T23:27:18Z",
+        "lang": "en",
+        "source": {
+          "id": "62616912475311f67c8c0ef372a84004",
+          "name": "Paper Quay",
+          "url": "https://paperquay.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "16338050d7410d9a4bfc4d7c3147ac38",
+        "title": "Harrow orders first closure of flood gates",
+        "description": "The port authority expects a surge on top of an unusually high tide overnight.",
+        "content": "Engineers have been called in to prepare both channels of the new sea barrier for an overnight closure. Forecasters raised the expected peak by 30 centimeters in their early evening bulletin. The port authority took over operation in September after ... [5659 chars]",
+        "url": "https://theswitchyard.example/2026/11/17/harrow-orders-first-closure-of-flood-gates",
+        "image": "https://theswitchyard.example/media/harrow-orders-first-closure-of-flood-gates.jpg",
+        "publishedAt": "2026-11-17T22:09:18Z",
+        "lang": "en",
+        "source": {
+          "id": "21bb43a134adfa3ef292f36946b95c25",
+          "name": "The Switchyard",
+          "url": "https://theswitchyard.example",
+          "country": "us"
+        }
+      }
+    ]
+  },
+  "community orchard": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 58,
+    "articles": [
+      {
+        "id": "ebcae0557aa9c00d9b6c5aa243112068",
+        "title": "A hundred years of apples, secured for another 25",
+        "description": "A long lease gives the Fenbank community orchard a future after years of temporary permits.",
+        "content": "The brass key to the tool shed has passed through four generations of the Bell family. On Thursday it went to a trust with a signed lease and enough time to see the youngest pear trees bear fruit. The oldest apple trees on the site were planted by a ... [3271 chars]",
+        "url": "https://thecedarbulletin.example/2026/11/13/a-hundred-years-of-apples-secured-for-another-25",
+        "image": "https://thecedarbulletin.example/media/a-hundred-years-of-apples-secured-for-another-25.jpg",
+        "publishedAt": "2026-11-13T21:21:00Z",
+        "lang": "en",
+        "source": {
+          "id": "04a93de532ee37695ea6b4009d47a6f7",
+          "name": "The Cedar Bulletin",
+          "url": "https://thecedarbulletin.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "4ce80f1624c19a759475753c2769d9a7",
+        "title": "Rare cooking apple gets a second home",
+        "description": "Gardeners at the community orchard are sharing cuttings from the last known Fenbank Gold tree.",
+        "content": "The tree leans at a perilous angle and produces a single basket of apples in a good year. By spring, if a dozen grafts take, the old variety will be growing in gardens across the county. A group of neighbors took over mowing and weeding when the town... [3167 chars]",
+        "url": "https://breakwaterjournal.example/2026/11/13/rare-cooking-apple-gets-a-second-home",
+        "image": "https://breakwaterjournal.example/media/rare-cooking-apple-gets-a-second-home.jpg",
+        "publishedAt": "2026-11-13T20:34:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a99bb04b396c823df120184d871c0dd9",
+          "name": "Breakwater Journal",
+          "url": "https://breakwaterjournal.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "1253bc94826e36c48e19cf6b991dec31",
+        "title": "A bargain lease on expensive land draws fire",
+        "description": "The town will collect just £1 a year for the community orchard beside the river.",
+        "content": "A surveyor valued the nursery site at £1.8 million in June, assuming permission for housing. Two councilors who opposed the lease say the town should have sought bids before committing the land for a generation. The land is one of the few places alon... [2070 chars]",
+        "url": "https://paperquay.example/2026/11/13/a-bargain-lease-on-expensive-land-draws-fire",
+        "image": "https://paperquay.example/media/a-bargain-lease-on-expensive-land-draws-fire.jpg",
+        "publishedAt": "2026-11-13T18:18:50Z",
+        "lang": "en",
+        "source": {
+          "id": "62616912475311f67c8c0ef372a84004",
+          "name": "Paper Quay",
+          "url": "https://paperquay.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "29322e5a387f0e13d1c1354df73b0fa6",
+        "title": "Who gets the pears?",
+        "description": "A new picking policy sets aside half the community orchard harvest for neighborhood kitchens.",
+        "content": "The first crates will go to three kitchens that serve hot lunches along the river. Everyone else can fill a small bag on advertised picking days, with ladders reserved for trained volunteers. The community orchard occupies a former municipal nursery ... [772 chars]",
+        "url": "https://fairweatherradio.example/2026/11/13/who-gets-the-pears",
+        "image": "https://fairweatherradio.example/media/who-gets-the-pears.jpg",
+        "publishedAt": "2026-11-13T17:08:50Z",
+        "lang": "en",
+        "source": {
+          "id": "56c92ec6473c0421eb28bdbd1b494184",
+          "name": "Fairweather Radio",
+          "url": "https://fairweatherradio.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "6ea59fde3e1d7ba3e113f8acc236e2e6",
+        "title": "Plans for a step-free path survive a tight vote",
+        "description": "Wheelchair users will be able to reach the oldest trees in the community orchard for the first time.",
+        "content": "A strip of loose gravel between the gate and the first row of apple trees has defeated more than one visitor on wheels. A firm path made of bound stone will replace it before blossom season. Under the agreement, a volunteer trust will care for the tr... [3884 chars]",
+        "url": "https://theeveningwren.example/2026/11/13/plans-for-a-step-free-path-survive-a-tight-vote",
+        "image": "https://theeveningwren.example/media/plans-for-a-step-free-path-survive-a-tight-vote.jpg",
+        "publishedAt": "2026-11-13T14:54:50Z",
+        "lang": "en",
+        "source": {
+          "id": "a902a0f1015cb2940689679f6432a157",
+          "name": "The Evening Wren",
+          "url": "https://theeveningwren.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "61ba10773d751a2496f75a04015066d3",
+        "title": "The trouble with a volunteer waiting list",
+        "description": "More than 200 people signed up to pick fruit at the community orchard. Six offered to prune in February.",
+        "content": "On paper the Fenbank trust has more help than it could ever use. Its winter rota tells a different story, with entire weekends left blank for the chilly work of removing damaged limbs. The oldest apple trees on the site were planted by a team of coun... [1392 chars]",
+        "url": "https://civicledger.example/2026/11/13/the-trouble-with-a-volunteer-waiting-list",
+        "image": "https://civicledger.example/media/the-trouble-with-a-volunteer-waiting-list.jpg",
+        "publishedAt": "2026-11-13T12:13:50Z",
+        "lang": "en",
+        "source": {
+          "id": "50cadefae22b7b5891158c109f4e9b5b",
+          "name": "Civic Ledger",
+          "url": "https://civicledger.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "cf650de5d0ed8d3ebac19e71510feaab",
+        "title": "Bees will have to wait at Fenbank",
+        "description": "Trustees have paused plans to put eight hives in the community orchard pending a wild pollinator count.",
+        "content": "A patch of bare soil beside the old potting shed changed the agenda at Wednesday’s meeting. A visiting ecologist noticed the tiny round entrances of a nesting colony of solitary bees. A group of neighbors took over mowing and weeding when the town sh... [6172 chars]",
+        "url": "https://watershedpost.example/2026/11/13/bees-will-have-to-wait-at-fenbank",
+        "image": "https://watershedpost.example/media/bees-will-have-to-wait-at-fenbank.jpg",
+        "publishedAt": "2026-11-13T09:10:50Z",
+        "lang": "en",
+        "source": {
+          "id": "f01bfb4902583fe2c4f65e64876be061",
+          "name": "Watershed Post",
+          "url": "https://watershedpost.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "4b96d25c2cbd21175e7a5a33a2ede9f1",
+        "title": "From school desk to cider press",
+        "description": "Students helped make the case for preserving a community orchard by mapping every tree.",
+        "content": "Two classes spent a wet October measuring trunks with lengths of string and photographing fallen fruit against a sheet of graph paper. Their map turned up 17 trees missing from the town inventory. The land is one of the few places along the lower Fen... [1615 chars]",
+        "url": "https://contourreview.example/2026/11/13/from-school-desk-to-cider-press",
+        "image": "https://contourreview.example/media/from-school-desk-to-cider-press.jpg",
+        "publishedAt": "2026-11-13T07:56:46Z",
+        "lang": "en",
+        "source": {
+          "id": "762f3f28d2f6fd623a7d961b9782b807",
+          "name": "Contour Review",
+          "url": "https://contourreview.example",
+          "country": "nz"
+        }
+      },
+      {
+        "id": "cebf94d2babf899f6ea96498d5a4b8b2",
+        "title": "Neighbors win limits on evening events",
+        "description": "The proposed community orchard lease now allows just four ticketed evenings a year.",
+        "content": "Residents of Nursery Row withdrew an objection after organizers agreed to end amplified music by eight and keep the lane clear for access. The annual harvest supper can still go ahead under the revised terms. The community orchard occupies a former m... [2643 chars]",
+        "url": "https://calderwire.example/2026/11/13/neighbors-win-limits-on-evening-events",
+        "image": "https://calderwire.example/media/neighbors-win-limits-on-evening-events.jpg",
+        "publishedAt": "2026-11-13T04:49:46Z",
+        "lang": "en",
+        "source": {
+          "id": "9aa3be634547e6e9b3f320a008cfc462",
+          "name": "Calder Wire",
+          "url": "https://calderwire.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "2a9832403336584fd46ba922ea531723",
+        "title": "Fenbank weighs 25-year deal for community orchard",
+        "description": "The council will decide whether to transfer day-to-day care of the riverside nursery to a trust.",
+        "content": "A lease due before the town council this week would leave ownership of the land in public hands. Responsibility for fencing, insurance and the care of 143 fruit trees would pass to local volunteers. Under the agreement, a volunteer trust will care fo... [2906 chars]",
+        "url": "https://northwindow.example/2026/11/13/fenbank-weighs-25-year-deal-for-community-orchard",
+        "image": "https://northwindow.example/media/fenbank-weighs-25-year-deal-for-community-orchard.jpg",
+        "publishedAt": "2026-11-13T04:35:27Z",
+        "lang": "en",
+        "source": {
+          "id": "b348a6f987a1bcf321b5063305dd742e",
+          "name": "North Window",
+          "url": "https://northwindow.example",
+          "country": "ca"
+        }
+      }
+    ]
+  },
+  "offshore wind": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 877,
+    "articles": [
+      {
+        "id": "0f934e122214d2332e966940e6b5d328",
+        "title": "Kestrel Bank wins approval with a smaller footprint",
+        "description": "Developers dropped 14 turbines to win consent for an offshore wind project near nesting cliffs.",
+        "content": "After five years and three different layouts, the planning board has approved 48 turbines in the outer bay. A strip of open water will separate the nearest towers from the feeding grounds of a gannet colony. A consortium of three utilities first appl... [5378 chars]",
+        "url": "https://breakwaterjournal.example/2026/11/09/kestrel-bank-wins-approval-with-a-smaller-footprint",
+        "image": "https://breakwaterjournal.example/media/kestrel-bank-wins-approval-with-a-smaller-footprint.jpg",
+        "publishedAt": "2026-11-09T20:42:00Z",
+        "lang": "en",
+        "source": {
+          "id": "a99bb04b396c823df120184d871c0dd9",
+          "name": "Breakwater Journal",
+          "url": "https://breakwaterjournal.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "9ef0d81b237c18d596f7c1006f71eecd",
+        "title": "A lifeline for a yard that once built trawlers",
+        "description": "An offshore wind contract could bring 120 skilled jobs back to the north dock.",
+        "content": "The traveling crane at the old shipyard has moved only twice in a decade. On Monday a team arrived to measure the rails for a replacement capable of lifting steel sections for turbine foundations. On a clear day the tips of the blades will be visible... [4907 chars]",
+        "url": "https://thecedarbulletin.example/2026/11/09/a-lifeline-for-a-yard-that-once-built-trawlers",
+        "image": "https://thecedarbulletin.example/media/a-lifeline-for-a-yard-that-once-built-trawlers.jpg",
+        "publishedAt": "2026-11-09T19:16:00Z",
+        "lang": "en",
+        "source": {
+          "id": "04a93de532ee37695ea6b4009d47a6f7",
+          "name": "The Cedar Bulletin",
+          "url": "https://thecedarbulletin.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "7df4a82b88f9d5b1f0cff938dddb1ba6",
+        "title": "Fishing families say map leaves no room to turn",
+        "description": "Skippers fear a narrow gap in the offshore wind development will be unusable in rough weather.",
+        "content": "On a chart the corridor looks generous. From the wheelhouse of a boat trailing two long lines of pots, the margin on either side looks rather different, says third-generation skipper Nina Grey. The project needs separate permits for the turbines at s... [5806 chars]",
+        "url": "https://thepublicbench.example/2026/11/09/fishing-families-say-map-leaves-no-room-to-turn",
+        "image": "https://thepublicbench.example/media/fishing-families-say-map-leaves-no-room-to-turn.jpg",
+        "publishedAt": "2026-11-09T18:12:00Z",
+        "lang": "en",
+        "source": {
+          "id": "7b60f02e2d0895916116105dd8531441",
+          "name": "The Public Bench",
+          "url": "https://thepublicbench.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "307cbfa88d5560bca68bc05c33c56623",
+        "title": "The long wait for a plug on shore",
+        "description": "Grid delays could leave the Kestrel Bank offshore wind project ready years before the network can take its power.",
+        "content": "The first turbines could be turning by 2030. The earliest firm offer of a connection at the mainland substation is dated October 2032, according to correspondence filed with the planning board. The Kestrel Bank offshore wind project will occupy a str... [1133 chars]",
+        "url": "https://civicledger.example/2026/11/09/the-long-wait-for-a-plug-on-shore",
+        "image": "https://civicledger.example/media/the-long-wait-for-a-plug-on-shore.jpg",
+        "publishedAt": "2026-11-09T17:23:00Z",
+        "lang": "en",
+        "source": {
+          "id": "50cadefae22b7b5891158c109f4e9b5b",
+          "name": "Civic Ledger",
+          "url": "https://civicledger.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "de9cbe84b4076f6c13d345ed705a780e",
+        "title": "Divers find a timber wreck along proposed cable route",
+        "description": "A survey for the offshore wind project has turned up the ribs of a wooden ship in nine meters of water.",
+        "content": "A dark line on a sonar image sent two archaeologists over the side of a survey vessel in August. Beneath a thin layer of sand they found oak frames, iron bolts and the base of a stoneware jug. Its developers have agreed to a second round of consultat... [5367 chars]",
+        "url": "https://watershedpost.example/2026/11/09/divers-find-a-timber-wreck-along-proposed-cable-route",
+        "image": "https://watershedpost.example/media/divers-find-a-timber-wreck-along-proposed-cable-route.jpg",
+        "publishedAt": "2026-11-09T16:54:00Z",
+        "lang": "en",
+        "source": {
+          "id": "f01bfb4902583fe2c4f65e64876be061",
+          "name": "Watershed Post",
+          "url": "https://watershedpost.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "b6d131a47a02c0debcc55c015d0ee4f1",
+        "title": "Coastal villages to share £600,000 a year",
+        "description": "Payments from the Kestrel Bank offshore wind fund will start when the first turbine exports power.",
+        "content": "Village halls, youth groups and local transport schemes will be eligible for grants under an agreement signed at the harbor office. A panel of residents will decide how the money is divided each year. A consortium of three utilities first applied for... [5171 chars]",
+        "url": "https://northwindow.example/2026/11/09/coastal-villages-to-share-600-000-a-year",
+        "image": "https://northwindow.example/media/coastal-villages-to-share-600-000-a-year.jpg",
+        "publishedAt": "2026-11-09T15:59:00Z",
+        "lang": "en",
+        "source": {
+          "id": "b348a6f987a1bcf321b5063305dd742e",
+          "name": "North Window",
+          "url": "https://northwindow.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "d71c154c2e9b02b5a4d8c4394d7770af",
+        "title": "Bird counts reshape offshore wind plans",
+        "description": "A two-year survey placed the busiest feeding area outside an earlier conservation boundary.",
+        "content": "Small tracking devices attached to breeding gannets showed that the birds repeatedly returned to a bank north of the lighthouse. The developers have withdrawn the entire northern row of turbines. On a clear day the tips of the blades will be visible ... [2219 chars]",
+        "url": "https://fairweatherradio.example/2026/11/09/bird-counts-reshape-offshore-wind-plans",
+        "image": "https://fairweatherradio.example/media/bird-counts-reshape-offshore-wind-plans.jpg",
+        "publishedAt": "2026-11-09T14:31:00Z",
+        "lang": "en",
+        "source": {
+          "id": "56c92ec6473c0421eb28bdbd1b494184",
+          "name": "Fairweather Radio",
+          "url": "https://fairweatherradio.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "2e471abcac86913c8c174ec9ded4d184",
+        "title": "How much power will Kestrel Bank actually deliver?",
+        "description": "The headline capacity of an offshore wind farm tells only part of the story.",
+        "content": "Multiply the number of machines by the rating on each one and the answer is 720 megawatts. How often the project delivers that much will depend on the weather and the availability of the transmission line. The project needs separate permits for the t... [1783 chars]",
+        "url": "https://thenarrowgauge.example/2026/11/09/how-much-power-will-kestrel-bank-actually-deliver",
+        "image": "https://thenarrowgauge.example/media/how-much-power-will-kestrel-bank-actually-deliver.jpg",
+        "publishedAt": "2026-11-09T11:35:00Z",
+        "lang": "en",
+        "source": {
+          "id": "259f01afc7b9aad6651c35b131700809",
+          "name": "The Narrow Gauge",
+          "url": "https://thenarrowgauge.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "8dc58a0e3e674fb38df94a3d22b7550b",
+        "title": "Another summer of roadworks for Bay End?",
+        "description": "A cable trench for the offshore wind farm could run beneath the town’s only shopping street.",
+        "content": "Shopkeepers who endured a season of broken pavement for a water main replacement have asked for the power cable to follow the disused railway instead. Engineers say both routes remain under consideration. The Kestrel Bank offshore wind project will o... [5584 chars]",
+        "url": "https://paperquay.example/2026/11/09/another-summer-of-roadworks-for-bay-end",
+        "image": "https://paperquay.example/media/another-summer-of-roadworks-for-bay-end.jpg",
+        "publishedAt": "2026-11-09T10:01:00Z",
+        "lang": "en",
+        "source": {
+          "id": "62616912475311f67c8c0ef372a84004",
+          "name": "Paper Quay",
+          "url": "https://paperquay.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "440a676ad8ccec3c834147cd3c15a40e",
+        "title": "Planning board reconvenes on Kestrel Bank",
+        "description": "A decision on the revised offshore wind proposal is expected this afternoon.",
+        "content": "Members of the regional planning board boarded a launch at first light to view the proposed site from the water. Their final public session begins at two in the old customs house on the quay. Its developers have agreed to a second round of consultati... [4779 chars]",
+        "url": "https://calderwire.example/2026/11/09/planning-board-reconvenes-on-kestrel-bank",
+        "image": "https://calderwire.example/media/planning-board-reconvenes-on-kestrel-bank.jpg",
+        "publishedAt": "2026-11-09T09:12:00Z",
+        "lang": "en",
+        "source": {
+          "id": "9aa3be634547e6e9b3f320a008cfc462",
+          "name": "Calder Wire",
+          "url": "https://calderwire.example",
+          "country": "gb"
+        }
+      }
+    ]
+  },
+  "public pool": {
+    "information": {
+      "realTimeArticles": {
+        "message": "On the Free plan, articles arrive with a 12-hour delay. Paid plans return them in real time: https://gnews.io/pricing"
+      }
+    },
+    "totalArticles": 234,
+    "articles": [
+      {
+        "id": "43890546f3ca157ea4f94ea9ae56c20f",
+        "title": "At last, a splash on Finch Avenue",
+        "description": "The neighborhood public pool reopened after nine months of repairs with a free morning swim.",
+        "content": "First through the door was 82-year-old Lila Ross, carrying the same striped towel she had brought to opening day in 1974. She picked the lane by the windows and set off at an easy backstroke. The six-lane building is the only indoor swimming facility... [2198 chars]",
+        "url": "https://paperquay.example/2026/11/05/at-last-a-splash-on-finch-avenue",
+        "image": "https://paperquay.example/media/at-last-a-splash-on-finch-avenue.jpg",
+        "publishedAt": "2026-11-05T16:23:00Z",
+        "lang": "en",
+        "source": {
+          "id": "62616912475311f67c8c0ef372a84004",
+          "name": "Paper Quay",
+          "url": "https://paperquay.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "fcc2d3aca2d66e7f886d70d8caadae9d",
+        "title": "A $6 swim is a steep price for a public pool",
+        "description": "A family of five will pay $24 for a visit under a fee schedule approved during the closure.",
+        "content": "The paint is fresh, the roof is sound and the price of an adult swim has doubled. For families who used to spend three afternoons a week here in summer, the last of those changes may prove decisive. While the roof was under repair the nearest alterna... [6795 chars]",
+        "url": "https://thecedarbulletin.example/2026/11/05/a-6-swim-is-a-steep-price-for-a-public-pool",
+        "image": "https://thecedarbulletin.example/media/a-6-swim-is-a-steep-price-for-a-public-pool.jpg",
+        "publishedAt": "2026-11-05T15:37:00Z",
+        "lang": "en",
+        "source": {
+          "id": "04a93de532ee37695ea6b4009d47a6f7",
+          "name": "The Cedar Bulletin",
+          "url": "https://thecedarbulletin.example",
+          "country": "us"
+        }
+      },
+      {
+        "id": "d69370513042bc50cd146b111c16feb6",
+        "title": "New lift gives Finch Avenue swimmers an independent way into the water",
+        "description": "A disability group helped test two designs before the city reopened its public pool.",
+        "content": "A button at the edge of the deck lowers a seat into the shallow end. For swimmers who once had to ask a lifeguard to fetch a key and work a hand crank, the difference is a private moment. Over a quarter of a million swimmers passed through the doors ... [4215 chars]",
+        "url": "https://mooringnews.example/2026/11/05/new-lift-gives-finch-avenue-swimmers-an-independent-way-into-the-water",
+        "image": "https://mooringnews.example/media/new-lift-gives-finch-avenue-swimmers-an-independent-way-into-the-water.jpg",
+        "publishedAt": "2026-11-05T13:46:25Z",
+        "lang": "en",
+        "source": {
+          "id": "cd3e5d4e3415419cb4c728df039ba6ec",
+          "name": "Mooring News",
+          "url": "https://mooringnews.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "f161b9919c7543bf397f5261f37d0d06",
+        "title": "School district books 400 lessons in a week",
+        "description": "A backlog of children waiting to learn to swim is filling the public pool calendar.",
+        "content": "By lunchtime on the first day of bookings every weekday slot before noon had gone. Schools will send the oldest children first, giving them a chance to finish the course before they leave primary school. The public pool on Finch Avenue closed in Febr... [883 chars]",
+        "url": "https://watershedpost.example/2026/11/05/school-district-books-400-lessons-in-a-week",
+        "image": "https://watershedpost.example/media/school-district-books-400-lessons-in-a-week.jpg",
+        "publishedAt": "2026-11-05T11:10:25Z",
+        "lang": "en",
+        "source": {
+          "id": "f01bfb4902583fe2c4f65e64876be061",
+          "name": "Watershed Post",
+          "url": "https://watershedpost.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "fd6e7c4b902569430f87c00da9b54b80",
+        "title": "Saturday evening swims still out of reach",
+        "description": "A shortage of qualified guards will keep the public pool closed after four on weekends.",
+        "content": "The building is ready and the water is warm. What the recreation department still needs is a second team of guards willing to work the weekend shift, a vacancy it has advertised since July. A joint grant from the city and the recreation trust paid fo... [1637 chars]",
+        "url": "https://civicledger.example/2026/11/05/saturday-evening-swims-still-out-of-reach",
+        "image": "https://civicledger.example/media/saturday-evening-swims-still-out-of-reach.jpg",
+        "publishedAt": "2026-11-05T09:43:25Z",
+        "lang": "en",
+        "source": {
+          "id": "50cadefae22b7b5891158c109f4e9b5b",
+          "name": "Civic Ledger",
+          "url": "https://civicledger.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "8d812fe7dc5af70cd852fb050c0e5251",
+        "title": "An old roof yields a small piece of neighborhood history",
+        "description": "Workers restoring the public pool found a signed photograph tucked above the diving platform.",
+        "content": "The picture shows a dozen teenagers in matching caps grinning at a camera beside a brand-new springboard. Four have already come forward to put names to faces since the city displayed it in the lobby. The six-lane building is the only indoor swimming... [798 chars]",
+        "url": "https://semaphoreworld.example/2026/11/05/an-old-roof-yields-a-small-piece-of-neighborhood-history",
+        "image": "https://semaphoreworld.example/media/an-old-roof-yields-a-small-piece-of-neighborhood-history.jpg",
+        "publishedAt": "2026-11-05T07:22:25Z",
+        "lang": "en",
+        "source": {
+          "id": "87707e95f945d5f8f27c1e893356a5df",
+          "name": "Semaphore World",
+          "url": "https://semaphoreworld.example",
+          "country": "au"
+        }
+      },
+      {
+        "id": "4da82972d527cc04a187b190e870b0d4",
+        "title": "City releases final bill for Finch Avenue repairs",
+        "description": "The public pool renovation came in $86,000 below the approved budget.",
+        "content": "Contractors were able to save two of the original steel beams after testing showed the corrosion was confined to the outer plates. The savings will return to the city’s recreation reserve. While the roof was under repair the nearest alternative was a... [4800 chars]",
+        "url": "https://thenarrowgauge.example/2026/11/05/city-releases-final-bill-for-finch-avenue-repairs",
+        "image": "https://thenarrowgauge.example/media/city-releases-final-bill-for-finch-avenue-repairs.jpg",
+        "publishedAt": "2026-11-05T05:07:25Z",
+        "lang": "en",
+        "source": {
+          "id": "259f01afc7b9aad6651c35b131700809",
+          "name": "The Narrow Gauge",
+          "url": "https://thenarrowgauge.example",
+          "country": "gb"
+        }
+      },
+      {
+        "id": "aae367e100cbd2d2a8fd1b959c9389c8",
+        "title": "The best seat in the house is still a wooden bench",
+        "description": "Parents won a campaign to keep the viewing gallery at the renovated public pool.",
+        "content": "An early drawing showed a row of vending machines where generations of grandparents had sat through swimming lessons. More than 700 signatures later, the bench is back with a coat of marine varnish. Over a quarter of a million swimmers passed through... [2071 chars]",
+        "url": "https://fairweatherradio.example/2026/11/05/the-best-seat-in-the-house-is-still-a-wooden-bench",
+        "image": "https://fairweatherradio.example/media/the-best-seat-in-the-house-is-still-a-wooden-bench.jpg",
+        "publishedAt": "2026-11-05T02:42:27Z",
+        "lang": "en",
+        "source": {
+          "id": "56c92ec6473c0421eb28bdbd1b494184",
+          "name": "Fairweather Radio",
+          "url": "https://fairweatherradio.example",
+          "country": "ca"
+        }
+      },
+      {
+        "id": "ade1c70b8399baf930d0820be268b337",
+        "title": "Finch Avenue gets the all-clear",
+        "description": "Inspectors signed off on the public pool after a final check of the ventilation system.",
+        "content": "A certificate posted at the entrance on Wednesday clears the last administrative hurdle for reopening. The city plans to admit 80 swimmers at a time for the first week while staff test the new booking system. The public pool on Finch Avenue closed in... [5886 chars]",
+        "url": "https://breakwaterjournal.example/2026/11/05/finch-avenue-gets-the-all-clear",
+        "image": "https://breakwaterjournal.example/media/finch-avenue-gets-the-all-clear.jpg",
+        "publishedAt": "2026-11-05T00:13:27Z",
+        "lang": "en",
+        "source": {
+          "id": "a99bb04b396c823df120184d871c0dd9",
+          "name": "Breakwater Journal",
+          "url": "https://breakwaterjournal.example",
+          "country": "ie"
+        }
+      },
+      {
+        "id": "610a3e1f818551035139671269f7fdc1",
+        "title": "A quiet rehearsal before the crowds arrive",
+        "description": "Staff and volunteers put the renovated public pool through its paces ahead of opening day.",
+        "content": "Forty volunteers were asked to arrive with wet towels, loose change and a willingness to get lost. By the end of the morning the manager had ordered bigger signs for the lockers and a second mat for the lobby. A joint grant from the city and the recr... [6489 chars]",
+        "url": "https://theswitchyard.example/2026/11/04/a-quiet-rehearsal-before-the-crowds-arrive",
+        "image": "https://theswitchyard.example/media/a-quiet-rehearsal-before-the-crowds-arrive.jpg",
+        "publishedAt": "2026-11-04T22:19:11Z",
+        "lang": "en",
+        "source": {
+          "id": "21bb43a134adfa3ef292f36946b95c25",
+          "name": "The Switchyard",
+          "url": "https://theswitchyard.example",
+          "country": "us"
+        }
+      }
+    ]
+  }
+}
