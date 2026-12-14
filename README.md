@@ -6,7 +6,7 @@ Angle searches GNews, summarizes each article and labels the news it reports as 
 
 1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and start PostgreSQL with an empty database.
 2. Copy `.env.example` to `.env`. Add your GNews and OpenAI keys and the PostgreSQL connection URL.
-3. Run `uv run reflex run` and open [localhost:3000](http://localhost:3000). Angle creates the table on startup.
+3. Run `uv run reflex run` and open [localhost:3000](http://localhost:3000). Angle creates the tables on startup.
 
 Type a query and press Enter or click the arrow to fetch up to ten articles in English. Open **Past analyses** to see saved results.
 
@@ -16,7 +16,7 @@ Editing [prompts.toml](prompts.toml) affects new analyses only. Searches reuse s
 
 ## Search API
 
-Try it at [localhost:8000/docs](http://localhost:8000/docs). Search history is shared by everyone using the app.
+Try it at [localhost:8000/docs](http://localhost:8000/docs). Searches made through the API are shared across users. The current Reflex page still analyzes the whole batch and doesn't record search terms.
 
 | Request | What happens |
 | --- | --- |

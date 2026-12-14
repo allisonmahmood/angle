@@ -2,8 +2,8 @@ from contextlib import asynccontextmanager
 from typing import Annotated
 
 from fastapi import FastAPI, HTTPException, Query
-from gnews_io import GNews
-from openai import OpenAI
+from gnews_io import BadRequestError, GNews, GNewsError, QuotaExceededError
+from openai import OpenAI, OpenAIError
 
 from . import db
 from .analysis import Analysis, analyze
@@ -24,7 +24,14 @@ def create_search(query: str) -> Search:
     query = query.strip()
     if not 1 <= len(query) <= 200:
         raise HTTPException(422, "Enter a search term of 1 to 200 characters.")
-    page = GNews(max_retries=0).search(query, lang="en", max=10)
+    try:
+        page = GNews(max_retries=0).search(query, lang="en", max=10)
+    except BadRequestError as error:
+        raise HTTPException(400, "GNews couldn't parse this search.") from error
+    except QuotaExceededError as error:
+        raise HTTPException(429, "The daily GNews search limit has been reached.") from error
+    except GNewsError as error:
+        raise HTTPException(502, "GNews is unavailable. Try again later.") from error
     search_id = db.save_search(query, page.articles)
     return get_search(search_id)
 
@@ -32,7 +39,7 @@ def create_search(query: str) -> Search:
 @api.get("/api/searches")
 def recent_searches(
     limit: Annotated[int, Query(ge=1, le=50)] = 5,
-    before: Annotated[int | None, Query(gt=0)] = None,
+    before: Annotated[int | None, Query(gt=0, le=2**63 - 1)] = None,
 ) -> SearchPage:
     return db.recent_searches(limit, before)
 
@@ -54,8 +61,11 @@ def analyze_result(result_id: int) -> Analysis:
         if result.analysis is not None:
             return result.analysis
 
-        with OpenAI() as client:
-            analysis = analyze(client, result.article)
+        try:
+            with OpenAI() as client:
+                analysis = analyze(client, result.article)
+        except (OpenAIError, ValueError) as error:
+            raise HTTPException(502, "Luna couldn't analyze this article. Try again.") from error
         db.save(conn, analysis)
         return analysis
 

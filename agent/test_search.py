@@ -9,7 +9,7 @@ from uuid import uuid4
 
 import psycopg
 from fastapi.testclient import TestClient
-from gnews_io import ArticlesResponse
+from gnews_io import ArticlesResponse, QuotaExceededError
 from psycopg.conninfo import make_conninfo
 
 from angle.api import api
@@ -86,7 +86,16 @@ class SearchTests(unittest.TestCase):
     def test_invalid_requests_use_no_quota(self):
         self.assertEqual(self.http.post("/api/searches?query=%20").status_code, 422)
         self.assertEqual(self.http.get("/api/searches?limit=0").status_code, 422)
+        self.assertEqual(self.http.get(f"/api/searches?before={2**63}").status_code, 422)
         self.assertEqual(self.http.get("/api/searches/999").status_code, 404)
         self.assertEqual(self.http.post("/api/results/999/analysis").status_code, 404)
         self.news.assert_not_called()
+        self.openai.assert_not_called()
+
+    def test_quota_error_leaves_history_available(self):
+        page = self.search()
+        self.news.side_effect = QuotaExceededError("Limit reached")
+        self.assertEqual(self.http.post("/api/searches?query=another").status_code, 429)
+        self.assertEqual(self.http.get(f"/api/searches/{page['id']}").json(), page)
+        self.assertEqual(len(self.http.get("/api/searches").json()["searches"]), 1)
         self.openai.assert_not_called()
