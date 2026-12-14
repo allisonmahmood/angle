@@ -45,6 +45,8 @@ Research, planning documents, scratch work and other temporary stuff live outsid
 
 # Reviews
 
+Include screenshots of the working app in every UI pull request. Show the affected states on desktop and mobile.
+
 Unlike most of my other projects, we don't have automated review bots on GitHub here. We'll handle reviews ourselves.
 
 When preparing a PR for review, use the following agents.

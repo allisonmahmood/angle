@@ -2,27 +2,25 @@ import asyncio
 
 import reflex as rx
 
+from . import ui
 from .analysis import Analysis
 from .api import api, history, search
 
 
 class State(rx.State):
-    query: str = ""
     results: list[Analysis] = []
     busy: bool = False
     message: str = ""
 
     @rx.event
-    def set_query(self, value: str):
-        self.query = value
-
-    @rx.event
-    async def load(self):
+    async def show_history(self):
         self.results = await asyncio.to_thread(history)
+        self.message = "Past analyses loaded." if self.results else "No past analyses yet."
+        return rx.set_value("query", "")
 
     @rx.event
-    async def submit(self):
-        query = self.query.strip()
+    async def submit(self, form: dict[str, str]):
+        query = form["query"].strip()
         if not query or self.busy:
             return
 
@@ -30,43 +28,28 @@ class State(rx.State):
         self.message = ""
         yield
         try:
-            matches = await asyncio.to_thread(search, query)
-            ids = {item.article_id for item in matches}
-            self.results = matches + [old for old in self.results if old.article_id not in ids]
-            if not matches:
-                self.message = "No articles found."
+            self.results = await asyncio.to_thread(search, query)
+            self.message = "Search results loaded." if self.results else "No articles found."
         finally:
             self.busy = False
 
 
-def result(item: Analysis) -> rx.Component:
-    return rx.vstack(
-        rx.link(item.title, href=item.url, is_external=True),
-        rx.text(item.summary),
-        rx.text(item.source, " · ", item.sentiment),
-        rx.divider(),
-        spacing="1",
-    )
-
-
 def index() -> rx.Component:
-    return rx.container(
-        rx.vstack(
-            rx.heading("Angle"),
-            rx.hstack(
-                rx.input(placeholder="Search news", on_change=State.set_query, flex="1"),
-                rx.button("Search", on_click=State.submit, disabled=State.busy),
-                width="100%",
-            ),
-            rx.cond(State.busy, rx.text("Analyzing…"), rx.text(State.message)),
-            rx.foreach(State.results, result),
-            align="stretch",
-            spacing="4",
+    has_results = State.results.length() > 0
+    past = ui.history_button(State.show_history, State.busy)
+    return rx.el.main(
+        rx.el.header(ui.wordmark(), rx.cond(has_results, past)),
+        ui.search_bar(State.submit, State.busy),
+        rx.cond(~has_results, past),
+        rx.el.p(
+            rx.cond(State.busy, "Analyzing…", State.message),
+            role="status",
+            class_name=rx.cond(has_results & ~State.busy, "sr-only", ""),
         ),
-        size="2",
-        padding="2em",
+        rx.foreach(State.results, ui.result),
+        class_name=rx.cond(has_results, "reader", "reader home"),
     )
 
 
-app = rx.App(api_transformer=api)
-app.add_page(index, on_load=State.load)
+app = rx.App(api_transformer=api, stylesheets=["/reader.css"])
+app.add_page(index, title="Angle")

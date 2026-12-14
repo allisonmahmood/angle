@@ -1,0 +1,116 @@
+/* Returning visitors may have a dark theme saved by Reflex. */
+.radix-themes {
+  background: white;
+  color-scheme: light;
+}
+
+.reader {
+  --ink: #171c26;
+  --secondary: #535e70;
+  --muted: #687281;
+  --line: #e4e6eb;
+  --blue: #2855d2;
+
+  width: min(42rem, 100% - 2.5rem);
+  margin: auto;
+  padding: 2rem 0;
+  color: var(--ink);
+  font: 1rem/1.5 "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.reader header { display: flex; justify-content: space-between; align-items: center; }
+.home header { justify-content: center; }
+
+.reader.home {
+  min-height: 100svh;
+  max-width: 31rem;
+  align-content: center;
+  padding-bottom: 10svh;
+  text-align: center;
+}
+
+.wordmark, .search-bar, .history, .byline, .sentiment {
+  display: flex;
+  align-items: center;
+}
+
+.reader .wordmark {
+  gap: .3em;
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.06em;
+}
+
+.wordmark img { width: 1em; }
+.home .wordmark {
+  font-size: clamp(2.4rem, 8vw, 2.9rem);
+}
+
+.reader .history {
+  gap: .5rem;
+  min-height: 44px;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.home .history {
+  margin: .75rem auto 0;
+}
+
+.reader button { cursor: pointer; }
+.reader button:disabled { opacity: .6; cursor: not-allowed; }
+.reader button:focus-visible, .reader a:focus-visible, .search-bar:focus-within {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.search-bar {
+  margin-top: 1.25rem;
+  padding: .3rem .3rem .3rem 1.2rem;
+  gap: .8rem;
+  border: 1px solid #8793a7;
+  border-radius: 2rem;
+  color: var(--muted);
+}
+
+.home .search-bar { margin-top: 2rem; }
+.search-bar input { flex: 1; min-width: 0; color: var(--ink); outline: none; }
+.search-bar input::placeholder { color: var(--muted); }
+.search-bar button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: white;
+}
+
+.search-bar button:hover { background: #2045ab; }
+.reader [role="status"]:not(:empty) { margin-top: 1rem; color: var(--secondary); }
+
+.reader article { padding: 1.75rem 0; overflow-wrap: anywhere; }
+.reader article + article { border-top: 1px solid var(--line); }
+.byline { gap: .875rem; font-size: .875rem; }
+.sentiment { flex: none; gap: .5rem; font-size: .8125rem; color: var(--secondary); text-transform: capitalize; }
+.sentiment::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #8793a7;
+}
+
+.sentiment.positive::before { background: #18845f; }
+.sentiment.negative::before { background: #d45439; }
+
+.reader article h2 {
+  margin: .5rem 0;
+  font: bold clamp(1.375rem, 4vw, 1.625rem)/1.2 Georgia, "Times New Roman", serif;
+  letter-spacing: -.025em;
+}
+
+.reader article h2 svg { display: inline; margin-left: .3em; color: var(--muted); }
+.reader a:hover, .history:hover { color: var(--blue); }
+.reader article p { color: var(--secondary); line-height: 1.55; }
