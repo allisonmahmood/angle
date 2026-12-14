@@ -1,13 +1,27 @@
 from contextlib import asynccontextmanager
 from typing import Annotated
 
-from fastapi import FastAPI, HTTPException, Query
+import psycopg
+from fastapi import FastAPI, HTTPException, Path, Query, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import JSONResponse
 from gnews_io import BadRequestError, GNews, GNewsError, QuotaExceededError
 from openai import OpenAI, OpenAIError
+from pydantic import BaseModel
 
 from . import db
 from .analysis import Analysis, analyze
-from .models import Search, SearchPage
+from .models import AnalysisPage, Search, SearchPage
+
+Limit = Annotated[int, Query(ge=1, le=50)]
+Before = Annotated[int | None, Query(gt=0, le=2**63 - 1)]
+RowId = Annotated[int, Path(gt=0, le=2**63 - 1)]
+
+QUERY_ERROR = "Enter a search term of 1 to 200 characters."
+
+
+class ErrorResponse(BaseModel):
+    detail: str
 
 
 @asynccontextmanager
@@ -16,14 +30,33 @@ async def lifespan(app: FastAPI):
     yield
 
 
-api = FastAPI(title="Angle", lifespan=lifespan)
+ERROR = {"model": ErrorResponse}
+api = FastAPI(title="Angle", lifespan=lifespan, responses={422: ERROR})
 
 
-@api.post("/api/searches", status_code=201)
+@api.exception_handler(RequestValidationError)
+async def validation_error(request: Request, error: RequestValidationError):
+    # FastAPI's default response includes the raw input for each invalid field.
+    field = error.errors()[0]["loc"][-1]
+    messages = {
+        "query": QUERY_ERROR,
+        "limit": "limit must be an integer from 1 to 50.",
+        "before": "before must be a positive integer cursor.",
+        "search_id": "search_id must be a positive integer.",
+        "result_id": "result_id must be a positive integer.",
+    }
+    return JSONResponse(
+        {"detail": messages.get(field, "Invalid request.")}, status_code=422
+    )
+
+
+@api.post(
+    "/api/searches", status_code=201, responses={400: ERROR, 429: ERROR, 502: ERROR}
+)
 def create_search(query: str) -> Search:
     query = query.strip()
-    if not 1 <= len(query) <= 200:
-        raise HTTPException(422, "Enter a search term of 1 to 200 characters.")
+    if not 1 <= len(query) <= 200 or "\x00" in query:
+        raise HTTPException(422, QUERY_ERROR)
     try:
         page = GNews(max_retries=0).search(query, lang="en", max=10)
     except BadRequestError as error:
@@ -39,23 +72,20 @@ def create_search(query: str) -> Search:
 
 
 @api.get("/api/searches")
-def recent_searches(
-    limit: Annotated[int, Query(ge=1, le=50)] = 5,
-    before: Annotated[int | None, Query(gt=0, le=2**63 - 1)] = None,
-) -> SearchPage:
+def recent_searches(limit: Limit = 5, before: Before = None) -> SearchPage:
     return db.recent_searches(limit, before)
 
 
-@api.get("/api/searches/{search_id}")
-def get_search(search_id: int) -> Search:
+@api.get("/api/searches/{search_id}", responses={404: ERROR})
+def get_search(search_id: RowId) -> Search:
     search = db.get_search(search_id)
     if search is None:
         raise HTTPException(404, "Search not found.")
     return search
 
 
-@api.post("/api/results/{result_id}/analysis")
-def analyze_result(result_id: int) -> Analysis:
+@api.post("/api/results/{result_id}/analysis", responses={404: ERROR, 502: ERROR})
+def analyze_result(result_id: RowId) -> Analysis:
     with db.connect() as conn:
         result = db.lock_result(conn, result_id)
         if result is None:
@@ -74,6 +104,9 @@ def analyze_result(result_id: int) -> Analysis:
         return analysis
 
 
-@api.get("/api/analyses")
-def history() -> list[Analysis]:
-    return db.history()
+@api.get("/api/analyses", responses={503: ERROR})
+def history(limit: Limit = 5, before: Before = None) -> AnalysisPage:
+    try:
+        return db.history(limit, before)
+    except psycopg.Error as error:
+        raise HTTPException(503, "Couldn't load past analyses. Try again.") from error

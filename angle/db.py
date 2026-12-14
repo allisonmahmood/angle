@@ -7,7 +7,7 @@ from psycopg.types.json import Jsonb
 from pydantic import TypeAdapter
 
 from .analysis import Analysis
-from .models import RecentSearch, Search, SearchPage, SearchResult
+from .models import AnalysisPage, RecentSearch, Search, SearchPage, SearchResult
 
 ARTICLE = TypeAdapter(Article)
 
@@ -28,6 +28,12 @@ def initialize():
                 sentiment text NOT NULL,
                 created_at timestamptz NOT NULL DEFAULT now()
             );
+
+            -- Existing analyses also need a numeric cursor. Keep created_at as the
+            -- primary sort key since old rows receive IDs in storage order.
+            ALTER TABLE analyses ADD COLUMN IF NOT EXISTS id bigint GENERATED ALWAYS AS IDENTITY;
+            CREATE UNIQUE INDEX IF NOT EXISTS analyses_by_id ON analyses (id);
+            CREATE INDEX IF NOT EXISTS analyses_by_date ON analyses (created_at, id);
 
             CREATE TABLE IF NOT EXISTS searches (
                 id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -131,16 +137,26 @@ def lock_result(db: psycopg.Connection, result_id: int) -> SearchResult | None:
     )
 
 
-def history() -> list[Analysis]:
+def history(limit: int, before: int | None) -> AnalysisPage:
     with connect() as db:
-        return (
-            db.cursor(row_factory=class_row(Analysis))
-            .execute("""
-            SELECT article_id, title, source, url, summary, sentiment
-            FROM analyses ORDER BY created_at DESC
-        """)
+        rows = (
+            db.cursor(row_factory=dict_row)
+            .execute(
+                """
+            SELECT id, article_id, title, source, url, summary, sentiment
+            FROM analyses
+            WHERE %(before)s::bigint IS NULL OR (created_at, id) < (
+                SELECT created_at, id FROM analyses WHERE id = %(before)s
+            )
+            ORDER BY created_at DESC, id DESC LIMIT %(count)s
+        """,
+                {"before": before, "count": limit + 1},
+            )
             .fetchall()
         )
+    analyses = [Analysis(**row) for row in rows[:limit]]
+    next_before = rows[limit - 1]["id"] if len(rows) > limit else None
+    return AnalysisPage(analyses=analyses, next_before=next_before)
 
 
 def save(db: psycopg.Connection, result: Analysis):

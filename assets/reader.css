@@ -137,7 +137,7 @@
 .recent button span { flex: 1; overflow-wrap: anywhere; }
 .recent button svg, .recent time { flex: none; }
 .recent time { font-size: .8125rem; }
-.recent .more { color: var(--blue); width: fit-content; }
+.reader .more { color: var(--blue); width: fit-content; min-height: 44px; font-size: .9rem; }
 .recent button:hover { color: var(--blue); }
 
 /* Stretch Analyze over the article and keep the publisher link above it. */

@@ -10,7 +10,7 @@ Search GNews and pick the articles you want Luna to summarize and label as posit
 
 Type a query and press Enter or click the arrow to fetch up to ten articles in English. Each new result shows the description from GNews. Click the article or **Analyze** to replace the description with a summary and sentiment.
 
-Click the Angle logo to return home. Reopen a recent search without spending API quota, or choose **Show more** to see older searches. **Past analyses** lists every saved analysis. Everyone using the app shares the same history.
+Click the Angle logo to return home. Reopen a recent search without spending API quota, or choose **Past analyses** to read saved summaries. Both lists show five entries at a time. Choose **Show more** for older entries. Everyone using the app shares the same history.
 
 Each new analysis uses one GPT-6 Luna Responses call for the summary and one Decisions call for sentiment. Both read the headline, description, and available excerpt.
 
@@ -24,9 +24,15 @@ Try it at [localhost:8000/docs](http://localhost:8000/docs). The Reflex page cal
 | --- | --- |
 | `POST /api/searches?query=night%20train` | Make one GNews request and save the term and up to ten results in order. Each result includes a `result_id`, the article and any existing analysis. |
 | `POST /api/results/{result_id}/analysis` | Analyze the selected article or return its saved analysis. |
-| `GET /api/searches` | List the five most recent searches. Pass `next_before` as `before` to get older searches. A null cursor means there are no more pages. |
+| `GET /api/searches` | List recent searches in `searches`. |
 | `GET /api/searches/{search_id}` | Reopen a search with its saved articles and analyses without using API quota. |
-| `GET /api/analyses` | List saved analyses, including those from before Angle recorded search terms. |
+| `GET /api/analyses` | List saved analyses in `analyses`, including those from before Angle recorded search terms. |
+
+Both lists return an object with the entries, newest first, and a `next_before` cursor. Set `limit` to 1–50 entries (default 5). Pass the cursor back as `before` on the same endpoint, for example `GET /api/analyses?limit=5&before=42`. Stop when `next_before` is `null`.
+
+On startup, Angle assigns numeric IDs to existing analyses. It uses these IDs to break ties between analyses saved at the same time.
+
+Invalid parameters return HTTP 422. Validation errors and other handled API errors use the same JSON shape, with a single message and no submitted values. For example, `GET /api/analyses?limit=0` returns `{"detail":"limit must be an integer from 1 to 50."}`.
 
 ## Python tooling
 

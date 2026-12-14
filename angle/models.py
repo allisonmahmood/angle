@@ -25,3 +25,8 @@ class Search(RecentSearch):
 class SearchPage(BaseModel):
     searches: list[RecentSearch]
     next_before: int | None
+
+
+class AnalysisPage(BaseModel):
+    analyses: list[Analysis]
+    next_before: int | None
