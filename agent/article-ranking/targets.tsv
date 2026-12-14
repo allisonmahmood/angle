@@ -1,0 +1,46 @@
+query	picks	what_to_look_for
+Tesla	1 2	Two copies of the same missed investment story. No meaningful preference.
+British Foreign Office	2 3 4 5 6 8 9 10	The surveillance case or denial as the lead, separate from other incidents.
+inflation	3 5 6	A measured price change, quantified inflation forecast or actual policy response with inflation figures.
+Netflix	2 3	New rights or measurable platform performance, with a specific outcome for Netflix.
+Champions League	1 4	Assume European soccer. A direct story about the competition or standings, not a domestic fixture.
+coffee prices	1	Price record and what drove it.
+minimum wage	1	New wage and the decision behind it.
+interest rates	5	Actual rate decision and outlook.
+airline fees	4	The new carry-on charge itself.
+tech layoffs	4	Scale of the announced cuts.
+housing market	3 7	Broad movement in sales or regional market trends.
+grocery prices	5 6	Scale of cuts or food price index.
+energy bills	5	Regulator's decision and size of the increase.
+four-day week	3	Employer's decision following the trial.
+holiday shopping	2 3	Overall spending or sales results.
+night train	1 10	First departure or arrival.
+library fines	3 9	Policy change or number of readers reinstated.
+ferry strike	1	End of strike and resumed service.
+heat pumps	1 4	Trial outcome or council rollout decision.
+school meals	10	Universal free lunch program.
+dark skies	2	Decision on new lighting rules.
+flood gates	1 3 5	Outcome of the first test or closure.
+community orchard	1	Lease secured.
+offshore wind	1	Project approval and changes.
+public pool	1 9	Reopening or clearance to reopen.
+lunar rover	1 2	What happened on the traverse.
+solid state battery	1 4	Pilot deliveries and performance.
+quantum error correction	1 2	Research result itself.
+fusion reactor	1 3 4	Plasma gain or actual power balance.
+orbital debris	1 2	Collision or immediate danger to spacecraft.
+gene editing	1 3	Main trial findings.
+open weight AI	1 4	Model release.
+deep sea mining	1 2	Scale or measured impact of the trial.
+exoplanet atmosphere	1 3	Detection with uncertainty intact.
+neuromorphic chip	1 2 3	Chip launch or benchmark result.
+film festival	1 2	Top prize or overall festival result.
+marathon record	1 2	Record-breaking run.
+album release	1 2	Surprise drop or direct effect on streaming.
+art auction	1 3	Sale of the rediscovered painting.
+stadium concert	1 2	Chicago show or immediate impact on attendees.
+museum reopening	1 4 9	Reopening, entry policy or attendance.
+rugby final	1 6	Who won and what it meant.
+series finale	1 5	Conclusion or audience record.
+music awards	1	Overall nominations leaders.
+tennis retirement	1 5 6	Retirement announcement or its stated reason.
