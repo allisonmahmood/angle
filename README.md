@@ -1,6 +1,6 @@
 # Angle
 
-Angle searches GNews, summarizes each article and labels the news it reports as positive, neutral or negative. It saves results in PostgreSQL so you can scroll through past analyses and reuse them when the same article turns up again.
+Search GNews and pick the articles you want Luna to summarize and label as positive, neutral or negative. Angle saves searches, articles and analyses in PostgreSQL so you can pick up where you left off.
 
 ## Local setup
 
@@ -8,15 +8,17 @@ Angle searches GNews, summarizes each article and labels the news it reports as 
 2. Copy `.env.example` to `.env`. Add your GNews and OpenAI keys and the PostgreSQL connection URL.
 3. Run `uv run reflex run` and open [localhost:3000](http://localhost:3000). Angle creates the tables on startup.
 
-Type a query and press Enter or click the arrow to fetch up to ten articles in English. Open **Past analyses** to see saved results.
+Type a query and press Enter or click the arrow to fetch up to ten articles in English. Each new result shows the description from GNews. Click the article or **Analyze** to replace the description with a summary and sentiment.
 
-Each new article uses one GPT-6 Luna Responses call for the summary and one Decisions call for sentiment. Both read the headline, description, and available excerpt.
+Click the Angle logo to return home. Reopen a recent search without spending API quota, or choose **Show more** to see older searches. **Past analyses** lists every saved analysis. Everyone using the app shares the same history.
+
+Each new analysis uses one GPT-6 Luna Responses call for the summary and one Decisions call for sentiment. Both read the headline, description, and available excerpt.
 
 Editing [prompts.toml](prompts.toml) affects new analyses only. Searches reuse saved results, so you may see older labels for the writer’s tone alongside newer labels for the news itself. See the [prompt comparison](agent/prompt-optimization/README.md) for the test results.
 
 ## Search API
 
-Try it at [localhost:8000/docs](http://localhost:8000/docs). Searches made through the API are shared across users. The current Reflex page still analyzes the whole batch and doesn't record search terms.
+Try it at [localhost:8000/docs](http://localhost:8000/docs). The Reflex page calls the same Python functions as these endpoints.
 
 | Request | What happens |
 | --- | --- |

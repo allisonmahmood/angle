@@ -73,19 +73,3 @@ def analyze_result(result_id: int) -> Analysis:
 @api.get("/api/analyses")
 def history() -> list[Analysis]:
     return db.history()
-
-
-# Only the existing Reflex page still uses batch analysis.
-def search(query: str) -> list[Analysis]:
-    page = GNews(max_retries=0).search(query, lang="en", max=10)
-    saved = {item.article_id: item for item in db.history()}
-    results = []
-    with OpenAI() as client:
-        for article in page.articles:
-            key = article.id or article.url
-            if key not in saved:
-                saved[key] = analyze(client, article)
-                with db.connect() as conn:
-                    db.save(conn, saved[key])
-            results.append(saved[key])
-    return results
