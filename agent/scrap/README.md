@@ -22,7 +22,7 @@ Both requests use `gpt-6-luna` and receive the same original headline, descripti
 
 **Summary.** The saved sample used [structured output](https://developers.openai.com/api/docs/guides/structured-outputs) with a single `summary` field. Angle asks for the sentence directly and reads `client.responses.create(...).output_text`.
 
-**Sentiment.** [Decisions](https://developers.openai.com/api/docs/guides/decisions) answers one `choice` question about the tone of the writing. A factual report of a negative event can be neutral. Here are the relevant fields from WTOP's `answers[0]`.
+**Sentiment.** The saved sample asked [Decisions](https://developers.openai.com/api/docs/guides/decisions) about the writer’s tone. Angle now [classifies the main development](../prompt-optimization/README.md), so a matter-of-fact report of a setback can be negative. The example below comes from WTOP’s original `answers[0]`.
 
 ```json
 {

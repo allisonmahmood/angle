@@ -1,0 +1,26 @@
+article	tone	borderline	reason	main_point	detail
+01	neutral	no	Reports denials without endorsing them.	Driver denies spying on UK staff for Iran	Tehran also denies or ambassador summoned
+02	neutral	no	Rising tensions are reported as context.	Dual national charged over UK Foreign Office surveillance	Tensions deepen or ambassador summoned
+03	neutral	no	Attribution to prosecutors.	UK staff spying allegation against dual national	Iran-based handler or specific court context
+04	neutral	yes	Poor fit is explained by investment preferences.	Musk wanted but did not get Buffett investment	Preference for predictable businesses
+05	neutral	no	Leaders express hope in their own capacity.	Trump congratulates new Israeli PM	Other leaders' hopes for ties or peace
+06	neutral	no	Routine court report with unrelated boilerplate.	Dual national faces charges over surveillance of UK staff	London court appearance or Wednesday
+07	neutral	no	Reports UK assessment and separate charge.	UK suspects Iran in cyberattack AND separate staff surveillance charge	July or British company disruption
+08	neutral	no	Attributed court report.	Man faces charge over surveillance of UK staff	London court appearance or Wednesday
+09	neutral	yes	Mentions security concerns without editorializing.	Taxi driver charged with spying for Iran on UK staff	National Security Act or age or name
+10	negative	yes	Highlights profit timing to cast doubt on suppliers.	Voltwise profits rose shortly before energy bill rise approved	22 percent or two-week gap
+11	neutral	yes	Warning comes from roasters.	Rising coffee costs threaten availability	Named supplier or timing or scale
+12	neutral	yes	Employers express reservations, reporter gives both sides.	Rivals reluctant to copy insurer's four-day week	No takers among twelve or practical obstacle
+13	positive	no	Writer calls potential savings good news.	Tips for saving money amid coffee price rises	Potential annual savings or size of increase
+14	negative	no	Budget hole and lack of replacement frame decision critically.	Ending library fines creates bookmobile funding gap	Possible lift delay or earmarking
+15	positive	yes	Relief from embarrassment leads the piece, attributed to teachers.	Library fine change spares children awkward payment ritual	Trip or coins or envelopes
+16	positive	yes	Win framing favors the neighbors.	Community orchard evening events limited after objections	Four ticketed evenings or music cutoff
+17	positive	no	Emphasizes dignity and independence.	New pool lift allows independent entry	Button or no lifeguard needed or group testing
+18	neutral	no	Balanced market reaction and doubts.	Mining trial lifts stock amid doubts about commercialization	19 percent or 2031 or regulatory obstacle
+19	neutral	yes	Investor reaction and price move describe market events.	Lunar rover radiator problem hits supplier shares	7.3 percent or reduced travel
+20	positive	no	Rare boost and major gains are emphasized.	Loom improves Southeast Asian language accuracy	Specific languages or university contribution
+21	neutral	yes	Positive results is a clinical finding attributed to company.	Veridian reports successful late-stage gene therapy trial	148 patients or endpoints or filing plan
+22	positive	yes	Year's best-kept secret praises rollout.	Avery kept Glasshouse secret ahead of release	Nine listeners or codename or eight months
+23	positive	no	Remarkable and dominant praise the player.	Retiring Varga's exceptional tennis record	Win rate vs top ten or historical rank
+24	neutral	no	Reports a juror's defense without endorsing it.	Lind discusses festival jury vote	Close vote or passing over favorite
+25	neutral	yes	Outage consequences with no explicit blame.	Avery album demand disrupts streaming	Duration or scale
