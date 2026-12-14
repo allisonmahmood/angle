@@ -26,7 +26,11 @@ def analyze(client: OpenAI, article: Article) -> Analysis:
         prompts = tomllib.load(file)
 
     excerpt = re.sub(r"\.\.\. \[\d+ chars\]$", "", article.content or "")
-    text = f"{article.title}\n{article.description or ''}\n{excerpt}"
+    text = (
+        f"Headline: {article.title}\n"
+        f"Description: {article.description or ''}\n"
+        f"Excerpt: {excerpt}"
+    )
 
     summary = client.responses.create(
         model=MODEL,
@@ -36,17 +40,18 @@ def analyze(client: OpenAI, article: Article) -> Analysis:
         store=False,
     ).output_text.strip()
 
-    tone = client.decisions.create(
+    sentiment = client.decisions.create(
         model=MODEL,
         input=text,
         questions=[{
             "type": "choice",
+            "name": "sentiment",
             "instructions": prompts["sentiment"].strip(),
             "choices": [{"value": "positive"}, {"value": "neutral"}, {"value": "negative"}],
         }],
     ).answers[0]
 
-    if not summary or tone.type != "choice":
+    if not summary or sentiment.type != "choice":
         raise ValueError("Luna could not analyze the article.")
 
     return Analysis(
@@ -55,5 +60,5 @@ def analyze(client: OpenAI, article: Article) -> Analysis:
         source=article.source.name,
         url=article.url,
         summary=summary,
-        sentiment=tone.choice,
+        sentiment=sentiment.choice,
     )
