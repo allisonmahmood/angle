@@ -22,7 +22,9 @@ def initialize():
 
 
 def history() -> list[Analysis]:
-    with psycopg.connect(os.environ["DATABASE_URL"], row_factory=class_row(Analysis)) as db:
+    with psycopg.Connection[Analysis].connect(
+        os.environ["DATABASE_URL"], row_factory=class_row(Analysis)
+    ) as db:
         return db.execute("""
             SELECT article_id, title, source, url, summary, sentiment
             FROM analyses ORDER BY created_at DESC
@@ -31,8 +33,11 @@ def history() -> list[Analysis]:
 
 def save(result: Analysis):
     with psycopg.connect(os.environ["DATABASE_URL"]) as db:
-        db.execute("""
+        db.execute(
+            """
             INSERT INTO analyses (article_id, title, source, url, summary, sentiment)
             VALUES (%(article_id)s, %(title)s, %(source)s, %(url)s, %(summary)s, %(sentiment)s)
             ON CONFLICT (article_id) DO NOTHING
-        """, result.model_dump())
+        """,
+            result.model_dump(),
+        )
