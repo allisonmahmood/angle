@@ -1,3 +1,4 @@
+import logging
 from contextlib import asynccontextmanager
 from typing import Annotated
 
@@ -22,6 +23,8 @@ QUERY_ERROR = "Enter a search term of 1 to 200 characters."
 
 class ErrorResponse(BaseModel):
     detail: str
+
+logger = logging.getLogger(__name__)
 
 
 @asynccontextmanager
@@ -73,8 +76,8 @@ def create_search(query: str) -> Search:
         try:
             with OpenAI(timeout=2, max_retries=0) as client:
                 recommended_position = recommend(client, query, page.articles)
-        except OpenAIError:
-            pass  # A failed suggestion should never cost the reader their search.
+        except (OpenAIError, OSError, ValueError) as error:
+            logger.warning("Skipping article recommendation (%s)", type(error).__name__)
 
     search_id = db.save_search(query, page.articles, recommended_position)
     return get_search(search_id)

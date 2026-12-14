@@ -78,6 +78,22 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(self.http.get(f"/api/searches/{page['id']}").json(), page)
         self.luna.decisions.create.assert_called_once()
 
+    def test_missing_recommendation_prompt_keeps_the_search(self):
+        with patch("angle.analysis.load_prompts", return_value={}):
+            page = self.search()
+        self.luna.decisions.create.assert_not_called()
+        self.assertFalse(any(r["recommended"] for r in page["results"]))
+        self.assertEqual(self.http.get(f"/api/searches/{page['id']}").json(), page)
+
+    def test_invalid_pick_preserves_gnews_order(self):
+        self.luna.decisions.create.return_value.answers = [Mock(type="choice", choice="11")]
+        results = self.search()["results"]
+        self.assertFalse(any(r["recommended"] for r in results))
+        self.assertEqual(
+            [r["article"]["title"] for r in results],
+            [a.title for a in self.news.return_value.articles],
+        )
+
     def test_single_article_needs_no_recommendation(self):
         self.news.return_value = ArticlesResponse(total_articles=1, articles=self.news.return_value.articles[:1], raw={})
         self.assertFalse(self.search()["results"][0]["recommended"])

@@ -107,6 +107,7 @@ def publisher(source: rx.Component, recommended: rx.Var[bool] | bool) -> rx.Comp
 def analysis(
     item: rx.vars.ObjectVar[Analysis], *, recommended: rx.Var[bool] | bool = False
 ) -> rx.Component:
+    """Keep recommended keyword-only so rx.foreach can't pass the history row index."""
     return rx.el.article(
         rx.el.div(
             publisher(rx.el.strong(item.source), recommended),
