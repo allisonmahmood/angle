@@ -8,5 +8,6 @@ dependencies = [
     "openai>=3.68.0",
     "psycopg[binary]>=3.3.10",
     "pydantic>=2.14.4",
+    "python-dotenv>=1.1.0",
     "reflex>=0.12.0",
 ]

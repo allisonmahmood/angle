@@ -1,6 +1,6 @@
 # How an article gets analyzed
 
-On December 14, 2026, we searched for `British Foreign Office` once. GNews found **920 matches and returned 10 articles**. We analyzed all 10 to test the APIs. In Angle, only selecting an article starts an analysis.
+On December 14, 2026, we searched for `British Foreign Office` once. GNews found **920 matches and returned 10 articles**. We analyzed all 10 to test the APIs.
 
 ## 1. Search GNews
 
@@ -20,7 +20,7 @@ page = GNews(max_retries=0).search("British Foreign Office", lang="en", max=10)
 
 Both requests use `gpt-6-luna` and receive the same original headline, description and excerpt. The summary never goes into the sentiment prompt.
 
-**Summary.** [Responses](https://developers.openai.com/api/docs/guides/structured-outputs) generates one sentence. Pass a Pydantic model with a `summary: str` field to `client.responses.parse` and read `output_parsed.summary`.
+**Summary.** The saved sample used [structured output](https://developers.openai.com/api/docs/guides/structured-outputs) with a single `summary` field. Angle asks for the sentence directly and reads `client.responses.create(...).output_text`.
 
 **Sentiment.** [Decisions](https://developers.openai.com/api/docs/guides/decisions) answers one `choice` question about the tone of the writing. A factual report of a negative event can be neutral. Here are the relevant fields from WTOP's `answers[0]`.
 

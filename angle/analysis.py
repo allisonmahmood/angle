@@ -1,0 +1,59 @@
+import re
+import tomllib
+from pathlib import Path
+from typing import Literal
+
+from gnews_io import Article
+from openai import OpenAI
+from pydantic import BaseModel
+
+MODEL = "gpt-6-luna"
+PROMPTS_FILE = Path(__file__).resolve().parent.parent / "prompts.toml"
+
+
+class Analysis(BaseModel):
+    article_id: str
+    title: str
+    source: str
+    url: str
+    summary: str
+    sentiment: Literal["positive", "neutral", "negative"]
+
+
+def analyze(client: OpenAI, article: Article) -> Analysis:
+    """Give both Luna calls the same original text, without GNews's truncation marker."""
+    with PROMPTS_FILE.open("rb") as file:
+        prompts = tomllib.load(file)
+
+    excerpt = re.sub(r"\.\.\. \[\d+ chars\]$", "", article.content or "")
+    text = f"{article.title}\n{article.description or ''}\n{excerpt}"
+
+    summary = client.responses.create(
+        model=MODEL,
+        input=text,
+        instructions=prompts["summary"].strip(),
+        reasoning={"effort": "none"},
+        store=False,
+    ).output_text.strip()
+
+    tone = client.decisions.create(
+        model=MODEL,
+        input=text,
+        questions=[{
+            "type": "choice",
+            "instructions": prompts["sentiment"].strip(),
+            "choices": [{"value": "positive"}, {"value": "neutral"}, {"value": "negative"}],
+        }],
+    ).answers[0]
+
+    if not summary or tone.type != "choice":
+        raise ValueError("Luna could not analyze the article.")
+
+    return Analysis(
+        article_id=article.id or article.url,
+        title=article.title,
+        source=article.source.name,
+        url=article.url,
+        summary=summary,
+        sentiment=tone.choice,
+    )
