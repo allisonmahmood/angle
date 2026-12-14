@@ -8,14 +8,16 @@ from .api import api, history, search
 
 
 class State(rx.State):
-    results: list[Analysis] = []
-    busy: bool = False
-    message: str = ""
+    results: rx.Field[list[Analysis]] = rx.field(default_factory=list)
+    busy: rx.Field[bool] = rx.field(False)
+    message: rx.Field[str] = rx.field("")
 
     @rx.event
     async def show_history(self):
         self.results = await asyncio.to_thread(history)
-        self.message = "Past analyses loaded." if self.results else "No past analyses yet."
+        self.message = (
+            "Past analyses loaded." if self.results else "No past analyses yet."
+        )
         return rx.set_value("query", "")
 
     @rx.event
@@ -29,7 +31,9 @@ class State(rx.State):
         yield
         try:
             self.results = await asyncio.to_thread(search, query)
-            self.message = "Search results loaded." if self.results else "No articles found."
+            self.message = (
+                "Search results loaded." if self.results else "No articles found."
+            )
         finally:
             self.busy = False
 

@@ -1,7 +1,7 @@
 import re
 import tomllib
 from pathlib import Path
-from typing import Literal
+from typing import Literal, get_args
 
 from gnews_io import Article
 from openai import OpenAI
@@ -10,6 +10,9 @@ from pydantic import BaseModel
 MODEL = "gpt-6-luna"
 PROMPTS_FILE = Path(__file__).resolve().parent.parent / "prompts.toml"
 
+Sentiment = Literal["positive", "neutral", "negative"]
+SENTIMENTS: tuple[Sentiment, ...] = get_args(Sentiment)
+
 
 class Analysis(BaseModel):
     article_id: str
@@ -17,7 +20,7 @@ class Analysis(BaseModel):
     source: str
     url: str
     summary: str
-    sentiment: Literal["positive", "neutral", "negative"]
+    sentiment: Sentiment
 
 
 def analyze(client: OpenAI, article: Article) -> Analysis:
@@ -43,15 +46,17 @@ def analyze(client: OpenAI, article: Article) -> Analysis:
     sentiment = client.decisions.create(
         model=MODEL,
         input=text,
-        questions=[{
-            "type": "choice",
-            "name": "sentiment",
-            "instructions": prompts["sentiment"].strip(),
-            "choices": [{"value": "positive"}, {"value": "neutral"}, {"value": "negative"}],
-        }],
+        questions=[
+            {
+                "type": "choice",
+                "name": "sentiment",
+                "instructions": prompts["sentiment"].strip(),
+                "choices": [{"value": label} for label in SENTIMENTS],
+            }
+        ],
     ).answers[0]
 
-    if not summary or sentiment.type != "choice":
+    if not summary or sentiment.type != "choice" or sentiment.choice not in SENTIMENTS:
         raise ValueError("Luna could not analyze the article.")
 
     return Analysis(

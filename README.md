@@ -16,6 +16,12 @@ Editing [prompts.toml](prompts.toml) affects new analyses only. Searches reuse s
 
 Try the API at [localhost:8000/docs](http://localhost:8000/docs). `POST /api/analyses?query=example` runs a search and `GET /api/analyses` returns the saved history.
 
+## Python tooling
+
+Install the recommended Ruff extension in Cursor or VS Code to format Python on save. To format manually, run `uv run ruff format`.
+
+Run `git config core.hooksPath .githooks` once per clone to enable the pre-commit hook. Ruff checks formatting and ty checks types on staged Python code. Both skip `agent/`. If formatting fails, format the file and stage your changes again.
+
 ## Railway
 
 Railway deploys `main` automatically. Edit [railpack.json](railpack.json) to change the Node and Bun versions or the command that serves Reflex on Railway's `PORT`.

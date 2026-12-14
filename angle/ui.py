@@ -9,7 +9,9 @@ def wordmark() -> rx.Component:
     return rx.el.h1(rx.el.img(src="/angle.svg", alt=""), "Angle", class_name="wordmark")
 
 
-def search_bar(on_submit: rx.EventHandler, busy: rx.Var[bool]) -> rx.Component:
+def search_bar(
+    on_submit: rx.event.EventType[dict[str, str]], busy: rx.Var[bool]
+) -> rx.Component:
     return rx.el.form(
         rx.icon("search", size=18),
         rx.el.input(
@@ -34,7 +36,9 @@ def search_bar(on_submit: rx.EventHandler, busy: rx.Var[bool]) -> rx.Component:
     )
 
 
-def history_button(on_click: rx.EventHandler, busy: rx.Var[bool]) -> rx.Component:
+def history_button(
+    on_click: rx.event.EventType[()], busy: rx.Var[bool]
+) -> rx.Component:
     return rx.el.button(
         rx.icon("history", size=16),
         "Past analyses",
@@ -50,7 +54,7 @@ def headline(title: rx.Var[str], url: rx.Var[str]) -> rx.Component:
     )
 
 
-def result(item: rx.Var[Analysis]) -> rx.Component:
+def result(item: rx.vars.ObjectVar[Analysis]) -> rx.Component:
     return rx.el.article(
         rx.el.div(
             rx.el.strong(item.source),
