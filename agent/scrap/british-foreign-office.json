@@ -1,0 +1,151 @@
+{
+  "search": {
+    "q": "British Foreign Office",
+    "lang": "en",
+    "max": 10
+  },
+  "totalArticles": 920,
+  "model": "gpt-6-luna",
+  "results": [
+    {
+      "id": "6cb51fcd0e46445b13c3fcb8d85559e3",
+      "source": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/world/hell-do-great-job-trump-calls-newly-sworn-in-israel-pm-eisenkot-to-congratulate-him-eu-leaders-hope-for-improved-ties/",
+      "publishedAt": "2026-12-10T23:07:14Z",
+      "summary": "US President Donald Trump called newly sworn-in Israeli Prime Minister Gadi Eisenkot to congratulate him, while British, German, EU and Palestinian Authority leaders also sent greetings and expressed hope for better relations and renewed peace efforts.",
+      "sentiment": "positive",
+      "confidence": 0.99,
+      "probabilities": {
+        "positive": 0.99,
+        "neutral": 0.01,
+        "negative": 0.0
+      }
+    },
+    {
+      "id": "8e411f6c01720de85d41eb041e98855d",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/british-iranian-taxi-driver-denies-spying-on-british-ministry-staff",
+      "publishedAt": "2026-12-10T03:20:00Z",
+      "summary": "A British-Iranian taxi driver denied spying on British foreign ministry staff in a London national security case, while Tehran also rejected the allegations.",
+      "sentiment": "neutral",
+      "confidence": 1.0,
+      "probabilities": {
+        "positive": 0.0,
+        "neutral": 1.0,
+        "negative": 0.0
+      }
+    },
+    {
+      "id": "e254f2b01e7d6713d0b50792ee2579a9",
+      "source": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/uk/british-iranian-taxi-driver-charged-with-spying-for-iran-accused-of-surveilling-uk-foreign-office-staff/articleshow/136595148.cms",
+      "publishedAt": "2026-12-09T13:53:00Z",
+      "summary": "A 45-year-old British-Iranian taxi driver has been charged under the National Security Act with allegedly spying for Iran by surveilling UK Foreign Office staff.",
+      "sentiment": "negative",
+      "confidence": 0.82,
+      "probabilities": {
+        "positive": 0.0,
+        "neutral": 0.12,
+        "negative": 0.88
+      }
+    },
+    {
+      "id": "db3b7a48698d1e1a29ec37e3ca0b46bc",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/uk-iran-war-spying-man-charged-foreign-office/",
+      "publishedAt": "2026-12-09T13:42:19Z",
+      "summary": "British-Iranian Siavash Rastinifard, 45, has been charged with allegedly spying on U.K. government staff for Iran, prompting British authorities to summon Iran’s ambassador in London.",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "probabilities": {
+        "positive": 0.0,
+        "neutral": 0.9,
+        "negative": 0.1
+      }
+    },
+    {
+      "id": "aade67a0a37b80524e8c6cc9fe103d3b",
+      "source": "WTOP",
+      "url": "https://wtop.com/world/2026/12/iranian-national-to-appear-in-london-court-to-face-charges-that-he-carried-out-surveillance-on-uk-government-staff/",
+      "publishedAt": "2026-12-09T13:35:52Z",
+      "summary": "A British-Iranian dual national was charged with surveilling workers at Britain’s Foreign Office, and the U.K. summoned Iran’s ambassador.",
+      "sentiment": "negative",
+      "confidence": 0.52,
+      "probabilities": {
+        "positive": 0.0,
+        "neutral": 0.32,
+        "negative": 0.68
+      }
+    },
+    {
+      "id": "fa8e0c1a8c0c03ed3f83618e248a2e69",
+      "source": "Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/uk-iranian-national-court-charged-spying-uk-foreign-office-staff",
+      "publishedAt": "2026-12-09T13:32:10Z",
+      "summary": "Prosecutors said a British-Iranian man spied on UK Foreign Office staff for an Iran-based handler; he appeared in court charged under national security laws, and police said the case was unrelated to other recent investigations.",
+      "sentiment": "neutral",
+      "confidence": 0.66,
+      "probabilities": {
+        "positive": 0.0,
+        "neutral": 0.77,
+        "negative": 0.23
+      }
+    },
+    {
+      "id": "740256d16b84016ac7b067368e43688d",
+      "source": "CBC.ca",
+      "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788",
+      "publishedAt": "2026-12-09T12:45:19Z",
+      "summary": "The U.K. said Iran likely carried out a July cyberattack that disrupted a British company, while separately charging a British-Iranian dual national with spying on Foreign Office workers.",
+      "sentiment": "negative",
+      "confidence": 0.93,
+      "probabilities": {
+        "positive": 0.0,
+        "neutral": 0.05,
+        "negative": 0.95
+      }
+    },
+    {
+      "id": "0477340c82f74a3595226e823e283e3b",
+      "source": "Daily Excelsior",
+      "url": "https://www.dailyexcelsior.com/british-iranian-national-charged-with-carrying-out-surveillance-on-uk-foreign-office-staff/",
+      "publishedAt": "2026-12-09T10:48:16Z",
+      "summary": "British prosecutors say a British-Iranian dual national is due in a London court on Wednesday to face charges of surveilling staff at the Foreign, Commonwealth and Development Office.",
+      "sentiment": "neutral",
+      "confidence": 1.0,
+      "probabilities": {
+        "positive": 0.0,
+        "neutral": 1.0,
+        "negative": 0.0
+      }
+    },
+    {
+      "id": "5baf68ece430a7fa4b1c580fcb9f0279",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/09/world-news/british-iranian-national-siavash-rastinifard-charged-with-spying-on-uk-foreign-office-staff/",
+      "publishedAt": "2026-12-09T09:50:35Z",
+      "summary": "British prosecutors say a British-Iranian dual national will appear in a London court on Wednesday, charged with surveilling staff at the Foreign, Commonwealth and Development Office.",
+      "sentiment": "neutral",
+      "confidence": 0.72,
+      "probabilities": {
+        "positive": 0.0,
+        "neutral": 0.81,
+        "negative": 0.19
+      }
+    },
+    {
+      "id": "21d67eaf8a33d2e1200b27049d52ecbc",
+      "source": "THE WEEK",
+      "url": "https://www.theweek.in/news/world/2026/12/09/escaped-tiger-spotted-for-fourth-time-on-video-in-vandalur-elephants-brought-to-track-cats-movements.html",
+      "publishedAt": "2026-12-09T09:35:27Z",
+      "summary": "British police charged dual British-Iranian national [name omitted], 45, with allegedly conducting surveillance on Foreign Office staff to assist Iran, and the UK summoned Iran’s ambassador.",
+      "sentiment": "negative",
+      "confidence": 0.67,
+      "probabilities": {
+        "positive": 0.0,
+        "neutral": 0.22,
+        "negative": 0.78
+      }
+    }
+  ]
+}
