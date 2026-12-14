@@ -8,8 +8,5 @@ git ls-files -z -- angle rxconfig.py pyproject.toml | git checkout-index -z --st
 
 project=$PWD
 cd "$staged"
-uv run --locked --project "$project" ruff format --check angle rxconfig.py || {
-    echo "Run 'uv run ruff format angle rxconfig.py', then stage the changes and retry."
-    exit 1
-}
+uv run --locked --project "$project" ruff format --check angle rxconfig.py
 uv run --locked --project "$project" ty check angle rxconfig.py

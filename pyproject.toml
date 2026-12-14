@@ -17,3 +17,6 @@ dev = [
     "ruff>=0.17.7",
     "ty>=1.4.0",
 ]
+
+[tool.ruff.format]
+exclude = ["agent/**"]

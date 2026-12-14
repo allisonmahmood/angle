@@ -1,15 +1,17 @@
 import re
 import tomllib
 from pathlib import Path
-from typing import Literal
+from typing import Literal, get_args
 
 from gnews_io import Article
 from openai import OpenAI
 from pydantic import BaseModel
 
 MODEL = "gpt-6-luna"
-SENTIMENTS = ("positive", "neutral", "negative")
 PROMPTS_FILE = Path(__file__).resolve().parent.parent / "prompts.toml"
+
+Sentiment = Literal["positive", "neutral", "negative"]
+SENTIMENTS: tuple[Sentiment, ...] = get_args(Sentiment)
 
 
 class Analysis(BaseModel):
@@ -18,7 +20,7 @@ class Analysis(BaseModel):
     source: str
     url: str
     summary: str
-    sentiment: Literal["positive", "neutral", "negative"]
+    sentiment: Sentiment
 
 
 def analyze(client: OpenAI, article: Article) -> Analysis:
