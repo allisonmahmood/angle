@@ -12,6 +12,7 @@ from fastapi.testclient import TestClient
 from gnews_io import ArticlesResponse, QuotaExceededError
 from psycopg.conninfo import make_conninfo
 
+from angle import db
 from angle.api import api
 
 PAGES = json.loads((Path(__file__).parent / "mock-data/fermy.json").read_text())
@@ -56,7 +57,10 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(result["summary"], "A new train.")
         self.assertEqual(result["sentiment"], "positive")
         self.assertEqual(self.http.post(url).json(), result)
-        self.assertEqual(self.http.get("/api/analyses").json(), [result])
+        self.assertEqual(
+            self.http.get("/api/analyses").json(),
+            {"analyses": [result], "next_before": None},
+        )
 
         saved = self.http.get(f"/api/searches/{page['id']}").json()
         self.assertIsNone(saved["results"][0]["analysis"])
@@ -78,24 +82,81 @@ class SearchTests(unittest.TestCase):
         first = self.http.get("/api/searches?limit=2").json()
         self.assertEqual([s["query"] for s in first["searches"]], ["three", "two"])
         self.search("four")
-        last = self.http.get("/api/searches", params={"before": first["next_before"]}).json()
+        last = self.http.get(
+            "/api/searches", params={"before": first["next_before"]}
+        ).json()
         self.assertEqual([s["query"] for s in last["searches"]], ["one"])
         self.assertIsNone(last["next_before"])
         self.openai.assert_not_called()
 
+    def test_legacy_analyses_keep_their_order_across_pages(self):
+        # Recreate the pre-pagination table in this test's schema. Insert out of
+        # date order, with a tie spanning the default five-item page boundary.
+        insert = """
+            INSERT INTO analyses (article_id, title, source, url, summary, sentiment, created_at)
+            VALUES (%s, 'Title', 'Source', 'https://news.example', 'Summary', 'neutral', %s)
+        """
+        with db.connect() as conn:
+            conn.execute("ALTER TABLE analyses DROP COLUMN id")
+            for day in (3, 5, 1, 4):
+                conn.execute(insert, (str(day), f"2026-01-0{day}"))
+            for key in ("a", "b", "c"):
+                conn.execute(insert, (key, "2026-01-02"))
+        db.initialize()
+
+        first = self.http.get("/api/analyses").json()
+        ids = [row["article_id"] for row in first["analyses"]]
+        self.assertEqual(ids[:3], ["5", "4", "3"])
+        self.assertEqual(len(ids), 5)
+        self.assertIsInstance(first["next_before"], int)
+
+        with db.connect() as conn:
+            conn.execute(insert, ("new", "2026-01-06"))
+        db.initialize()
+        last = self.http.get(
+            "/api/analyses", params={"limit": 2, "before": first["next_before"]}
+        ).json()
+        ids.extend(row["article_id"] for row in last["analyses"])
+        self.assertCountEqual(ids[3:6], ["a", "b", "c"])
+        self.assertEqual(ids[6:], ["1"])
+        self.assertIsNone(last["next_before"])
+        self.news.assert_not_called()
+        self.openai.assert_not_called()
+
     def test_invalid_requests_use_no_quota(self):
-        self.assertEqual(self.http.post("/api/searches?query=%20").status_code, 422)
-        self.assertEqual(self.http.get("/api/searches?limit=0").status_code, 422)
-        self.assertEqual(self.http.get(f"/api/searches?before={2**63}").status_code, 422)
-        self.assertEqual(self.http.get("/api/searches/999").status_code, 404)
-        self.assertEqual(self.http.post("/api/results/999/analysis").status_code, 404)
+        for method, url, status, message in (
+            ("POST", "/api/searches", 422, "search term"),
+            ("POST", "/api/searches?query=%20", 422, "search term"),
+            ("POST", "/api/searches?query=" + "private" * 30, 422, "search term"),
+            ("GET", "/api/searches?limit=0", 422, "limit"),
+            ("GET", f"/api/searches?before={2**63}", 422, "before"),
+            ("GET", "/api/analyses?limit=51", 422, "limit"),
+            ("GET", "/api/analyses?before=0", 422, "before"),
+            ("GET", "/api/analyses?before=private", 422, "before"),
+            ("GET", "/api/searches/private", 422, "search_id"),
+            ("POST", "/api/results/private/analysis", 422, "result_id"),
+            ("GET", "/api/searches/999", 404, "Search not found"),
+            ("POST", "/api/results/999/analysis", 404, "Article not found"),
+        ):
+            with self.subTest(url=url):
+                response = self.http.request(method, url)
+                self.assertEqual(response.status_code, status)
+                self.assertEqual(list(response.json()), ["detail"])
+                self.assertIsInstance(response.json()["detail"], str)
+                self.assertIn(message, response.json()["detail"])
+                self.assertNotIn("private", response.text)
         self.news.assert_not_called()
         self.openai.assert_not_called()
 
     def test_quota_error_leaves_history_available(self):
         page = self.search()
         self.news.side_effect = QuotaExceededError("Limit reached")
-        self.assertEqual(self.http.post("/api/searches?query=another").status_code, 429)
+        response = self.http.post("/api/searches?query=another")
+        self.assertEqual(response.status_code, 429)
+        self.assertEqual(
+            response.json(),
+            {"detail": "The daily GNews search limit has been reached."},
+        )
         self.assertEqual(self.http.get(f"/api/searches/{page['id']}").json(), page)
         self.assertEqual(len(self.http.get("/api/searches").json()["searches"]), 1)
         self.openai.assert_not_called()
